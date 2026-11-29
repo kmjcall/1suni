@@ -1,210 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261128",
- "updated": "2026-11-28T12:01:53+09:00",
+ "targetDate": "20261129",
+ "updated": "2026-11-29T10:49:28+09:00",
  "list": [
   {
-   "name": "의사",
+   "name": "엘에이 fc 대 세인트루이스 시티 sc",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "\"받으라, 결과 나쁘면 수사 받으라\"…젊은 의사들의 응급실 공포",
-     "u": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044950",
-     "press": "청년의사"
+     "t": "Match Preview | St. Louis CITY SC Heads to California to Face LAFC in Round One ",
+     "u": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-heads-to-california-to-face-lafc-in-round-one-game-2-on-saturday-at-bmo-stadium",
+     "press": "St. Louis CITY SC"
     },
     {
-     "t": "노혜린 교수 “소아응급실 압수수색 이후 후배들에게 필수의료 못 권하겠다”",
-     "u": "https://www.medigatenews.com/news/3410989566",
-     "press": "MEDI:GATE NEWS"
+     "t": "City SC heads to Los Angeles for Game 2, hoping there won't be a Game 3",
+     "u": "https://www.stltoday.com/sports/professional/mls/city-sc/article_b79773d4-9f02-49b5-a430-1392fbbded2e.html",
+     "press": "STLtoday.com"
     },
     {
-     "t": "응급실 압수수색 후 필수과 지망 의대생 ‘급감’",
-     "u": "https://dailymedi.com/news/news_view.php?wr_id=943034",
-     "press": "데일리메디"
+     "t": "Daniel Edelman, Jeon Sang-bin spark St. Louis City to 3-2 victory over LAFC to t",
+     "u": "https://www.ncnewsonline.com/sports/national_sports/daniel-edelman-jeon-sang-bin-spark-st-louis-city-to-3-2-victory-over-lafc/article_a7bb6a67-ac32-57a0-b13d-f8bfe452c410.html",
+     "press": "New Castle News"
     }
    ]
   },
   {
-   "name": "콜럼버스 크루 대 인터 마이애미",
+   "name": "연금",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "Talking Tactics: Long balls, intricate passing and exploiting space - how Lauren",
-     "u": "https://www.goal.com/en-in/originals/playing-the-long-ball-exploiting-the-spaces-and-a-bit-of-luck-how-columbus-crew-battered-inter-miami/blt631e393de9d56095",
-     "press": "Goal.com"
-    },
-    {
-     "t": "MLS: Inter Miami CF at Columbus Crew SC",
-     "u": "https://www.reutersconnect.com/item/mls-inter-miami-cf-at-columbus-crew-sc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NTg1MDk",
-     "press": "Reuters Connect"
-    },
-    {
-     "t": "Messi, Inter Miami Face Playoff Elimination After 3-0 Loss to Crew",
-     "u": "https://bvmsports.com/2026/11/27/messi-inter-miami-face-playoff-elimination-after-3-0-loss-to-crew/",
-     "press": "BVM Sports"
-    }
-   ]
-  },
-  {
-   "name": "대한민국 u-17 축구 국가대표팀",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "3전 전승 한국, 3위 턱걸이 일본과 U-17 월드컵축구 32강 한일전",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8725111",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "[공식발표] 이럴 수가! '사상 최초 3전 전승' 韓 축구, 월드컵 한일전 확정...U-17 WC 32강서 '2연패 후 기사회생' 일본과 격돌 ",
-     "u": "https://www.mt.co.kr/sports/2026/11/28/202611280853779680O",
-     "press": "머니투데이"
-    },
-    {
-     "t": "U-17 월드컵 32강서 한일전 성사…12월 1일 밤 10시 격돌",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261128110648bsB",
-     "press": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "name": "브론슨 리드",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "WWE 슈퍼스타 브론슨 리드, 합병증으로 사망...38세에 요절",
-     "u": "https://www.mk.co.kr/news/sports/12220672",
-     "press": "매일경제"
-    },
-    {
-     "t": "WWE 비극…'괴물 레슬러' 브론슨 리드 38세 나이로 사망, 부상 치료 중 비보",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022341",
-     "press": "SPOTV NEWS"
-    },
-    {
-     "t": "WWE 브론슨 리드, 부상 후 합병증으로 사망···항년 38세",
-     "u": "https://www.globale.co.kr/news/articleView.html?idxno=41899",
-     "press": "글로벌E"
-    }
-   ]
-  },
-  {
-   "name": "은평구",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "불·대·갈 그리고 백련산…뜨거운 은평구 [감평사의 부동산 현장진단]",
-     "u": "https://www.mk.co.kr/news/economy/12220167",
-     "press": "매일경제"
-    },
-    {
-     "t": "은평구, 불광역세권 4092세대 재개발 정비구역 지정 고시",
-     "u": "https://www.newsis.com/view/NISX20261125_0003883134",
-     "press": "뉴시스"
-    },
-    {
-     "t": "불광역세권에 아파트 4092가구 짓는다",
-     "u": "https://www.hankyung.com/article/2026112501551",
-     "press": "한국경제"
-    }
-   ]
-  },
-  {
-   "name": "뉴스1",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "4,900선 탈환 코스피, 오를 일만 남았다는데… 이유는?",
-     "u": "https://story.pay.naver.com/content/4087_3_C1",
-     "press": "네이버페이 머니스토리"
-    },
-    {
-     "t": "배당금·증권시장안전펀드 투입 기대감에 불기둥 올린 증시",
-     "u": "https://www.ytn.co.kr/_cs/_ln_0102_202611272305034782_005.html",
+     "t": "국민연금 적립금 202조 하늘로...\"주식시장 활성화시키려 만든 게 아냐\" [자막뉴스]",
+     "u": "https://www.ytn.co.kr/_ln/0134_202611280905291051",
      "press": "YTN"
     },
     {
-     "t": "[연합뉴스 이 시각 헤드라인] - 18:00",
-     "u": "https://www.yna.co.kr/view/AKR20261127144700011",
+     "t": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
+     "u": "https://www.yna.co.kr/view/AKR20261127153400530",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "국민연금 9월 말 수익률 13.28%…기금규모 1664조 원 [시그널]",
+     "u": "https://www.sedaily.com/article/20120030",
+     "press": "서울경제"
+    }
+   ]
+  },
+  {
+   "name": "공매도",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
+     "u": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
+     "press": "YTN"
+    },
+    {
+     "t": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
+     "press": "마켓인"
+    },
+    {
+     "t": "이형일 부총리, 경제·금융 수장들과 환담",
+     "u": "https://www.news1.kr/photos/8235743",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "골프",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "“비싸도 너무 비싸”…골프장서 싹 사라진 젊은 사람들, 어디로 갔나 봤더니",
+     "u": "https://www.sedaily.com/article/20118235",
+     "press": "서울경제"
+    },
+    {
+     "t": "캐디들 떠난다는데…골프장 길고양이 밥은 이제 누가 주나",
+     "u": "https://www.joongang.co.kr/article/25482072",
+     "press": "중앙일보"
+    },
+    {
+     "t": "한국골프소비자원 \"근로자 추정제 도입되면, 골프 캐디 일자리 대폭 줄어들 것\"",
+     "u": "https://www.mydaily.co.kr/page/view/2026112816451626026",
+     "press": "마이데일리"
+    }
+   ]
+  },
+  {
+   "name": "사랑이 온다",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
+     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
+     "press": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "t": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
+     "u": "https://sports.khan.co.kr/article/202611282310003",
+     "press": "스포츠경향"
+    },
+    {
+     "t": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
+     "u": "https://enter.etoday.co.kr/news/view/305921",
+     "press": "비즈엔터"
+    }
+   ]
+  },
+  {
+   "name": "테슬라",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "“현기차 뭐 했나?”…테슬라 최신 FSD에 한국인들 탄식 터진 이유 [핫클립]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8723519",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "[김장현의 테크와 사람] 〈114〉테슬라, 혁신 속도가 경쟁력이다",
+     "u": "https://www.etnews.com/20261126000112",
+     "press": "전자신문"
+    },
+    {
+     "t": "테슬라 FSD v15 – ‘와우 팩터’ 그 이상의 것인가",
+     "u": "https://auto.danawa.com/news/?Work=detail&no=6086490&NewsGroup=M",
+     "press": "다나와 자동차"
+    }
+   ]
+  },
+  {
+   "name": "lpga",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
+     "u": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
+     "press": "Breast Cancer Research Foundation | BCRF"
+    },
+    {
+     "t": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak ",
+     "u": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
+     "press": "Yahoo Sports"
+    },
+    {
+     "t": "Kim Kaufman plays on with perspective: ‘Life and golf don’t owe me anything’",
+     "u": "https://www.golfchannel.com/lpga/news/kim-kaufman-plays-on-with-perspective-after-breast-cancer",
+     "press": "Golf Channel"
+    }
+   ]
+  },
+  {
+   "name": "배우",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "故 박민재, 오늘(29일) 사망 2주기…32세에 멈춘 배우의 꿈",
+     "u": "https://www.mk.co.kr/news/hot-issues/12220841",
+     "press": "매일경제"
+    },
+    {
+     "t": "`고려거란전쟁` 故 박민재, 중국 여행 중 심정지 사망…오늘(29일) 2주기",
+     "u": "https://www.mydaily.co.kr/page/view/2026112910074217660",
+     "press": "마이데일리"
+    },
+    {
+     "t": "\"아주 긴 여행 떠나게 됐다\" 故 박민재, 사망 2주기…'작은 아씨들'·'고려거란전쟁' 남긴 발자취",
+     "u": "http://www.tvdaily.co.kr/read.php3?aid=17959114091811595002",
+     "press": "티브이데일리"
+    }
+   ]
+  },
+  {
+   "name": "사고",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조 급파",
+     "u": "https://www.khan.co.kr/article/202611291006001",
+     "press": "경향신문"
+    },
+    {
+     "t": "인천 옹진군 대초지도 해상서 선박 충돌…해경, 긴급 대응",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1338053",
+     "press": "인천일보"
+    },
+    {
+     "t": "인천 대초지도 인근서 예인선·어선 충돌…해경, 긴급대응",
+     "u": "https://www.yna.co.kr/view/AKR20261129019300065",
      "press": "연합뉴스"
     }
    ]
   },
   {
-   "name": "타릭 스쿠발",
+   "name": "예산",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "“동생아, 우리 참 좋았는데…” 6014억에 떠난 스쿠발, 다저스는 계약 제안조차 안 했다 - 머니투데이",
-     "u": "https://www.mt.co.kr/sports/2026/11/28/202611280803771727O",
-     "press": "머니투데이"
-    },
-    {
-     "t": "[오늘의 MLB] (11/27) 메이저리그에 불어닥친 선발 영입 광풍...남은 FA 중 주목할 선수는?",
-     "u": "https://contents.premium.naver.com/mlbtoday/mlb/contents/261127151641618je",
-     "press": "네이버 프리미엄콘텐츠"
-    },
-    {
-     "t": "\"우승하고 싶다\" 그런데 다저스 떠나 메츠행이라니…이런 모순을 봤나, 스쿠발 아버지 발언 논란",
-     "u": "https://www.chosun.com/sports/world-baseball/2026/11/27/GAZWCNJXGA2WCMBRHA2WIMRUHA/",
-     "press": "조선일보"
-    }
-   ]
-  },
-  {
-   "name": "도로",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "도로 결빙 사고 35% 출근 시간대 집중…도심 도로서 59% 발생",
-     "u": "https://www.yna.co.kr/view/AKR20261127042600062",
+     "t": "대구시, 장애인 복지 예산 14.8% 증액…돌봄 확대에 초점",
+     "u": "https://www.yna.co.kr/view/AKR20261129016700053",
      "press": "연합뉴스"
     },
     {
-     "t": "[특별기고] 보이지 않는 도로 위 위험, 기상정보로 먼저 알린다",
-     "u": "https://edata.ekn.kr/article/view/ekn202611260006",
-     "press": "기후에너지데이터뱅크"
+     "t": "대구시, 내년 장애인 복지예산 6300억 편성…전국 첫 ‘주말·공휴일 활동지원’",
+     "u": "https://www.kukinews.com/article/view/kuk202611290011",
+     "press": "쿠키뉴스"
     },
     {
-     "t": "진주시, 겨울철 제설 준비 상황 점검…281t 제설 자재 확보",
-     "u": "https://www.newspim.com/news/view/20261127001236",
-     "press": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "name": "한화솔루션",
-   "idx": 5,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "경상수지",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "(보도설명) 미래대응기금은 반도체 호황 등에 따른 대규모 세수를 미래세대를 위한 투자에 활용하기 위한 것입니다.",
-     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148976652&pWise=main&pWiseMain=B2",
-     "press": "대한민국 정책브리핑"
-    },
-    {
-     "t": "예산안 시한 D-4, 미래대응기금 의결 모두 보류‥주말까지 공방",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/6869263_36911.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "미래기금 끌어다 곳곳 예산 증액… 與서도 \"정부 흥청망청\" 질타",
-     "u": "https://www.chosun.com/politics/assembly/2026/11/28/XAUFIVHQMNGIHOJ47ECNQQLC2E/",
-     "press": "조선일보"
+     "t": "추경호 대구광역시장, 내년 장애인 복지 예산 6300억 편성...전년보다 14.8% 증액",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3766356",
+     "press": "국제뉴스"
     }
    ]
   }
