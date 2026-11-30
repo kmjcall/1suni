@@ -1,226 +1,210 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261129",
- "updated": "2026-11-29T10:49:28+09:00",
+ "targetDate": "20261130",
+ "updated": "2026-11-30T11:23:45+09:00",
  "list": [
   {
-   "name": "엘에이 fc 대 세인트루이스 시티 sc",
+   "name": "원자력 발전소",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "Match Preview | St. Louis CITY SC Heads to California to Face LAFC in Round One ",
-     "u": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-heads-to-california-to-face-lafc-in-round-one-game-2-on-saturday-at-bmo-stadium",
-     "press": "St. Louis CITY SC"
+     "t": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
+     "u": "https://www.hankyung.com/article/202611275161i",
+     "press": "한국경제"
     },
     {
-     "t": "City SC heads to Los Angeles for Game 2, hoping there won't be a Game 3",
-     "u": "https://www.stltoday.com/sports/professional/mls/city-sc/article_b79773d4-9f02-49b5-a430-1392fbbded2e.html",
-     "press": "STLtoday.com"
+     "t": "특징주, 현대건설-원자력발전소 해체 테마 상승세에 2.85% ↑",
+     "u": "https://stock.mk.co.kr/news/view/1207902",
+     "press": "매일경제 마켓"
     },
     {
-     "t": "Daniel Edelman, Jeon Sang-bin spark St. Louis City to 3-2 victory over LAFC to t",
-     "u": "https://www.ncnewsonline.com/sports/national_sports/daniel-edelman-jeon-sang-bin-spark-st-louis-city-to-3-2-victory-over-lafc/article_a7bb6a67-ac32-57a0-b13d-f8bfe452c410.html",
-     "press": "New Castle News"
+     "t": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
+     "u": "https://www.hankyung.com/article/2026112972671",
+     "press": "한국경제"
     }
    ]
   },
   {
-   "name": "연금",
-   "idx": 100,
+   "name": "골든 스테이트 대 la 클리퍼스",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "국민연금 적립금 202조 하늘로...\"주식시장 활성화시키려 만든 게 아냐\" [자막뉴스]",
-     "u": "https://www.ytn.co.kr/_ln/0134_202611280905291051",
-     "press": "YTN"
+     "t": "Clippers vs. Warriors Prediction, Odds and Best NBA Prop Bets for Sunday, Nov. 2",
+     "u": "https://www.si.com/betting/clippers-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-sunday-nov-29-2026",
+     "press": "Sports Illustrated"
     },
     {
-     "t": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
-     "u": "https://www.yna.co.kr/view/AKR20261127153400530",
-     "press": "연합뉴스"
+     "t": "How to watch Warriors vs. Clippers",
+     "u": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
+     "press": "Yahoo Sports"
     },
     {
-     "t": "국민연금 9월 말 수익률 13.28%…기금규모 1664조 원 [시그널]",
-     "u": "https://www.sedaily.com/article/20120030",
-     "press": "서울경제"
+     "t": "Game Preview: Warriors vs. Los Angeles Clippers - 11/29/26",
+     "u": "https://warriors.com/news/gameday-preview-20261129",
+     "press": "NBA.com"
     }
    ]
   },
   {
-   "name": "공매도",
+   "name": "부산 도시철도",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
+     "u": "https://view.asiae.co.kr/article/2026113009123922754",
+     "press": "아시아경제"
+    },
+    {
+     "t": "부산교통공사, 마술 공연으로 승강기 안전수칙 실천 유도",
+     "u": "https://m.joongdo.co.kr/view.php?key=20261130010010173",
+     "press": "중도일보"
+    },
+    {
+     "t": "마술 공연으로 시민들에게 승강기 안전수칙 전파",
+     "u": "https://www.safetynews.co.kr/news/articleView.html?idxno=251856",
+     "press": "안전신문"
+    }
+   ]
+  },
+  {
+   "name": "국세청",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
-     "u": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
-     "press": "YTN"
+     "t": "국세청, 최근 국세청 대변인, 조사1과장 등 3급 승진 등 관련 인사행보 면면(?)",
+     "u": "http://www.ontoday.kr/35560",
+     "press": "온투데이"
     },
     {
-     "t": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
-     "press": "마켓인"
+     "t": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화",
+     "u": "https://www.sejungilbo.com/news/articleView.html?idxno=61233",
+     "press": "세정일보"
     },
     {
-     "t": "이형일 부총리, 경제·금융 수장들과 환담",
-     "u": "https://www.news1.kr/photos/8235743",
-     "press": "뉴스1"
+     "t": "국세청, 稅政街 인사판세...대전 명석고, 한 시대를 풍미 했던, 3인 의 면면 들...비서실장, 세원정보과장, 대전청장 등등(?),공직은 다 ",
+     "u": "https://www.ontoday.kr/35481",
+     "press": "온투데이"
     }
    ]
   },
   {
-   "name": "골프",
-   "idx": 5,
+   "name": "위장 결혼",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "“비싸도 너무 비싸”…골프장서 싹 사라진 젊은 사람들, 어디로 갔나 봤더니",
-     "u": "https://www.sedaily.com/article/20118235",
-     "press": "서울경제"
+     "t": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
+     "u": "https://www.munhwa.com/article/11634970",
+     "press": "문화일보"
     },
     {
-     "t": "캐디들 떠난다는데…골프장 길고양이 밥은 이제 누가 주나",
-     "u": "https://www.joongang.co.kr/article/25482072",
-     "press": "중앙일보"
+     "t": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
+     "u": "https://www.hankyung.com/article/2026112973497",
+     "press": "한국경제"
     },
     {
-     "t": "한국골프소비자원 \"근로자 추정제 도입되면, 골프 캐디 일자리 대폭 줄어들 것\"",
-     "u": "https://www.mydaily.co.kr/page/view/2026112816451626026",
-     "press": "마이데일리"
+     "t": "“장모와도 결혼”…우크라 남성들, 징집 피하려 ‘위장혼인’ 의혹",
+     "u": "https://www.kyeonggi.com/article/20261129580432",
+     "press": "경기일보"
     }
    ]
   },
   {
-   "name": "사랑이 온다",
-   "idx": 5,
+   "name": "인천광역시의회",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
-     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
-     "press": "대한민국 대표 공영미디어 KBS"
+     "t": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
+     "u": "https://imnews.imbc.com/news/2026/society/article/6869453_36918.html",
+     "press": "MBC 뉴스"
     },
     {
-     "t": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
-     "u": "https://sports.khan.co.kr/article/202611282310003",
-     "press": "스포츠경향"
+     "t": "인천시의원, 소방공무원에 “놈” 모욕성 발언 논란",
+     "u": "https://www.donga.com/news/Society/article/all/20261130/135111927/2",
+     "press": "동아일보"
     },
     {
-     "t": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
-     "u": "https://enter.etoday.co.kr/news/view/305921",
-     "press": "비즈엔터"
+     "t": "인천시의회 행안위, 소방관 모욕 발언 논란에 “사실 왜곡...정정·공식 사과해야”",
+     "u": "https://www.kyeonggi.com/article/20261129580127",
+     "press": "경기일보"
     }
    ]
   },
   {
-   "name": "테슬라",
-   "idx": 5,
+   "name": "김세진",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "“현기차 뭐 했나?”…테슬라 최신 FSD에 한국인들 탄식 터진 이유 [핫클립]",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8723519",
+     "t": "여자배구 신생팀 SOOP, 도로공사 꺾고 8경기 만에 창단 첫 승",
+     "u": "https://imnews.imbc.com/news/2026/sports/article/6869474_36946.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "세터는 눈물, 감독은 물세례…역사적인 첫 승",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725472",
      "press": "KBS 뉴스"
     },
     {
-     "t": "[김장현의 테크와 사람] 〈114〉테슬라, 혁신 속도가 경쟁력이다",
-     "u": "https://www.etnews.com/20261126000112",
-     "press": "전자신문"
-    },
-    {
-     "t": "테슬라 FSD v15 – ‘와우 팩터’ 그 이상의 것인가",
-     "u": "https://auto.danawa.com/news/?Work=detail&no=6086490&NewsGroup=M",
-     "press": "다나와 자동차"
+     "t": "[사진]도로공사 마미, '이 악물고 때린다' - 머니투데이",
+     "u": "https://www.mt.co.kr/sports/2026/11/29/202611291728771527O",
+     "press": "머니투데이"
     }
    ]
   },
   {
-   "name": "lpga",
+   "name": "연합인포맥스",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
-     "u": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
-     "press": "Breast Cancer Research Foundation | BCRF"
+     "t": "\"63% 더 오른다\"더니 그날 팔았다…애널리스트의 두 얼굴",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447119",
+     "press": "연합인포맥스"
     },
     {
-     "t": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak ",
-     "u": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
-     "press": "Yahoo Sports"
+     "t": "'주가조작 패가망신' 엄단 국면에…현대차證 애널 차명거래 적발",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447118",
+     "press": "연합인포맥스"
     },
     {
-     "t": "Kim Kaufman plays on with perspective: ‘Life and golf don’t owe me anything’",
-     "u": "https://www.golfchannel.com/lpga/news/kim-kaufman-plays-on-with-perspective-after-breast-cancer",
-     "press": "Golf Channel"
+     "t": "이번주 데답 체크리스트(11/30~12/4): 반등 다음 주, 수출·ISM·고용보고서·마벨 실적 날짜별 정리",
+     "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261129210058813kh",
+     "press": "네이버 프리미엄콘텐츠"
     }
    ]
   },
   {
-   "name": "배우",
+   "name": "대한민국 국회 법제사법위원회",
    "idx": 5,
    "mv": "NEW",
-   "news": [
-    {
-     "t": "故 박민재, 오늘(29일) 사망 2주기…32세에 멈춘 배우의 꿈",
-     "u": "https://www.mk.co.kr/news/hot-issues/12220841",
-     "press": "매일경제"
-    },
-    {
-     "t": "`고려거란전쟁` 故 박민재, 중국 여행 중 심정지 사망…오늘(29일) 2주기",
-     "u": "https://www.mydaily.co.kr/page/view/2026112910074217660",
-     "press": "마이데일리"
-    },
-    {
-     "t": "\"아주 긴 여행 떠나게 됐다\" 故 박민재, 사망 2주기…'작은 아씨들'·'고려거란전쟁' 남긴 발자취",
-     "u": "http://www.tvdaily.co.kr/read.php3?aid=17959114091811595002",
-     "press": "티브이데일리"
-    }
-   ]
+   "news": []
   },
   {
-   "name": "사고",
+   "name": "토론토 블루제이스",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조 급파",
-     "u": "https://www.khan.co.kr/article/202611291006001",
-     "press": "경향신문"
-    },
-    {
-     "t": "인천 옹진군 대초지도 해상서 선박 충돌…해경, 긴급 대응",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1338053",
-     "press": "인천일보"
-    },
-    {
-     "t": "인천 대초지도 인근서 예인선·어선 충돌…해경, 긴급대응",
-     "u": "https://www.yna.co.kr/view/AKR20261129019300065",
-     "press": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "name": "예산",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "대구시, 장애인 복지 예산 14.8% 증액…돌봄 확대에 초점",
-     "u": "https://www.yna.co.kr/view/AKR20261129016700053",
+     "t": "MLB 좌완 모레혼, 불펜 최고액 1천540억원에 토론토와 5년 계약",
+     "u": "https://www.yna.co.kr/view/AKR20261129012700007",
      "press": "연합뉴스"
     },
     {
-     "t": "대구시, 내년 장애인 복지예산 6300억 편성…전국 첫 ‘주말·공휴일 활동지원’",
-     "u": "https://www.kukinews.com/article/view/kuk202611290011",
-     "press": "쿠키뉴스"
+     "t": "토론토가 미쳤어요! 1538억 역대 불펜 최고 계약, 이번 겨울 2876억 썼다 \"훌륭한 영입 성과\"",
+     "u": "https://www.chosun.com/sports/world-baseball/2026/11/29/MIZTQOBZGFSTSZBZMVTDKMRRGA/",
+     "press": "조선일보"
     },
     {
-     "t": "추경호 대구광역시장, 내년 장애인 복지 예산 6300억 편성...전년보다 14.8% 증액",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3766356",
-     "press": "국제뉴스"
+     "t": "추수감사절 연휴에도 멈추지 않은 FA 시장...이번주, 합의된 FA 계약 및 트레이드 총정리",
+     "u": "https://www.mlbkor.com/news/articleView.html?idxno=35555",
+     "press": "https://www.mlbkor.com/"
     }
    ]
   }
