@@ -1,210 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261130",
- "updated": "2026-11-30T11:23:45+09:00",
+ "targetDate": "20261201",
+ "updated": "2026-12-01T18:41:26+09:00",
  "list": [
   {
-   "name": "원자력 발전소",
+   "name": "성과급",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "폐원전 뜯었더니 1000조 쏟아졌다…'세계 최초' 노리는 한국 [김리안의 에네르기파WAR]",
-     "u": "https://www.hankyung.com/article/202611275161i",
-     "press": "한국경제"
+     "t": "삼성전자 노조, 내년 임단협 교섭 요구…창구 단일화까지 진통 예상",
+     "u": "https://www.khan.co.kr/article/202612011438001",
+     "press": "경향신문"
     },
     {
-     "t": "특징주, 현대건설-원자력발전소 해체 테마 상승세에 2.85% ↑",
-     "u": "https://stock.mk.co.kr/news/view/1207902",
-     "press": "매일경제 마켓"
+     "t": "삼성전자 전영현, 초기업노조와 봉사…\"DS부문 경영 순조로워\"",
+     "u": "http://www.inews24.com/view/2032108",
+     "press": "아이뉴스24"
     },
     {
-     "t": "고리 1호기 철거 본격화…1000조 원전 해체시장 조준",
-     "u": "https://www.hankyung.com/article/2026112972671",
-     "press": "한국경제"
+     "t": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시⋯ 이번에도 ‘성과급’ 뇌관",
+     "u": "https://www.kmib.co.kr/article/20261201501683",
+     "press": "국민일보"
     }
    ]
   },
   {
-   "name": "골든 스테이트 대 la 클리퍼스",
+   "name": "네이버페이",
    "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "Clippers vs. Warriors Prediction, Odds and Best NBA Prop Bets for Sunday, Nov. 2",
-     "u": "https://www.si.com/betting/clippers-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-sunday-nov-29-2026",
-     "press": "Sports Illustrated"
+     "t": "[대전 서구] 신규 '성심당 상품권' 추가 기념! 기부하고 네이버페이 2만원 받자!",
+     "u": "https://www.wegive.co.kr/event/eventDetail/874",
+     "press": "고향사랑기부제 위기브"
     },
     {
-     "t": "How to watch Warriors vs. Clippers",
-     "u": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
-     "press": "Yahoo Sports"
+     "t": "보령·서천에 15일까지 고향사랑기부하면 답례품 추가 증정",
+     "u": "https://www.yna.co.kr/view/AKR20261201064900063",
+     "press": "연합뉴스"
     },
     {
-     "t": "Game Preview: Warriors vs. Los Angeles Clippers - 11/29/26",
-     "u": "https://warriors.com/news/gameday-preview-20261129",
-     "press": "NBA.com"
+     "t": "제주에 고향사랑 기부하면 풍성한 혜택",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=849033",
+     "press": "제민일보"
     }
    ]
   },
   {
-   "name": "부산 도시철도",
+   "name": "디나미스원",
    "idx": 25,
    "mv": "NEW",
    "news": [
     {
-     "t": "부산교통공사, 마술로 전한 승강기 안전수칙… 시민 참여 캠페인 열어",
-     "u": "https://view.asiae.co.kr/article/2026113009123922754",
-     "press": "아시아경제"
+     "t": "넥슨게임즈 \"디나미스원, 내부 자료 무단 도용 확인···책임 물을 것\"",
+     "u": "https://www.globale.co.kr/news/articleView.html?idxno=41965",
+     "press": "글로벌E"
     },
     {
-     "t": "부산교통공사, 마술 공연으로 승강기 안전수칙 실천 유도",
-     "u": "https://m.joongdo.co.kr/view.php?key=20261130010010173",
-     "press": "중도일보"
+     "t": "[이슈] 넥슨게임즈 \"디나미스 원의 블루 아카이브 사보타주 증거 확보했다\"",
+     "u": "https://www.inven.co.kr/webzine/news/?news=324023",
+     "press": "인벤"
     },
     {
-     "t": "마술 공연으로 시민들에게 승강기 안전수칙 전파",
-     "u": "https://www.safetynews.co.kr/news/articleView.html?idxno=251856",
-     "press": "안전신문"
+     "t": "넥슨게임즈 ‘프로젝트 KV’ 수사 경과 공지… 포렌식 증거 일부 공개",
+     "u": "https://www.ipnn.co.kr/news/articleView.html?idxno=418482",
+     "press": "PNN"
     }
    ]
   },
   {
-   "name": "국세청",
-   "idx": 10,
+   "name": "첫 출근",
+   "idx": 25,
    "mv": "NEW",
    "news": [
     {
-     "t": "국세청, 최근 국세청 대변인, 조사1과장 등 3급 승진 등 관련 인사행보 면면(?)",
-     "u": "http://www.ontoday.kr/35560",
-     "press": "온투데이"
-    },
-    {
-     "t": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화",
-     "u": "https://www.sejungilbo.com/news/articleView.html?idxno=61233",
-     "press": "세정일보"
-    },
-    {
-     "t": "국세청, 稅政街 인사판세...대전 명석고, 한 시대를 풍미 했던, 3인 의 면면 들...비서실장, 세원정보과장, 대전청장 등등(?),공직은 다 ",
-     "u": "https://www.ontoday.kr/35481",
-     "press": "온투데이"
-    }
-   ]
-  },
-  {
-   "name": "위장 결혼",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "40대 아내와 이혼하고 60대 장모와 결혼…우크라서 빈번한 이유",
-     "u": "https://www.munhwa.com/article/11634970",
-     "press": "문화일보"
-    },
-    {
-     "t": "'장모님이 아내가 됐다'…막장 드라마인 줄 알았더니",
-     "u": "https://www.hankyung.com/article/2026112973497",
-     "press": "한국경제"
-    },
-    {
-     "t": "“장모와도 결혼”…우크라 남성들, 징집 피하려 ‘위장혼인’ 의혹",
-     "u": "https://www.kyeonggi.com/article/20261129580432",
-     "press": "경기일보"
-    }
-   ]
-  },
-  {
-   "name": "인천광역시의회",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "\"안하는 X는 뭐냐, 다시 해!\"‥'시의원 갑질' 분노 들끓자 해명이",
-     "u": "https://imnews.imbc.com/news/2026/society/article/6869453_36918.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "인천시의원, 소방공무원에 “놈” 모욕성 발언 논란",
-     "u": "https://www.donga.com/news/Society/article/all/20261130/135111927/2",
+     "t": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
+     "u": "https://www.donga.com/news/Society/article/all/20261130/135113207/1",
      "press": "동아일보"
     },
     {
-     "t": "인천시의회 행안위, 소방관 모욕 발언 논란에 “사실 왜곡...정정·공식 사과해야”",
-     "u": "https://www.kyeonggi.com/article/20261129580127",
-     "press": "경기일보"
+     "t": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
+     "u": "https://www.hani.co.kr/arti/society/society_general/1289709.html",
+     "press": "한겨레"
+    },
+    {
+     "t": "'2026 서강경제대상'에 박정수·정웅태",
+     "u": "https://www.hankyung.com/article/2026120127751",
+     "press": "한국경제"
     }
    ]
   },
   {
-   "name": "김세진",
+   "name": "청량리롯데캐슬하이루체",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "15억 아파트가 8억대…청량리 롯데캐슬 2일 '줍줍' 청약",
+     "u": "https://www.newsis.com/view/NISX20261201_0003890026",
+     "press": "뉴시스"
+    },
+    {
+     "t": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
+     "u": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html",
+     "press": "땅집고"
+    },
+    {
+     "t": "청량리 롯데캐슬 하이루체 불법행위재공급 줍줍 (’26. 12/2)",
+     "u": "https://homedubu.com/13109/",
+     "press": "홈두부"
+    }
+   ]
+  },
+  {
+   "name": "bangladesh vs south africa",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "여자배구 신생팀 SOOP, 도로공사 꺾고 8경기 만에 창단 첫 승",
-     "u": "https://imnews.imbc.com/news/2026/sports/article/6869474_36946.html",
-     "press": "MBC 뉴스"
+     "t": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat ",
+     "u": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
+     "press": "Cricinfo"
     },
     {
-     "t": "세터는 눈물, 감독은 물세례…역사적인 첫 승",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725472",
-     "press": "KBS 뉴스"
+     "t": "ODI series ripe for Bangladesh to end losing streak",
+     "u": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
+     "press": "Cricbuzz"
     },
     {
-     "t": "[사진]도로공사 마미, '이 악물고 때린다' - 머니투데이",
-     "u": "https://www.mt.co.kr/sports/2026/11/29/202611291728771527O",
+     "t": "Litton targets CWC27 build-up against South Africa",
+     "u": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
+     "press": "ICC"
+    }
+   ]
+  },
+  {
+   "name": "박보경",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
+     "u": "https://www.ytn.co.kr/_ln/0117_202611301028240783",
+     "press": "YTN"
+    },
+    {
+     "t": "나란히 청룡상 받은 신혜선·박보경, '대시'로 반가운 재회…이번엔 숙적",
+     "u": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011487290025",
      "press": "머니투데이"
+    },
+    {
+     "t": "'6살차' 신혜선·김준한, 부부된다..'진선규♥' 박보경까지 '대시' 라인업 확정[공식]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/01/HE2TOOLFHA3DCYRRMVSGIMLGHE/",
+     "press": "조선일보"
     }
    ]
   },
   {
-   "name": "연합인포맥스",
-   "idx": 5,
+   "name": "모두의 카드",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "\"63% 더 오른다\"더니 그날 팔았다…애널리스트의 두 얼굴",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447119",
-     "press": "연합인포맥스"
+     "t": "청소년도 ‘모두의카드’ 이용 가능…대중교통비 환급 혜택 확대",
+     "u": "https://gnews.gg.go.kr/news/news_detail.do?number=202612011001261037C048&s_code=C048",
+     "press": "경기도뉴스포털"
     },
     {
-     "t": "'주가조작 패가망신' 엄단 국면에…현대차證 애널 차명거래 적발",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447118",
-     "press": "연합인포맥스"
-    },
-    {
-     "t": "이번주 데답 체크리스트(11/30~12/4): 반등 다음 주, 수출·ISM·고용보고서·마벨 실적 날짜별 정리",
-     "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261129210058813kh",
-     "press": "네이버 프리미엄콘텐츠"
-    }
-   ]
-  },
-  {
-   "name": "대한민국 국회 법제사법위원회",
-   "idx": 5,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "토론토 블루제이스",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "MLB 좌완 모레혼, 불펜 최고액 1천540억원에 토론토와 5년 계약",
-     "u": "https://www.yna.co.kr/view/AKR20261129012700007",
+     "t": "전주시, 13∼18세 버스비 내달부터 20% 환급",
+     "u": "https://www.yna.co.kr/view/AKR20261130107700055",
      "press": "연합뉴스"
     },
     {
-     "t": "토론토가 미쳤어요! 1538억 역대 불펜 최고 계약, 이번 겨울 2876억 썼다 \"훌륭한 영입 성과\"",
-     "u": "https://www.chosun.com/sports/world-baseball/2026/11/29/MIZTQOBZGFSTSZBZMVTDKMRRGA/",
+     "t": "[기호TV] 청소년도 모두의카드…12월부터 만 13~18세 교통비 환급",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042612",
+     "press": "기호일보"
+    }
+   ]
+  },
+  {
+   "name": "기소",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "\"조작기소 특검, 법치 파괴 폭거\"... 前검사장들, 법률대응단 구성",
+     "u": "https://www.chosun.com/national/court_law/2026/12/01/6ASFD26XLFBWFLZVZS2HIYPYAE/",
      "press": "조선일보"
     },
     {
-     "t": "추수감사절 연휴에도 멈추지 않은 FA 시장...이번주, 합의된 FA 계약 및 트레이드 총정리",
-     "u": "https://www.mlbkor.com/news/articleView.html?idxno=35555",
-     "press": "https://www.mlbkor.com/"
+     "t": "[사설]이임성 조작기소 특검, 정치적 중립으로 진실 규명에 진력하길",
+     "u": "https://www.khan.co.kr/article/202612011807001",
+     "press": "경향신문"
+    },
+    {
+     "t": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
+     "u": "https://www.yna.co.kr/view/AKR20261201102100004",
+     "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "네이버 멤버십",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "네이버 멤버십 리브랜딩… 오프라인 결제 혜택 넓히고 20대 전용 '스무살클럽' 신설",
+     "u": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034932",
+     "press": "NAVERCorp."
+    },
+    {
+     "t": "네이버, 6년 만에 멤버십 리브랜딩…'스무살클럽' 신설",
+     "u": "https://www.etnews.com/20261201000159",
+     "press": "전자신문"
+    },
+    {
+     "t": "네이버 유료 구독 서비스, '네이버 멤버십'으로 재단장",
+     "u": "https://zdnet.co.kr/view/?no=20261201091244",
+     "press": "지디넷코리아"
     }
    ]
   }
