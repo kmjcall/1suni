@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261201",
- "updated": "2026-12-01T18:41:26+09:00",
+ "targetDate": "20261203",
+ "updated": "2026-12-03T01:33:30+09:00",
  "list": [
   {
-   "name": "성과급",
+   "name": "파울루 벤투",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "삼성전자 노조, 내년 임단협 교섭 요구…창구 단일화까지 진통 예상",
-     "u": "https://www.khan.co.kr/article/202612011438001",
+     "t": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
+     "u": "https://sports.khan.co.kr/article/202612021115003",
+     "press": "스포츠경향"
+    },
+    {
+     "t": "韓 축구 역사상 최초의 사건 벌어지나…'日 역대 최고 승률 명장' 모리야스, K리그 부임설 속 직접 입 열었다 \"여러 곳에서 문의 주고 계셔\"",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022664",
+     "press": "SPOTV NEWS"
+    },
+    {
+     "t": "'의미심장' 이영표, \"전북은 벤투 감독과의 루머가 시장에 많다\"...조원희·이근호 \"리그 전체로도 플러스 효과 있을 것\"",
+     "u": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553749648",
+     "press": "스포탈코리아"
+    }
+   ]
+  },
+  {
+   "name": "베스티",
+   "idx": 100,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "'유 퀴즈' 베스티, \"마지막 정산서에 마이너스 1억\"...해체 후 마주한 현실에 충격",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/02/2026120214047241241",
+     "press": "머니투데이"
+    },
+    {
+     "t": "13년 만에 차트 1위 찍더니…베스티 ‘연애의 조건’ 1억 스트리밍",
+     "u": "https://www.ytn.co.kr/_ln/0117_202612011124501646",
+     "press": "YTN"
+    },
+    {
+     "t": "'13년 역주행' 베스티, 화제의 무대 의상 \"아이브 스타일리스트 직접 섭외\" ('유퀴즈')",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GI3TMYRVMRRTSMJVGRSTGN3CMI/",
+     "press": "조선일보"
+    }
+   ]
+  },
+  {
+   "name": "서울지하철",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "지하철역 물품보관함 이용해 배송 서비스…주중 건당 7천400원",
+     "u": "https://www.yna.co.kr/view/AKR20261201083200004",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "서울교통공사, 지하철 물품보관함 활용 당일 배송",
+     "u": "https://www.sedaily.com/article/20121529",
+     "press": "서울경제"
+    },
+    {
+     "t": "서울 지하철역 물품보관함서 당일 배송 가능해진다",
+     "u": "https://www.munhwa.com/article/11635256",
+     "press": "문화일보"
+    }
+   ]
+  },
+  {
+   "name": "박수홍",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "박수홍, 친형 부부 상대 '98억 손배소' 1심 패소에 항소",
+     "u": "https://www.newsis.com/view/NISX20261202_0003892274",
+     "press": "뉴시스"
+    },
+    {
+     "t": "박수홍, 친형 부부 상대 '98억 소송' 끝까지 간다…1심 패소에 결국 항소",
+     "u": "https://www.chosun.com/entertainments/enter_general/2026/12/02/GEZWKNRSGEZWMNJWME2DIZDDMI/",
+     "press": "조선일보"
+    },
+    {
+     "t": "박수홍, 친형 부부 상대 98억대 손배소 1심 패소에 불복 항소",
+     "u": "https://www.news1.kr/society/court-prosecution/6373164",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "선박",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "인천항 선박 도착 예측 인공지능 활용 ‘오차 76% 감소’",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8727995",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
+     "u": "https://dbr.donga.com/kfocus/view/article_no/4051",
+     "press": "동아비즈니스리뷰"
+    },
+    {
+     "t": "인천항 ‘AI 선박 도착 예측 시간 서비스’ 도입…예측 오차 76% 줄었다",
+     "u": "https://www.khan.co.kr/article/202612021132001",
      "press": "경향신문"
+    }
+   ]
+  },
+  {
+   "name": "박보검",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…“즉시 중단”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728243",
+     "press": "KBS 뉴스"
     },
     {
-     "t": "삼성전자 전영현, 초기업노조와 봉사…\"DS부문 경영 순조로워\"",
-     "u": "http://www.inews24.com/view/2032108",
-     "press": "아이뉴스24"
+     "t": "박보검 항공편·숙소 정보까지 돈 받고 판다고?…결국 직접 나서 경고",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/02/2026120216412683448",
+     "press": "머니투데이"
     },
     {
-     "t": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시⋯ 이번에도 ‘성과급’ 뇌관",
-     "u": "https://www.kmib.co.kr/article/20261201501683",
+     "t": "옷 안에 손 넣고 몸 더듬고…박보검, 개인정보 판매 경고에 과거 팬들 만행 재조명[SC이슈]",
+     "u": "https://www.chosun.com/entertainments/enter_general/2026/12/02/GU3TKZTFGEZWIZLCGQ4GGYZZGQ/",
+     "press": "조선일보"
+    }
+   ]
+  },
+  {
+   "name": "박재현",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "'서프라이즈 간판' 박재현 \"月수입 150만원\" 이혼 생활고... 은퇴→베트남 카페서 50살에 '새 시작'",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRDIMBWMJRDIYRRMZTDIYRXHE/",
+     "press": "조선일보"
+    },
+    {
+     "t": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
+     "u": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855",
+     "press": "머니투데이"
+    },
+    {
+     "t": "\"50살에 신입, 인생 후반전 시작\"...TV서 안 보이던 '그 배우' 근황 보니",
+     "u": "https://economist.co.kr/article/view/ecn202611290009",
+     "press": "이코노미스트"
+    }
+   ]
+  },
+  {
+   "name": "저스틴",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Justin and Hailey Bieber Can’t Keep Their Hands off Each Other in Sweet Vacation",
+     "u": "https://people.com/justin-and-hailey-bieber-cant-keep-hands-off-each-other-sweet-photos-her-30th-birthday-the-bahamas-12288555",
+     "press": "People.com"
+    },
+    {
+     "t": "#TSRBaeWatch: #JustinBieber on the gram showing his wifey some loveeee 💗! ✍🏾: #T",
+     "u": "https://www.instagram.com/p/DgWBoOtjGbG/",
+     "press": "Instagram"
+    },
+    {
+     "t": "Hailey Bieber Celebrates Her 30th Birthday in a Micro Metallic Gold Bikini on Su",
+     "u": "https://www.instyle.com/hailey-bieber-30th-birthday-metallic-gold-bikini-bahamas-12279471",
+     "press": "InStyle"
+    }
+   ]
+  },
+  {
+   "name": "삼성디스플레이",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "삼성디스플레이, 日 명품 모니터에 QD올레드 공급",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/02/AEJFWPF56ZFBZDBWXR5XUEJ534/",
+     "press": "조선일보"
+    },
+    {
+     "t": "삼성D, '모니터계의 명품' 日 에이조에 QD-OLED 공급…B2B 공략",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01977846645674256",
+     "press": "마켓인"
+    },
+    {
+     "t": "삼성, 오스카 품은 日 에이조에 ‘QD-OLED’ 공급",
+     "u": "https://www.kmib.co.kr/article/20261201502158",
      "press": "국민일보"
     }
    ]
   },
   {
-   "name": "네이버페이",
-   "idx": 50,
+   "name": "박윤영",
+   "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "[대전 서구] 신규 '성심당 상품권' 추가 기념! 기부하고 네이버페이 2만원 받자!",
-     "u": "https://www.wegive.co.kr/event/eventDetail/874",
-     "press": "고향사랑기부제 위기브"
+     "t": "[단독] KT 40년 넘게 유지해온 '상무보' 직급 폐지, 박윤영 임원 감축 넘어 인사체계 손질",
+     "u": "https://www.businesspost.co.kr/BP?command=article_view&num=453471",
+     "press": "비즈니스포스트"
     },
     {
-     "t": "보령·서천에 15일까지 고향사랑기부하면 답례품 추가 증정",
-     "u": "https://www.yna.co.kr/view/AKR20261201064900063",
-     "press": "연합뉴스"
+     "t": "박윤영 KT, 4일 임원 인사…상무보 승진 없애고 젊은 조직으로",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=04352566645674584&mediaCodeNo=257",
+     "press": "이데일리"
     },
     {
-     "t": "제주에 고향사랑 기부하면 풍성한 혜택",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=849033",
-     "press": "제민일보"
-    }
-   ]
-  },
-  {
-   "name": "디나미스원",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "넥슨게임즈 \"디나미스원, 내부 자료 무단 도용 확인···책임 물을 것\"",
-     "u": "https://www.globale.co.kr/news/articleView.html?idxno=41965",
-     "press": "글로벌E"
-    },
-    {
-     "t": "[이슈] 넥슨게임즈 \"디나미스 원의 블루 아카이브 사보타주 증거 확보했다\"",
-     "u": "https://www.inven.co.kr/webzine/news/?news=324023",
-     "press": "인벤"
-    },
-    {
-     "t": "넥슨게임즈 ‘프로젝트 KV’ 수사 경과 공지… 포렌식 증거 일부 공개",
-     "u": "https://www.ipnn.co.kr/news/articleView.html?idxno=418482",
-     "press": "PNN"
-    }
-   ]
-  },
-  {
-   "name": "첫 출근",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
-     "u": "https://www.donga.com/news/Society/article/all/20261130/135113207/1",
-     "press": "동아일보"
-    },
-    {
-     "t": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
-     "u": "https://www.hani.co.kr/arti/society/society_general/1289709.html",
-     "press": "한겨레"
-    },
-    {
-     "t": "'2026 서강경제대상'에 박정수·정웅태",
-     "u": "https://www.hankyung.com/article/2026120127751",
-     "press": "한국경제"
-    }
-   ]
-  },
-  {
-   "name": "청량리롯데캐슬하이루체",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "15억 아파트가 8억대…청량리 롯데캐슬 2일 '줍줍' 청약",
-     "u": "https://www.newsis.com/view/NISX20261201_0003890026",
-     "press": "뉴시스"
-    },
-    {
-     "t": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
-     "u": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html",
-     "press": "땅집고"
-    },
-    {
-     "t": "청량리 롯데캐슬 하이루체 불법행위재공급 줍줍 (’26. 12/2)",
-     "u": "https://homedubu.com/13109/",
-     "press": "홈두부"
-    }
-   ]
-  },
-  {
-   "name": "bangladesh vs south africa",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat ",
-     "u": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
-     "press": "Cricinfo"
-    },
-    {
-     "t": "ODI series ripe for Bangladesh to end losing streak",
-     "u": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
-     "press": "Cricbuzz"
-    },
-    {
-     "t": "Litton targets CWC27 build-up against South Africa",
-     "u": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
-     "press": "ICC"
-    }
-   ]
-  },
-  {
-   "name": "박보경",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
-     "u": "https://www.ytn.co.kr/_ln/0117_202611301028240783",
-     "press": "YTN"
-    },
-    {
-     "t": "나란히 청룡상 받은 신혜선·박보경, '대시'로 반가운 재회…이번엔 숙적",
-     "u": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011487290025",
-     "press": "머니투데이"
-    },
-    {
-     "t": "'6살차' 신혜선·김준한, 부부된다..'진선규♥' 박보경까지 '대시' 라인업 확정[공식]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/01/HE2TOOLFHA3DCYRRMVSGIMLGHE/",
-     "press": "조선일보"
-    }
-   ]
-  },
-  {
-   "name": "모두의 카드",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "청소년도 ‘모두의카드’ 이용 가능…대중교통비 환급 혜택 확대",
-     "u": "https://gnews.gg.go.kr/news/news_detail.do?number=202612011001261037C048&s_code=C048",
-     "press": "경기도뉴스포털"
-    },
-    {
-     "t": "전주시, 13∼18세 버스비 내달부터 20% 환급",
-     "u": "https://www.yna.co.kr/view/AKR20261130107700055",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "[기호TV] 청소년도 모두의카드…12월부터 만 13~18세 교통비 환급",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042612",
-     "press": "기호일보"
-    }
-   ]
-  },
-  {
-   "name": "기소",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "\"조작기소 특검, 법치 파괴 폭거\"... 前검사장들, 법률대응단 구성",
-     "u": "https://www.chosun.com/national/court_law/2026/12/01/6ASFD26XLFBWFLZVZS2HIYPYAE/",
-     "press": "조선일보"
-    },
-    {
-     "t": "[사설]이임성 조작기소 특검, 정치적 중립으로 진실 규명에 진력하길",
-     "u": "https://www.khan.co.kr/article/202612011807001",
-     "press": "경향신문"
-    },
-    {
-     "t": "법무장관·특검…李대통령 공소취소 향한 '두개의 문' 열리나",
-     "u": "https://www.yna.co.kr/view/AKR20261201102100004",
-     "press": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "name": "네이버 멤버십",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "네이버 멤버십 리브랜딩… 오프라인 결제 혜택 넓히고 20대 전용 '스무살클럽' 신설",
-     "u": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034932",
-     "press": "NAVERCorp."
-    },
-    {
-     "t": "네이버, 6년 만에 멤버십 리브랜딩…'스무살클럽' 신설",
-     "u": "https://www.etnews.com/20261201000159",
-     "press": "전자신문"
-    },
-    {
-     "t": "네이버 유료 구독 서비스, '네이버 멤버십'으로 재단장",
-     "u": "https://zdnet.co.kr/view/?no=20261201091244",
-     "press": "지디넷코리아"
+     "t": "KT새노조, 박윤영 사장에 “구조조정 인사 회귀 멈춰라”…노사 유착 의혹도",
+     "u": "https://news.ifm.kr/news/articleView.html?idxno=485681",
+     "press": "경인방송 뉴스"
     }
    ]
   }
