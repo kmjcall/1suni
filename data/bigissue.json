@@ -2,227 +2,195 @@
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
  "targetDate": "20261204",
- "updated": "2026-12-04T05:53:12+09:00",
+ "updated": "2026-12-04T19:29:55+09:00",
  "list": [
   {
-   "name": "젠슨 황",
+   "name": "조희대 탄핵",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "[현장영상+] 젠슨 황 미 상원 공개 청문회 시작...또 모르쇠 일관?",
-     "u": "https://www.ytn.co.kr/_ln/0104_202612040048579494",
-     "press": "YTN"
-    },
-    {
-     "t": "\"트럼프, 中 칩 판매수익 절반 요구\" 엔비디아 의회 증언 파장",
-     "u": "https://www.mt.co.kr/world/2026/12/04/2026120320044232296",
-     "press": "머니투데이"
-    },
-    {
-     "t": "젠슨 황 “기밀취급 인가 있었지만 앨리스 황 관계 보고안해”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8729857",
-     "press": "KBS 뉴스"
-    }
-   ]
-  },
-  {
-   "name": "토트넘 대 풀럼",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "경기 프리뷰: 토트넘 vs 풀럼, 12월 4일 새벽 3시: 승리의 기세를 이어갈 것인가.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-tottenham-vs-fulham-3h00-ngay-4-12-thua-thang-xong-len",
-     "press": "Vietnam.vn"
-    },
-    {
-     "t": "토트넘 vs 풀럼 경기 예측: 우승 경쟁의 뜨거운 화제",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tottenham-vs-fulham-diem-nong-cuoc-dua-top-dau",
-     "press": "Vietnam.vn"
-    },
-    {
-     "t": "풀럼 경기 결과·일정·기록 (11월 29일) | All Football",
-     "u": "https://m.dongqiudi.com/ko/team/50000520",
-     "press": "懂球帝"
-    }
-   ]
-  },
-  {
-   "name": "주거",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "IPARK현대산업개발, 서울시와 주거 취약가구 겨울나기 지원",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03447286645674912",
-     "press": "마켓인"
-    },
-    {
-     "t": "IPARK현대산업개발, 서울 은평구 취약가정 주거환경 개선",
-     "u": "https://www.lawissue.co.kr/view.php?ud=20261203161243216567191f6c6e_12",
-     "press": "로이슈"
-    },
-    {
-     "t": "IPARK현대산업개발, 서울시와 취약계층 주거환경 개선...장판·창호 교체",
-     "u": "https://www.newspim.com/news/view/20261203001120",
-     "press": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "name": "탄핵",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "조희대 탄핵에 무게 싣는 민주당…당내 회의론도 꿈틀",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1290464.html",
+     "t": "[속보] 전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+     "u": "https://www.hani.co.kr/arti/society/society_general/1290618.html",
      "press": "한겨레"
     },
     {
-     "t": "서울중앙지법, 7일 ’대법원장 탄핵 규탄’ 논의",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261204053223bae",
-     "press": "연합뉴스TV"
+     "t": "침묵 깬 조희대 “헌법 책무 다할 것”…전국법원장 “부당탄핵 단호히 반대”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730487",
+     "press": "KBS 뉴스"
     },
     {
-     "t": "전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무",
-     "u": "https://newstapa.org/article/oEKkI",
-     "press": "뉴스타파"
+     "t": "전국법원장회의, '사법권 독립' 현안 논의하기로",
+     "u": "https://imnews.imbc.com/news/2026/society/article/6871025_36918.html",
+     "press": "MBC 뉴스"
     }
    ]
   },
   {
-   "name": "슈퍼맨이 돌아왔다",
+   "name": "김건학",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인",
+     "u": "https://www.khan.co.kr/article/202612041339011",
+     "press": "경향신문"
+    },
+    {
+     "t": "세종 피의자 '35살 김건학'...피해자 2년 넘게 스토킹",
+     "u": "https://www.ytn.co.kr/_ln/0115_202612041853048103",
+     "press": "YTN"
+    },
+    {
+     "t": "발언하는 최은옥 교육부 장관 직무대행",
+     "u": "https://mobile.newsis.com/photo/NISI20261204_0021556215",
+     "press": "뉴시스"
+    }
+   ]
+  },
+  {
+   "name": "주사",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
+     "u": "https://www.newsis.com/view/NISX20261204_0003896139",
+     "press": "뉴시스"
+    },
+    {
+     "t": "‘주사이모’ 지목 A씨 또 전현무 저격 “SBS ‘연예대상’ MC는 언론 카르텔”",
+     "u": "https://sports.khan.co.kr/article/202612041743003",
+     "press": "스포츠경향"
+    },
+    {
+     "t": "주사이모, 전현무 또 저격…연말 시상식 두고 \"언론 카르텔\" 주장 [MD이슈]",
+     "u": "https://www.mydaily.co.kr/page/view/2026120414493559835",
+     "press": "마이데일리"
+    }
+   ]
+  },
+  {
+   "name": "사이드카",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "6거래일간 17% 오른 코스피, 하루 만에 5%↓…증시 부진 이어질까",
+     "u": "https://www.mt.co.kr/stock/2026/12/04/2026120416220724557",
+     "press": "머니투데이"
+    },
+    {
+     "t": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/6870993_36932.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108",
+     "press": "연합인포맥스"
+    }
+   ]
+  },
+  {
+   "name": "욕망의 덫",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "'46세' 한다감, 출산 50일만 둘째 계획?…\"또 준비해야\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/03/2026120308244288034",
-     "press": "머니투데이"
+     "t": "“ 사실은 나도... ” 전혜원에게 입양 사실을 고백하는 윤해영 [욕망의 덫] | KBS 261203 방송",
+     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026197380-01-000_MFSC1&program_code=T2026-0209&program_id=PS-2026197380-01-000&section_code=03&broadcast_complete_yn=N&section_id=27853",
+     "press": "대한민국 대표 공영미디어 KBS"
     },
     {
-     "t": "‘47세 출산’ 한다감, 출산 50일 만 둘째 계획 고백 “지금부터라도”",
-     "u": "https://sports.khan.co.kr/article/202612022321003",
-     "press": "스포츠경향"
+     "t": "KBS2 일일드라마 '욕망의 덫' 70회 줄거리·71회 예고",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3771710",
+     "press": "국제뉴스"
     },
     {
-     "t": "'슈돌' 한다감, 출산 50일 만에 둘째 준비 \"체력은 국력\"",
-     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/526812",
-     "press": "iMBC 연예"
+     "t": "‘욕망의 덫’ 70회 은설 증거 수집…71회 정선 고백",
+     "u": "https://www.jejutwn.com/news/article.html?no=465181",
+     "press": "제주교통복지신문"
     }
    ]
   },
   {
-   "name": "양민혁",
+   "name": "굿모닝충청",
+   "idx": 5,
+   "mv": "NEW",
+   "news": []
+  },
+  {
+   "name": "김병만",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "[오피셜] ‘韓축구 희소식’ 공식발표, “군 면제만 보고 뛰었다” 망언으로 공분 산 양민혁 입지 되찾을 기회…‘5경기 무승’ 베스테를로, 사령탑",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E9%9F%93%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%92%E1%85%B4%E1%84%89%E1%85%A9%E1%84%89%E1%85%B5%E1%86%A8-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD--%E1%84%80%E1%85%AE%E1%86%AB-%E1%84%86%E1%85%A7%E1%86%AB%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A1%E1%86%AB-%E1%84%87%E1%85%A9%E1%84%80%E1%85%A9-%E1%84%84%E1%85%B1%E1%84%8B%E1%85%A5%E1%86%BB%E1%84%83%E1%85%A1-%E1%84%86%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB-%E1%84%89%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%AC%E1%84%8E%E1%85%A1%E1%86%BD%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC--5%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%87%E1%85%A6%E1%84%89%E1%85%B3%E1%84%90%E1%85%A6%E1%84%85%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A9-%E1%84%89%E1%85%A1%E1%84%85%E1%85%A7%E1%86%BC%E1%84%90%E1%85%A1%E1%86%B8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%B5%E1%86%AF/bltbfe4ed75e2b30745",
-     "press": "Goal.com"
+     "t": "\"아들 좀 살려줘라\"…김병만, 13년만에 아내 만났다",
+     "u": "https://www.newsis.com/view/NISX20261201_0003889770",
+     "press": "뉴시스"
     },
     {
-     "t": "[오피셜]'병역 특례' 받고 사라진 양민혁에 찾아온 마지막 기회...\"강렬한 모습 안보여\" 혹평하던 샤라이 감독 전격 경질",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/01/MUZDAN3EMI4WGNZWMIYWMNLEGM/",
+     "t": "'재혼' 김병만 \"현 아내, 母 권유로 다시 만나\"",
+     "u": "https://www.segye.com/newsView/20261201501515",
+     "press": "세계일보"
+    },
+    {
+     "t": "'모친상' 김병만, 뒤늦게 알려진 재혼 비화..母의 마지막 부탁 '먹먹' [핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MI4WEZDBGZRGKZRXMEZWCNBWHA/",
      "press": "조선일보"
-    },
-    {
-     "t": "'군 면제 발언 논란' 양민혁 공개 질타 \"경기 강도 부족\" 쓴소리 감독 떠났다…벨기에 임대팀 감독 교체 → 생존 위기서 새 국면",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022756",
-     "press": "SPOTV NEWS"
     }
    ]
   },
   {
-   "name": "토트넘",
+   "name": "황하나",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "EPL 역대 최초 한국인 동상? 심지어 손흥민 토트넘 최초?… 스퍼스웹 \"SON, 케인보다 적합한 이유 있다\"",
-     "u": "https://www.sportschosun.com/football/2026-12-03/202612030100026510001680",
+     "t": "'출산' 황하나, 남편 정체 공개됐다 \"20대·운동선수 아닌 40대 사업가\"",
+     "u": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100029310001990",
      "press": "스포츠조선"
     },
     {
-     "t": "“해리 케인보다 손흥민 동상이 먼저다” 10년 헌신 인정 받을까…토트넘 동상 건립 절차 본격화",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101732",
-     "press": "포포투"
+     "t": "엄마 된 황하나, ‘마약 사건’ 항소심 출석…“아이 잘 크고 있다”",
+     "u": "https://www.mk.co.kr/news/hot-issues/12224325",
+     "press": "매일경제"
     },
     {
-     "t": "손흥민, 토트넘 역사상 최초 동상의 주인공 되나…2027년 1월 본격 논의→\"케인과 달리 전성기 전체를 토트넘에서 보냈다\"",
-     "u": "https://m.news.nate.com/view/20261203n39807",
-     "press": "네이트"
-    }
-   ]
-  },
-  {
-   "name": "조명우",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "조명우 ‘3쿠션월드컵 왕중왕’ 2연패 유력…후르가다대회 남겨놓고 2위 멕스와 52점차",
-     "u": "https://mkbn.mk.co.kr/news/sports/12224872",
-     "press": "mkbn.mk.co.kr"
-    },
-    {
-     "t": "'천재' 코드로가 월드컵 당구에 복귀한다: 트란 꾸옛 치엔과의 대결을 기다리고 있는가?",
-     "u": "https://www.vietnam.vn/ko/thien-tai-caudron-tai-xuat-world-cup-billiards-cho-man-dung-do-tran-quyet-chien",
-     "press": "Vietnam.vn"
-    },
-    {
-     "t": "트란 꾸엣 치엔은 왜 후르가다 월드컵 당구 본선에 와일드카드 자격으로 출전하지 못했나요?",
-     "u": "https://www.vietnam.vn/ko/tran-quyet-chien-khong-duoc-dac-cach-vao-vong-chinh-world-cup-billiards-hurghada-tai-sao",
-     "press": "Vietnam.vn"
-    }
-   ]
-  },
-  {
-   "name": "토트넘 홋스퍼 fc",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "‘충격-독점 보도’ 손흥민 토트넘 이적→‘뒷거래 비밀 상업 계약’ 맺었다···스퍼스 “계약 존재는 인정, 다만 ...",
-     "u": "https://sports.khan.co.kr/article/202612021111003",
-     "press": "스포츠경향"
-    },
-    {
-     "t": "英 단독 보도! 손흥민도 몰랐던 '충격 비하인드' 있나, 토트넘 이적 '비밀 계약' 주장 등장...\"별도 수익 챙겼나\" 주장까지",
-     "u": "https://www.sportschosun.com/football/2026-12-03/202612030100023730001468",
-     "press": "스포츠조선"
-    },
-    {
-     "t": "손흥민 이적 때 비밀계약 파문! 토트넘, 前 에이전트 때문에 징계 받나→\"한국 매출 일부 받는다\" 11년 만에 들통 났다…英 당국 조사 착수",
-     "u": "https://www.xportsnews.com/article/2225004",
-     "press": "엑스포츠뉴스"
-    }
-   ]
-  },
-  {
-   "name": "포포투",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "MVP는 김진수? 이동경?‥'지지 호소 편지'까지 등장",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870801_37004.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "‘사상 첫 3년 연속 수상 도전’ 이동경, ‘강원 공격 선봉’ 김대원, ‘서울 우승 주역’ 정승원…1997년생들의 각축전, 동료들이 선택한 K리",
-     "u": "https://sports.donga.com/sports/article/all/20261202/135131568/1",
+     "t": "‘박유천 前 여친’ 황하나, 엄마 돼 다시 법정에…남편도 동행",
+     "u": "https://sports.donga.com/ent/article/all/20261202/135128518/1",
      "press": "스포츠동아"
-    },
-    {
-     "t": "\"인천 축구 얼마나 좋았는지 알리고 싶어\"...'승격팀의 엔진' 서재민, 영플레이어상 의지도 '팀'을 향했다[현장인터뷰]",
-     "u": "https://www.sportschosun.com/football/2026-12-02/202612020100018000001019",
-     "press": "스포츠조선"
     }
    ]
+  },
+  {
+   "name": "김용현",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
+     "u": "https://www.khan.co.kr/article/202612041554001",
+     "press": "경향신문"
+    },
+    {
+     "t": "尹 ’평양 무인기’ 2심 징역 23년…1심보다 7년 줄어",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261204185500qRP",
+     "press": "연합뉴스TV"
+    },
+    {
+     "t": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형",
+     "u": "https://news.jtbc.co.kr/article/NB12331394",
+     "press": "JTBC"
+    }
+   ]
+  },
+  {
+   "name": "001440",
+   "idx": 5,
+   "mv": "NEW",
+   "news": []
   }
  ]
 }
