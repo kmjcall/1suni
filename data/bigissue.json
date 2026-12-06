@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261205",
- "updated": "2026-12-05T11:44:49+09:00",
+ "targetDate": "20261206",
+ "updated": "2026-12-06T11:00:24+09:00",
  "list": [
   {
-   "name": "땅집고",
+   "name": "드라마",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "현금 2550억으로 강남 애플 건물 사들인 '20대 자매' 정체 보니…",
-     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
-     "press": "땅집고"
-    },
-    {
-     "t": "[초점] 유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 By 알파경제 alphabiz",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2199044",
-     "press": "Investing.com 한국어"
-    },
-    {
-     "t": "넥슨 계열 와이즈키즈, 강남 역삼동 토지·건물 2550억원에 취득",
-     "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719365",
-     "press": "디지털투데이"
-    }
-   ]
-  },
-  {
-   "name": "이란",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
-     "u": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
-     "press": "조선일보"
-    },
-    {
-     "t": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
-     "u": "https://www.khan.co.kr/article/202612050828001",
+     "t": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+     "u": "https://www.khan.co.kr/article/202612060317001",
      "press": "경향신문"
     },
     {
-     "t": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
-     "u": "https://imnews.imbc.com/news/2026/world/article/6871148_36925.html",
-     "press": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "name": "비상계엄",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "김선수 전 대법관 긴급 기고 “계엄의 밤 여의도로 달려간 법관이 있었는가”",
-     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
-     "press": "시사IN"
-    },
-    {
-     "t": "김선수 전 대법관 “법원의 내란 극복 의지 의심케 하는 정황 이어져”",
-     "u": "https://www.gobalnews.com/news/articleView.html?idxno=203223",
-     "press": "고발뉴스닷컴"
-    },
-    {
-     "t": "법관들이 '최상목·이상민·재제청' 결자해지 촉구하라",
-     "u": "https://www.mindlenews.com/news/articleView.html?idxno=23474",
-     "press": "세상을 바꾸는 시민언론 민들레"
-    }
-   ]
-  },
-  {
-   "name": "방탄소년단",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "기안84 \"마감 닥치면 창작 욕구 폭발\"",
-     "u": "https://www.newsis.com/view/NISX20261205_0003896954",
-     "press": "뉴시스"
-    },
-    {
-     "t": "코드 쿤스트, 배우 김고은 지원사격도 받았다…비주얼 아트워크 공개",
-     "u": "https://www.news1.kr/entertain/music/6377071",
-     "press": "뉴스1"
-    }
-   ]
-  },
-  {
-   "name": "이혜영",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "“돈 한 푼 안 쓸 것”이라더니…이혜영, 루이비통 VIP룸서 ‘2000만 원’ 즉석 플렉스",
-     "u": "https://sports.khan.co.kr/article/202612031953003",
-     "press": "스포츠경향"
-    },
-    {
-     "t": "'재혼' 이혜영, 루이비통 VIP룸서 '자산가 남편♥' 언급 \"사주길 잘했다 생각할 것\"",
-     "u": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100026760001694",
-     "press": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "name": "영공",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
-     "u": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
-     "press": "YTN"
-    },
-    {
-     "t": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
-     "u": "https://www.yna.co.kr/view/AKR20261204005800071",
+     "t": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+     "u": "https://www.yna.co.kr/view/AKR20261205054452005",
      "press": "연합뉴스"
     },
     {
-     "t": "인접국까지 넘어온 러 미사일 피해…나토, ‘선제적 격추’ 놓고 의견 분분",
-     "u": "https://www.khan.co.kr/article/202612032049015",
-     "press": "경향신문"
+     "t": "‘미스터 션샤인’ 원로배우 이호재 별세…향년 85세",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/527189",
+     "press": "iMBC 연예"
     }
    ]
   },
   {
-   "name": "단체교섭",
-   "idx": 5,
+   "name": "성과급",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "포스코 노사, 5개월 만에 단체교섭 마무리…\"상생·화합으로 철강위기 돌파\"",
-     "u": "https://www.hankyung.com/article/202612025356i",
-     "press": "한국경제"
+     "t": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+     "u": "https://www.yna.co.kr/view/AKR20261205039100003",
+     "press": "연합뉴스"
     },
     {
-     "t": "포스코 ‘기본급 2.6% 인상’ 협상 타결",
-     "u": "https://www.donga.com/news/Economy/article/all/20261202/135132958/2",
-     "press": "동아일보"
+     "t": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
+     "press": "마켓인"
     },
     {
-     "t": "[기자수첩] 포스코 노사, 갈등 넘어 상생의 길로… 위기 극복 위한 '아름다운 동행'에 박수를!",
-     "u": "https://www.polinews.co.kr/news/articleView.html?idxno=749847",
-     "press": "폴리뉴스 Polinews"
+     "t": "삼성전자 전삼노, 반도체 특별성과급 재협상 추진…DS 대의원 전원 사퇴",
+     "u": "https://www.ajunews.com/view/20261206094908088",
+     "press": "아주경제"
     }
    ]
   },
   {
-   "name": "학교 폭력",
+   "name": "kf-21 보라매",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
-     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
-     "press": "뉴스타운"
+     "t": "中, '유·무인 겸용' 신형 스텔스 전투기 개발 추진",
+     "u": "https://www.yna.co.kr/view/AKR20261204036500009",
+     "press": "연합뉴스"
     },
     {
-     "t": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
-     "u": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
-     "press": "일간투데이"
+     "t": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
+     "press": "글로벌이코노믹"
     },
     {
-     "t": "인천시교육청, 학교폭력 피해학생 31명 심리치유 지원",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3772285",
-     "press": "국제뉴스"
+     "t": "中, 에어쇼 앞두고 미공개 스텔스 무인기 2종 공개",
+     "u": "https://www.newsis.com/view/NISX20261203_0003894153",
+     "press": "뉴시스"
     }
    ]
   },
   {
-   "name": "정동영",
+   "name": "연말정산",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "강경화 주미대사, 안보라인 교체에 “미국, 긍정적 모멘텀 기대 분위기”",
-     "u": "https://www.khan.co.kr/article/202612041824001",
-     "press": "경향신문"
-    },
-    {
-     "t": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전\"",
-     "u": "https://www.mt.co.kr/politics/2026/12/04/2026120417484870154",
+     "t": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+     "u": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
      "press": "머니투데이"
     },
     {
-     "t": "기자간담회하는 강경화 주미대사",
-     "u": "https://mobile.newsis.com/photo/NISI20261204_0021556228",
+     "t": "“이게 웬 돈이야? 1억 넘게 꽂혔다” 직장인들 깜짝…편하게 받으려면",
+     "u": "https://www.sedaily.com/article/20123133",
+     "press": "서울경제"
+    },
+    {
+     "t": "[짠富테크] 홈택스만 믿었다간…연말정산 환급금 놓친다",
+     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=905599",
+     "press": "뉴스웍스"
+    }
+   ]
+  },
+  {
+   "name": "축구",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "FIFA-AFC 실사단 \"축구협회장 선거, 내년 상반기 중\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871229_37004.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "[분석] FIFA가 멈춰 세운 ‘2만 표’…축협 독립은 누구를 위한 것인가",
+     "u": "https://v.daum.net/v/5HCo4t2uEO",
+     "press": "Daum"
+    }
+   ]
+  },
+  {
+   "name": "뉴잉글랜드 대 콜럼버스 크루",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
+     "press": "Vietnam.vn"
+    },
+    {
+     "t": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
+     "u": "https://m.dongqiudi.com/ko/live/4675439",
+     "press": "懂球帝"
+    },
+    {
+     "t": "뉴잉글랜드 레벌루션 대 콜럼버스 크루 실시간 중계 – 경기 시간, 라인업 & 라이브 스코어 (MLS) | All Football",
+     "u": "https://m.dongqiudi.com/ko/live/new-england-vs-columbus-sc/50002006-50002007",
+     "press": "懂球帝"
+    }
+   ]
+  },
+  {
+   "name": "대한민국의 전시작전권 전환",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+     "u": "https://www.yna.co.kr/view/AKR20261205039600004",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "전시작전권 환수 국민대회",
+     "u": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
+     "press": "뉴시스"
+    },
+    {
+     "t": "허세 섞인 국방 장관 설화… 한미 동맹 근간을 흔들다",
+     "u": "https://www.chosun.com/international/us/2026/12/04/DFRD6IFAYVAYVAJP4W6PRF7KQ4/",
+     "press": "조선일보"
+    }
+   ]
+  },
+  {
+   "name": "봉평터널",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0103_202612052156164819_005.html",
+     "press": "YTN"
+    },
+    {
+     "t": "강원 횡성군 중앙고속도로 삼마치 터널 인근에서 차량 넘어져‥1명 부상",
+     "u": "https://imnews.imbc.com/news/2026/society/article/6871201_36918.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "겨울비에 미끄러져 '쾅'…강풍에 항공편·배편도 결항",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879158",
+     "press": "SBS 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "별자리",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
+     "u": "https://www.ytn.co.kr/_ln/0121_202612060000000001",
+     "press": "YTN"
+    },
+    {
+     "t": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
+     "u": "https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/",
+     "press": "조선일보"
+    },
+    {
+     "t": "[녹유 오늘의 운세] 73년생 미루고 있던 계획 출발선에 서요",
+     "u": "https://www.newsis.com/view/NISX20261128_0003887256",
      "press": "뉴시스"
     }
    ]
   },
   {
-   "name": "킨텍스",
+   "name": "마진 콜",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "국내 최대 애니메이션·게임 축제 'AGF 2026' 개막",
-     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
-     "press": "뉴스타운"
+     "t": "메이플파이낸스(SYRUP), 추가 담보 요구 14건 해소…강제청산 0건",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=850154",
+     "press": "제민일보"
     },
     {
-     "t": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
-     "u": "https://www.etnews.com/20261205000045",
-     "press": "전자신문"
+     "t": "\"비트코인 급락에 업계 전반 마진콜\" 메이플파이낸스",
+     "u": "https://economybloc.com/news/130033/",
+     "press": "이코노미블록"
     },
     {
-     "t": "SOOP \"버추얼 콘텐츠로 성장 돌파구\"…자체 버추얼그룹 추진",
-     "u": "https://www.yna.co.kr/view/AKR20261204151800017",
-     "press": "연합뉴스"
+     "t": "엑스알피, 강제청산 0.70달러 마지노선⋯메이플파이낸스 9660만달러 대출 비상",
+     "u": "https://www.blockmedia.co.kr/archives/1174985",
+     "press": "블록미디어"
     }
    ]
   }
