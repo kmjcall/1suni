@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261206",
- "updated": "2026-12-06T11:00:24+09:00",
+ "targetDate": "20261207",
+ "updated": "2026-12-07T11:13:07+09:00",
  "list": [
   {
-   "name": "드라마",
+   "name": "강유정",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "생의 마지막까지 무대에 …원로배우 이호재 별세",
-     "u": "https://www.khan.co.kr/article/202612060317001",
-     "press": "경향신문"
+     "t": "경찰, 강유정 '정치후원금 전별금 지급' 고발 사건 종로서 배당",
+     "u": "https://www.newsis.com/view/NISX20261207_0003897882",
+     "press": "뉴시스"
     },
     {
-     "t": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
-     "u": "https://www.yna.co.kr/view/AKR20261205054452005",
-     "press": "연합뉴스"
+     "t": "경찰, 강유정 후보자 ‘정치자금법 위반 혐의’ 수사 착수",
+     "u": "https://biz.chosun.com/topics/topics_social/2026/12/07/EJYSESFK4ZDODNNZVGKNATWD3M/",
+     "press": "Chosunbiz"
     },
     {
-     "t": "‘미스터 션샤인’ 원로배우 이호재 별세…향년 85세",
-     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/527189",
-     "press": "iMBC 연예"
+     "t": "[단독] 후원금으로 산 아이패드·맥북…강유정, '200만원 셀프 매입'",
+     "u": "https://www.nocutnews.co.kr/news/6617484",
+     "press": "노컷뉴스"
     }
    ]
   },
   {
-   "name": "성과급",
+   "name": "샘 올트먼",
+   "idx": 100,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+     "press": "AI타임스"
+    },
+    {
+     "t": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
+     "u": "https://www.mt.co.kr/tech/2026/12/07/2026120708320681109",
+     "press": "머니투데이"
+    },
+    {
+     "t": "샘 올트먼 오픈AI CEO “AI 특이점 눈앞”…1,000년 과학 발전 1년으로 압축 전망",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=850569",
+     "press": "제민일보"
+    }
+   ]
+  },
+  {
+   "name": "일본 엔",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "100엔당 820원 환율, 19년 만에 최저 \"돈 쓰는 맛 나요\"",
+     "u": "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/",
+     "press": "조선일보"
+    },
+    {
+     "t": "원화에도 밀린 엔화‥\"한국 여행도 그림의 떡\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871395_37012.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
+     "u": "https://www.hankyung.com/article/2026120728457",
+     "press": "한국경제"
+    }
+   ]
+  },
+  {
+   "name": "피클",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+     "u": "https://www.ytn.co.kr/_ln/0103_202612070914437002",
+     "press": "YTN"
+    },
+    {
+     "t": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
+     "u": "https://www.yna.co.kr/view/AKR20261207049900030",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "[단독]“AI 비서 상담전화 받으면 현타 온다”…노동부 고객센터, 앞으로 상담 제한",
+     "u": "https://www.khan.co.kr/article/202612070600081",
+     "press": "경향신문"
+    }
+   ]
+  },
+  {
+   "name": "오클라호마시티 대 la 레이커스",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "What happened to Luka Doncic? Lakers star enters locker room in OKC game",
+     "u": "https://basketnews.com/news-260821-what-happened-to-luka-doncic-lakers-star-exits-okc-game-with-injury.html",
+     "press": "BasketNews.com"
+    },
+    {
+     "t": "“For Him, It’s Free Throws”: Thunder HC Mark Daigneault Reveals Key to Containin",
+     "u": "https://sports.yahoo.com/nba/articles/him-free-throws-thunder-hc-025347942.html",
+     "press": "Yahoo Sports"
+    },
+    {
+     "t": "Luka Doncic Injury: Exits Sunday's game",
+     "u": "https://www.rotowire.com/basketball/headlines/luka-doncic-injury-exits-sundays-game-542566",
+     "press": "RotoWire"
+    }
+   ]
+  },
+  {
+   "name": "해장와퍼",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-     "u": "https://www.yna.co.kr/view/AKR20261205039100003",
+     "t": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시",
+     "u": "https://www.ddaily.co.kr/page/view/2026120514423546328",
+     "press": "디지털데일리"
+    },
+    {
+     "t": "[똑똑한한끼] 버거킹, BBQ, 풀무원, 원앤원, 국순당, 부드바르, 로운 샤브샤브, 동서식품, 롯데웰푸드, 하이트진로, 셀렉스, 오뚜기",
+     "u": "https://m.ekn.kr/view.php?key=20261204025428741",
+     "press": "에너지경제신문"
+    },
+    {
+     "t": "연말 해장은 버거지...버거킹, 최자와 협업해 해장 와퍼 출시",
+     "u": "https://busan.fnnews.com/news/202612041132216466?pg=mny",
+     "press": "부산파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "name": "학교",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[연합뉴스 이 시각 헤드라인] - 10:30",
+     "u": "https://www.yna.co.kr/view/AKR20261207059500011",
      "press": "연합뉴스"
     },
     {
-     "t": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
-     "press": "마켓인"
+     "t": "학교에 경찰출동 `비상벨` 설치…스토킹범도 적극 차단",
+     "u": "http://m.tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3538938&seq_800=20531830",
+     "press": "서울특별시 미디어재단 TBS"
     },
     {
-     "t": "삼성전자 전삼노, 반도체 특별성과급 재협상 추진…DS 대의원 전원 사퇴",
-     "u": "https://www.ajunews.com/view/20261206094908088",
-     "press": "아주경제"
+     "t": "경찰, 연말연시 특별 치안활동 전개···학교 등 순찰 강화",
+     "u": "https://www.khan.co.kr/article/202612061135001",
+     "press": "경향신문"
     }
    ]
   },
   {
-   "name": "kf-21 보라매",
-   "idx": 5,
+   "name": "김시우",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "中, '유·무인 겸용' 신형 스텔스 전투기 개발 추진",
-     "u": "https://www.yna.co.kr/view/AKR20261204036500009",
+     "t": "“우즈에겐 그 자체로 큰 승리였다”…얼마만의 72홀 완주인가",
+     "u": "https://www.joongang.co.kr/article/25485170",
+     "press": "중앙일보"
+    },
+    {
+     "t": "셰플러, 히어로 월드 챌린지 3번째 우승…김시우 공동 3위",
+     "u": "https://www.yna.co.kr/view/AKR20261207013900007",
      "press": "연합뉴스"
     },
     {
-     "t": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
-     "u": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
-     "press": "글로벌이코노믹"
-    },
-    {
-     "t": "中, 에어쇼 앞두고 미공개 스텔스 무인기 2종 공개",
-     "u": "https://www.newsis.com/view/NISX20261203_0003894153",
-     "press": "뉴시스"
-    }
-   ]
-  },
-  {
-   "name": "연말정산",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
-     "u": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
-     "press": "머니투데이"
-    },
-    {
-     "t": "“이게 웬 돈이야? 1억 넘게 꽂혔다” 직장인들 깜짝…편하게 받으려면",
-     "u": "https://www.sedaily.com/article/20123133",
-     "press": "서울경제"
-    },
-    {
-     "t": "[짠富테크] 홈택스만 믿었다간…연말정산 환급금 놓친다",
-     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=905599",
-     "press": "뉴스웍스"
-    }
-   ]
-  },
-  {
-   "name": "축구",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+     "t": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8730709",
      "press": "KBS 뉴스"
-    },
-    {
-     "t": "FIFA-AFC 실사단 \"축구협회장 선거, 내년 상반기 중\"",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871229_37004.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "[분석] FIFA가 멈춰 세운 ‘2만 표’…축협 독립은 누구를 위한 것인가",
-     "u": "https://v.daum.net/v/5HCo4t2uEO",
-     "press": "Daum"
     }
    ]
   },
   {
-   "name": "뉴잉글랜드 대 콜럼버스 크루",
+   "name": "애널리스트",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
-     "press": "Vietnam.vn"
+     "t": "금융공학으로 리서치 고도화…상상인증권, 퀀트 전담조직 띄웠다 [2026 AI 애널리스트 어워즈]",
+     "u": "https://economist.co.kr/article/view/ecn202611270021",
+     "press": "이코노미스트"
     },
     {
-     "t": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
-     "u": "https://m.dongqiudi.com/ko/live/4675439",
-     "press": "懂球帝"
+     "t": "AI 에이전트로 증권 업무 다시 짠다 [2026 AI 애널리스트 어워즈]",
+     "u": "https://economist.co.kr/article/view/ecn202611270023",
+     "press": "이코노미스트"
     },
     {
-     "t": "뉴잉글랜드 레벌루션 대 콜럼버스 크루 실시간 중계 – 경기 시간, 라인업 & 라이브 스코어 (MLS) | All Football",
-     "u": "https://m.dongqiudi.com/ko/live/new-england-vs-columbus-sc/50002006-50002007",
-     "press": "懂球帝"
+     "t": "“2027년 2차전지 반등, ESS가 이끈다…2029년까지 회복 지속” [2026 AI 애널리스트 어워즈]",
+     "u": "https://economist.co.kr/article/view/ecn202611270043",
+     "press": "이코노미스트"
     }
    ]
   },
   {
-   "name": "대한민국의 전시작전권 전환",
+   "name": "qwen4",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
-     "u": "https://www.yna.co.kr/view/AKR20261205039600004",
-     "press": "연합뉴스"
+     "t": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+     "u": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+     "press": "AMD"
     },
     {
-     "t": "전시작전권 환수 국민대회",
-     "u": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
-     "press": "뉴시스"
+     "t": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM,",
+     "u": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+     "press": "Wccftech"
     },
     {
-     "t": "허세 섞인 국방 장관 설화… 한미 동맹 근간을 흔들다",
-     "u": "https://www.chosun.com/international/us/2026/12/04/DFRD6IFAYVAYVAJP4W6PRF7KQ4/",
-     "press": "조선일보"
-    }
-   ]
-  },
-  {
-   "name": "봉평터널",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
-     "u": "https://www.ytn.co.kr/_cs/_ln_0103_202612052156164819_005.html",
-     "press": "YTN"
-    },
-    {
-     "t": "강원 횡성군 중앙고속도로 삼마치 터널 인근에서 차량 넘어져‥1명 부상",
-     "u": "https://imnews.imbc.com/news/2026/society/article/6871201_36918.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "겨울비에 미끄러져 '쾅'…강풍에 항공편·배편도 결항",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879158",
-     "press": "SBS 뉴스"
-    }
-   ]
-  },
-  {
-   "name": "별자리",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
-     "u": "https://www.ytn.co.kr/_ln/0121_202612060000000001",
-     "press": "YTN"
-    },
-    {
-     "t": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
-     "u": "https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/",
-     "press": "조선일보"
-    },
-    {
-     "t": "[녹유 오늘의 운세] 73년생 미루고 있던 계획 출발선에 서요",
-     "u": "https://www.newsis.com/view/NISX20261128_0003887256",
-     "press": "뉴시스"
-    }
-   ]
-  },
-  {
-   "name": "마진 콜",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "메이플파이낸스(SYRUP), 추가 담보 요구 14건 해소…강제청산 0건",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=850154",
-     "press": "제민일보"
-    },
-    {
-     "t": "\"비트코인 급락에 업계 전반 마진콜\" 메이플파이낸스",
-     "u": "https://economybloc.com/news/130033/",
-     "press": "이코노미블록"
-    },
-    {
-     "t": "엑스알피, 강제청산 0.70달러 마지노선⋯메이플파이낸스 9660만달러 대출 비상",
-     "u": "https://www.blockmedia.co.kr/archives/1174985",
-     "press": "블록미디어"
+     "t": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can",
+     "u": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+     "press": "VentureBeat"
     }
    ]
   }
