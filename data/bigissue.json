@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261207",
- "updated": "2026-12-07T11:13:07+09:00",
+ "targetDate": "20261208",
+ "updated": "2026-12-08T15:57:49+09:00",
  "list": [
   {
-   "name": "강유정",
+   "name": "주가",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "경찰, 강유정 '정치후원금 전별금 지급' 고발 사건 종로서 배당",
-     "u": "https://www.newsis.com/view/NISX20261207_0003897882",
-     "press": "뉴시스"
+     "t": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
+     "u": "https://zdnet.co.kr/view/?no=20261207223542",
+     "press": "지디넷코리아"
     },
     {
-     "t": "경찰, 강유정 후보자 ‘정치자금법 위반 혐의’ 수사 착수",
-     "u": "https://biz.chosun.com/topics/topics_social/2026/12/07/EJYSESFK4ZDODNNZVGKNATWD3M/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "[단독] 후원금으로 산 아이패드·맥북…강유정, '200만원 셀프 매입'",
-     "u": "https://www.nocutnews.co.kr/news/6617484",
-     "press": "노컷뉴스"
-    }
-   ]
-  },
-  {
-   "name": "샘 올트먼",
-   "idx": 100,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=218152",
-     "press": "AI타임스"
-    },
-    {
-     "t": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
-     "u": "https://www.mt.co.kr/tech/2026/12/07/2026120708320681109",
+     "t": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
+     "u": "https://www.mt.co.kr/world/2026/12/08/2026120810504024889",
      "press": "머니투데이"
     },
     {
-     "t": "샘 올트먼 오픈AI CEO “AI 특이점 눈앞”…1,000년 과학 발전 1년으로 압축 전망",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=850569",
-     "press": "제민일보"
+     "t": "테슬라·엔비디아 급락에 3대 지수 하락, 국제유가도 약세",
+     "u": "https://story.pay.naver.com/content/4159_2_C1",
+     "press": "네이버페이 머니스토리"
     }
    ]
   },
   {
-   "name": "일본 엔",
-   "idx": 50,
+   "name": "뉴진스",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "100엔당 820원 환율, 19년 만에 최저 \"돈 쓰는 맛 나요\"",
-     "u": "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/",
+     "t": "뉴진스, 해린·혜인 2인 체제로 활동 재개…\"내년 상반기 새 앨범\"",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/08/JUH5MPEBXJEP7MCVGVBTPPN6MI/",
      "press": "조선일보"
     },
     {
-     "t": "원화에도 밀린 엔화‥\"한국 여행도 그림의 떡\"",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871395_37012.html",
+     "t": "뉴진스, ‘해린·혜인’만 남아…민지는 연기·하니는 솔로",
+     "u": "https://www.donga.com/news/Society/article/all/20261208/135161926/1",
+     "press": "동아일보"
+    },
+    {
+     "t": "[속보] 與 '조희대 탄핵안' 9일 발의…당일 오후 의총서 최종 처리 방식 결정",
+     "u": "https://www.news1.kr/politics/assembly/6379934",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "판결",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "대법원 한덕수 판결 따라 하급심도 내란 무죄 판결",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292388",
+     "press": "OhmyNews"
+    },
+    {
+     "t": "'내란' 특검, '헌법재판관 미임명' 한덕수 1심 징역 3년에 항소",
+     "u": "https://imnews.imbc.com/news/2026/society/article/6871453_36918.html",
      "press": "MBC 뉴스"
     },
     {
-     "t": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
-     "u": "https://www.hankyung.com/article/2026120728457",
-     "press": "한국경제"
-    }
-   ]
-  },
-  {
-   "name": "피클",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
-     "u": "https://www.ytn.co.kr/_ln/0103_202612070914437002",
-     "press": "YTN"
-    },
-    {
-     "t": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
-     "u": "https://www.yna.co.kr/view/AKR20261207049900030",
+     "t": "내란특검, '헌재 미임명' 한덕수 1심 징역 3년에 항소…2심으로",
+     "u": "https://www.yna.co.kr/view/AKR20261207036000004",
      "press": "연합뉴스"
-    },
-    {
-     "t": "[단독]“AI 비서 상담전화 받으면 현타 온다”…노동부 고객센터, 앞으로 상담 제한",
-     "u": "https://www.khan.co.kr/article/202612070600081",
-     "press": "경향신문"
     }
    ]
   },
   {
-   "name": "오클라호마시티 대 la 레이커스",
-   "idx": 50,
+   "name": "파산",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "What happened to Luka Doncic? Lakers star enters locker room in OKC game",
-     "u": "https://basketnews.com/news-260821-what-happened-to-luka-doncic-lakers-star-exits-okc-game-with-injury.html",
-     "press": "BasketNews.com"
+     "t": "“빚 때문에 괴로워했다고”…李, 제주 일가족 사망에 울컥",
+     "u": "https://www.donga.com/news/Politics/article/all/20261208/135161164/1",
+     "press": "동아일보"
     },
     {
-     "t": "“For Him, It’s Free Throws”: Thunder HC Mark Daigneault Reveals Key to Containin",
-     "u": "https://sports.yahoo.com/nba/articles/him-free-throws-thunder-hc-025347942.html",
-     "press": "Yahoo Sports"
-    },
-    {
-     "t": "Luka Doncic Injury: Exits Sunday's game",
-     "u": "https://www.rotowire.com/basketball/headlines/luka-doncic-injury-exits-sundays-game-542566",
-     "press": "RotoWire"
-    }
-   ]
-  },
-  {
-   "name": "해장와퍼",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시",
-     "u": "https://www.ddaily.co.kr/page/view/2026120514423546328",
-     "press": "디지털데일리"
-    },
-    {
-     "t": "[똑똑한한끼] 버거킹, BBQ, 풀무원, 원앤원, 국순당, 부드바르, 로운 샤브샤브, 동서식품, 롯데웰푸드, 하이트진로, 셀렉스, 오뚜기",
-     "u": "https://m.ekn.kr/view.php?key=20261204025428741",
-     "press": "에너지경제신문"
-    },
-    {
-     "t": "연말 해장은 버거지...버거킹, 최자와 협업해 해장 와퍼 출시",
-     "u": "https://busan.fnnews.com/news/202612041132216466?pg=mny",
-     "press": "부산파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "name": "학교",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[연합뉴스 이 시각 헤드라인] - 10:30",
-     "u": "https://www.yna.co.kr/view/AKR20261207059500011",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "학교에 경찰출동 `비상벨` 설치…스토킹범도 적극 차단",
-     "u": "http://m.tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3538938&seq_800=20531830",
-     "press": "서울특별시 미디어재단 TBS"
-    },
-    {
-     "t": "경찰, 연말연시 특별 치안활동 전개···학교 등 순찰 강화",
-     "u": "https://www.khan.co.kr/article/202612061135001",
-     "press": "경향신문"
-    }
-   ]
-  },
-  {
-   "name": "김시우",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "“우즈에겐 그 자체로 큰 승리였다”…얼마만의 72홀 완주인가",
-     "u": "https://www.joongang.co.kr/article/25485170",
-     "press": "중앙일보"
-    },
-    {
-     "t": "셰플러, 히어로 월드 챌린지 3번째 우승…김시우 공동 3위",
-     "u": "https://www.yna.co.kr/view/AKR20261207013900007",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8730709",
+     "t": "“빚 때문에 죽는 사람 너무 많아요” 잠시 말 잇지 못한 대통령 [지금뉴스]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8733080",
      "press": "KBS 뉴스"
+    },
+    {
+     "t": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
+     "u": "https://www.chosun.com/politics/politics_general/2026/12/08/5K64N5SDERBENABL7N2T2BUGEM/",
+     "press": "조선일보"
     }
    ]
   },
   {
-   "name": "애널리스트",
+   "name": "수익률",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "금융공학으로 리서치 고도화…상상인증권, 퀀트 전담조직 띄웠다 [2026 AI 애널리스트 어워즈]",
-     "u": "https://economist.co.kr/article/view/ecn202611270021",
-     "press": "이코노미스트"
+     "t": "서동주“-50% 넘어” 존리“50%세일 뭐가 문제?”",
+     "u": "https://www.munhwa.com/article/11637004",
+     "press": "문화일보"
     },
     {
-     "t": "AI 에이전트로 증권 업무 다시 짠다 [2026 AI 애널리스트 어워즈]",
-     "u": "https://economist.co.kr/article/view/ecn202611270023",
-     "press": "이코노미스트"
+     "t": "\"하이닉스 -50% 물렸어요\" 한탄에…개미 스승 \"뭐가 문제냐, 50% 세일인데\"",
+     "u": "https://view.asiae.co.kr/article/2026120808105602168",
+     "press": "아시아경제"
     },
     {
-     "t": "“2027년 2차전지 반등, ESS가 이끈다…2029년까지 회복 지속” [2026 AI 애널리스트 어워즈]",
-     "u": "https://economist.co.kr/article/view/ecn202611270043",
-     "press": "이코노미스트"
+     "t": "“주식 반토막 났는데요”…서동주 고민에 존리가 강조한 투자법은",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03936006645676224",
+     "press": "마켓인"
     }
    ]
   },
   {
-   "name": "qwen4",
+   "name": "천무 다연장로켓",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
-     "u": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
-     "press": "AMD"
+     "t": "전차·자주포에 대드론 방패 씌운다…신흥테크 ‘쉴드론’",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/08/JYZBQPHVFRFEFCXKFQB4QENTSE/",
+     "press": "조선일보"
     },
     {
-     "t": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM,",
-     "u": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
-     "press": "Wccftech"
+     "t": "삼기에너지솔루션즈, K-DEX 2026 참가… 군용 APU 완제품·방산 배터리 공개",
+     "u": "https://www.mt.co.kr/stock/2026/12/08/2026120815310326298",
+     "press": "머니투데이"
     },
     {
-     "t": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can",
-     "u": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
-     "press": "VentureBeat"
+     "t": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
+     "u": "https://www.yna.co.kr/view/AKR20261208124300003",
+     "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "kbs",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Chris Hemsworth surprises viewers as KBS News 9 weathercaster",
+     "u": "https://biz.chosun.com/en/en-entertainment/2026/12/07/GYHKYL73YVAJFEJRRR45MKQ4IU/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "'Avengers 5' Star Chris Hemsworth Appears on 9 PM News Weather Forecast... 'Thor",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008883077",
+     "press": "news.sbs.co.kr"
+    },
+    {
+     "t": "Thor Meets Jeong Hui-ji, Makes Surprise Switch to ‘News 9’ Weathercaster: ‘Did I",
+     "u": "https://www.mk.co.kr/en/entertain/12228263",
+     "press": "매일경제"
+    }
+   ]
+  },
+  {
+   "name": "소유진",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "소유진 “레미콘이 우리 차 깔아…창문 깨고 나왔다”…대형차 우회전 사고, 덤프트럭 치사율 승용차 27배",
+     "u": "https://biz.heraldcorp.com/article/10962364",
+     "press": "헤럴드경제"
+    },
+    {
+     "t": "'백종원♥' 소유진, 레미콘에 깔린 교통사고 고백..\"창문 깨고 나와\"[핫피플]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/ME2GCNZQG42TQMLCHA3TAZRVGU/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "소유진, 레미콘에 깔리는 교통사고 당했다 \"창문 깨고 나와\" ('결혼지옥')",
+     "u": "https://www.sportschosun.com/entertainment/2026-12-07/202612070100046060003437",
+     "press": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "name": "대한민국 경찰청",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "美 인디애나주서도 '한국 운전면허' 인정…기능시험 면제",
+     "u": "https://www.mt.co.kr/society/2026/12/08/2026120808004677427",
+     "press": "머니투데이"
+    },
+    {
+     "t": "한국 운전면허 있으면 美 인디애나주서 실기시험 없이 면허 발급",
+     "u": "https://www.news1.kr/society/incident-accident/6379170",
+     "press": "뉴스1"
+    },
+    {
+     "t": "美 인디애나주서 한국 운전면허 인정…15일부터 실기시험 면제",
+     "u": "https://www.newsis.com/view/NISX20261208_0003899623",
+     "press": "뉴시스"
+    }
+   ]
+  },
+  {
+   "name": "농축 우라늄",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Centrus, 2026년 매출 전망 10% 상향…우라늄 농축 확대 가속",
+     "u": "https://kr.investing.com/news/company-news/article-93CH-2201379",
+     "press": "Investing.com 한국어"
+    },
+    {
+     "t": "센트러스 에너지, 올해 매출 전망 5억~5억 5000만 달러로 상향…농축 설비 구축 13년 앞당겨",
+     "u": "https://www.datatooza.com/article/20261207221521648152ef34fc54_80",
+     "press": "데이터투자"
+    },
+    {
+     "t": "한국도 日처럼 우라늄 농축-재처리 권한 가져야[기고/최강]",
+     "u": "https://www.donga.com/news/Opinion/article/all/20261207/135158735/2",
+     "press": "동아일보"
     }
    ]
   }
