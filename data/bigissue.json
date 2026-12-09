@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261208",
- "updated": "2026-12-08T15:57:49+09:00",
+ "targetDate": "20261209",
+ "updated": "2026-12-09T14:16:55+09:00",
  "list": [
   {
-   "name": "주가",
+   "name": "성빈",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
-     "u": "https://zdnet.co.kr/view/?no=20261207223542",
-     "press": "지디넷코리아"
-    },
-    {
-     "t": "\"머스크도 시장은 못이겨\"…테슬라 합병 무산은 주식 교환 리스크 탓",
-     "u": "https://www.mt.co.kr/world/2026/12/08/2026120810504024889",
-     "press": "머니투데이"
-    },
-    {
-     "t": "테슬라·엔비디아 급락에 3대 지수 하락, 국제유가도 약세",
-     "u": "https://story.pay.naver.com/content/4159_2_C1",
-     "press": "네이버페이 머니스토리"
-    }
-   ]
-  },
-  {
-   "name": "뉴진스",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "뉴진스, 해린·혜인 2인 체제로 활동 재개…\"내년 상반기 새 앨범\"",
-     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/08/JUH5MPEBXJEP7MCVGVBTPPN6MI/",
-     "press": "조선일보"
-    },
-    {
-     "t": "뉴진스, ‘해린·혜인’만 남아…민지는 연기·하니는 솔로",
-     "u": "https://www.donga.com/news/Society/article/all/20261208/135161926/1",
+     "t": "성동일 딸 성빈, 현대무용으로 성균관대 합격",
+     "u": "https://www.donga.com/news/Society/article/all/20261209/135167754/2",
      "press": "동아일보"
     },
     {
-     "t": "[속보] 與 '조희대 탄핵안' 9일 발의…당일 오후 의총서 최종 처리 방식 결정",
-     "u": "https://www.news1.kr/politics/assembly/6379934",
-     "press": "뉴스1"
-    }
-   ]
-  },
-  {
-   "name": "판결",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "대법원 한덕수 판결 따라 하급심도 내란 무죄 판결",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292388",
-     "press": "OhmyNews"
-    },
-    {
-     "t": "'내란' 특검, '헌법재판관 미임명' 한덕수 1심 징역 3년에 항소",
-     "u": "https://imnews.imbc.com/news/2026/society/article/6871453_36918.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "내란특검, '헌재 미임명' 한덕수 1심 징역 3년에 항소…2심으로",
-     "u": "https://www.yna.co.kr/view/AKR20261207036000004",
-     "press": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "name": "파산",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "“빚 때문에 괴로워했다고”…李, 제주 일가족 사망에 울컥",
-     "u": "https://www.donga.com/news/Politics/article/all/20261208/135161164/1",
-     "press": "동아일보"
-    },
-    {
-     "t": "“빚 때문에 죽는 사람 너무 많아요” 잠시 말 잇지 못한 대통령 [지금뉴스]",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8733080",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "李, 제주 일가족 사망에 ‘울컥’...“죽음 택할 빚이라면 면책해줘야”",
-     "u": "https://www.chosun.com/politics/politics_general/2026/12/08/5K64N5SDERBENABL7N2T2BUGEM/",
-     "press": "조선일보"
-    }
-   ]
-  },
-  {
-   "name": "수익률",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "서동주“-50% 넘어” 존리“50%세일 뭐가 문제?”",
-     "u": "https://www.munhwa.com/article/11637004",
-     "press": "문화일보"
-    },
-    {
-     "t": "\"하이닉스 -50% 물렸어요\" 한탄에…개미 스승 \"뭐가 문제냐, 50% 세일인데\"",
-     "u": "https://view.asiae.co.kr/article/2026120808105602168",
-     "press": "아시아경제"
-    },
-    {
-     "t": "“주식 반토막 났는데요”…서동주 고민에 존리가 강조한 투자법은",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03936006645676224",
-     "press": "마켓인"
-    }
-   ]
-  },
-  {
-   "name": "천무 다연장로켓",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "전차·자주포에 대드론 방패 씌운다…신흥테크 ‘쉴드론’",
-     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/08/JYZBQPHVFRFEFCXKFQB4QENTSE/",
-     "press": "조선일보"
-    },
-    {
-     "t": "삼기에너지솔루션즈, K-DEX 2026 참가… 군용 APU 완제품·방산 배터리 공개",
-     "u": "https://www.mt.co.kr/stock/2026/12/08/2026120815310326298",
-     "press": "머니투데이"
-    },
-    {
-     "t": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
-     "u": "https://www.yna.co.kr/view/AKR20261208124300003",
-     "press": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "name": "kbs",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Chris Hemsworth surprises viewers as KBS News 9 weathercaster",
-     "u": "https://biz.chosun.com/en/en-entertainment/2026/12/07/GYHKYL73YVAJFEJRRR45MKQ4IU/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "'Avengers 5' Star Chris Hemsworth Appears on 9 PM News Weather Forecast... 'Thor",
-     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008883077",
-     "press": "news.sbs.co.kr"
-    },
-    {
-     "t": "Thor Meets Jeong Hui-ji, Makes Surprise Switch to ‘News 9’ Weathercaster: ‘Did I",
-     "u": "https://www.mk.co.kr/en/entertain/12228263",
-     "press": "매일경제"
-    }
-   ]
-  },
-  {
-   "name": "소유진",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "소유진 “레미콘이 우리 차 깔아…창문 깨고 나왔다”…대형차 우회전 사고, 덤프트럭 치사율 승용차 27배",
-     "u": "https://biz.heraldcorp.com/article/10962364",
-     "press": "헤럴드경제"
-    },
-    {
-     "t": "'백종원♥' 소유진, 레미콘에 깔린 교통사고 고백..\"창문 깨고 나와\"[핫피플]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/ME2GCNZQG42TQMLCHA3TAZRVGU/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "소유진, 레미콘에 깔리는 교통사고 당했다 \"창문 깨고 나와\" ('결혼지옥')",
-     "u": "https://www.sportschosun.com/entertainment/2026-12-07/202612070100046060003437",
-     "press": "스포츠조선"
-    }
-   ]
-  },
-  {
-   "name": "대한민국 경찰청",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "美 인디애나주서도 '한국 운전면허' 인정…기능시험 면제",
-     "u": "https://www.mt.co.kr/society/2026/12/08/2026120808004677427",
-     "press": "머니투데이"
-    },
-    {
-     "t": "한국 운전면허 있으면 美 인디애나주서 실기시험 없이 면허 발급",
-     "u": "https://www.news1.kr/society/incident-accident/6379170",
+     "t": "성동일 딸 성빈, 성균관대 합격…아들 한양대 이어 자식농사 대박",
+     "u": "https://www.news1.kr/entertain/celebrity-topic/6381044",
      "press": "뉴스1"
     },
     {
-     "t": "美 인디애나주서 한국 운전면허 인정…15일부터 실기시험 면제",
-     "u": "https://www.newsis.com/view/NISX20261208_0003899623",
+     "t": "성동일 딸 성빈, 벌써 대학생…성균관대 합격",
+     "u": "https://www.newsis.com/view/NISX20261209_0003901490",
      "press": "뉴시스"
     }
    ]
   },
   {
-   "name": "농축 우라늄",
-   "idx": 5,
+   "name": "자율주행 택시",
+   "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "Centrus, 2026년 매출 전망 10% 상향…우라늄 농축 확대 가속",
-     "u": "https://kr.investing.com/news/company-news/article-93CH-2201379",
-     "press": "Investing.com 한국어"
+     "t": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
+     "u": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
+     "press": "매일노동뉴스"
     },
     {
-     "t": "센트러스 에너지, 올해 매출 전망 5억~5억 5000만 달러로 상향…농축 설비 구축 13년 앞당겨",
-     "u": "https://www.datatooza.com/article/20261207221521648152ef34fc54_80",
-     "press": "데이터투자"
+     "t": "무인자율주행 상용화 앞당긴다…국토부, 실증도시 확대 논의",
+     "u": "https://www.mt.co.kr/estate/2026/12/08/2026120815022124660",
+     "press": "머니투데이"
     },
     {
-     "t": "한국도 日처럼 우라늄 농축-재처리 권한 가져야[기고/최강]",
-     "u": "https://www.donga.com/news/Opinion/article/all/20261207/135158735/2",
-     "press": "동아일보"
+     "t": "정부, 자율주행 실증도시 내년 초 추가 공모…이달 로드맵 발표",
+     "u": "https://www.news1.kr/realestate/general/6379806",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "디지털온누리",
+   "idx": 100,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "디지털 온누리상품권 10일부터 10% 특별 할인",
+     "u": "https://www.chosun.com/economy/market_trend/2026/12/09/3LREZ334RRDKHGFMGBW7UTY4GI/",
+     "press": "조선일보"
+    },
+    {
+     "t": "이형일 \"유가연동보조금 내년 3월 말까지 연장‥민생 안정·양극화 대응에 집중\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/6872038_36932.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "이형일 “13차 석유 최고가격 모레 오후 6시 발표…온누리상품권 10% 특별할인”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733860",
+     "press": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "부산일보",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
+     "u": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/",
+     "press": "조선일보"
+    },
+    {
+     "t": "올해의 사자성어 '무치지치'…\"부끄러움 없음을 부끄러워해야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261207034400530",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "‘무치지치’(無恥之恥)",
+     "u": "https://www.khan.co.kr/article/202612071837001",
+     "press": "경향신문"
+    }
+   ]
+  },
+  {
+   "name": "화성시",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "부산 금정구의회, 지방의회법 조속 제정 촉구 결의안 채택",
+     "u": "https://www.yna.co.kr/view/AKR20261208079900051",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "화성시 공무원 148명 증원… 미래전략국 신설 등 조직개편",
+     "u": "https://www.kyeongin.com/article/1776216",
+     "press": "경인일보"
+    },
+    {
+     "t": "지방의회법 제정안 국회 법사위 통과, 국회 본회의 의결만 남아",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1338896",
+     "press": "인천일보"
+    }
+   ]
+  },
+  {
+   "name": "대기업",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "대기업 17곳·딥테크 스타트업 77곳 협업…투자·공급계약 성과",
+     "u": "https://www.yna.co.kr/view/AKR20261209041300030",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "삼성·SK하이닉스·현대차 등 17곳, 딥테크 스타트업 77곳과 협업",
+     "u": "https://www.mt.co.kr/future/2026/12/09/2026120817194894692",
+     "press": "머니투데이"
+    },
+    {
+     "t": "대기업과 딥테크 스타트업 '시너지'…파트너십 데이 개최",
+     "u": "https://www.news1.kr/industry/sb-founded/6380493",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "이용규",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "\"은퇴식 취소에 지도자 길도 막혀\"..'만취운전 사고' 이용규 선처 호소",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03050406645676880&mediaCodeNo=257",
+     "press": "이데일리"
+    },
+    {
+     "t": "'만취 운전 사고' 이용규 전 코치 징역 1년 6개월 구형",
+     "u": "https://www.yna.co.kr/view/AKR20261209096700060",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "이용규 前 키움 코치, ‘만취운전 사고’ 혐의 징역 1년 6개월 구형",
+     "u": "https://biz.chosun.com/topics/topics_social/2026/12/09/PMHELXDF2ZATHODOZMJL4QJWNY/",
+     "press": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "name": "지게차",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "부산 강서구서 지게차에 깔려 40대 숨져",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733856",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "화물차서 3t 지게차 몰고 내려오다 ‘쾅’…40대 탁송기사 깔려 숨져",
+     "u": "https://www.munhwa.com/article/11637343",
+     "press": "문화일보"
+    },
+    {
+     "t": "지게차 내리다 노동자 깔려 숨져…경찰 “사고 경위 조사”(종합)",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261209.99099002855",
+     "press": "국제신문"
+    }
+   ]
+  },
+  {
+   "name": "인포테인먼트",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "KGM ‘렉스턴 PHEV’ 실내 디자인 공개… 패밀리 SUV 완성",
+     "u": "https://www.newswire.co.kr/newsRead.php?no=1048957",
+     "press": "뉴스와이어"
+    },
+    {
+     "t": "AI 음성비서에 대형 화면…KGM 렉스턴 PHEV 실내 공개",
+     "u": "https://zdnet.co.kr/view/?no=20261208093122",
+     "press": "지디넷코리아"
+    },
+    {
+     "t": "KGM, '렉스턴 PHEV' 실내 공개…15.6인치 디스플레이·AI 음성비서 탑재",
+     "u": "https://www.etnews.com/20261208000187",
+     "press": "전자신문"
+    }
+   ]
+  },
+  {
+   "name": "스페인 u-17 축구 국가대표팀",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "韓 꺾은 일본, '유럽 거함'마저 떨게 했다 'U-17 월드컵' 프랑스에 0-1 졌어도... 레퀴프 \"공수 압도당해, 골대 행운\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/08/2026120811313482664",
+     "press": "머니투데이"
+    },
+    {
+     "t": "스페인 U-17, 0-2 열세 뒤집고 승부차기 끝에 아르헨티나 꺾고 4강 진출",
+     "u": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436453",
+     "press": "데일리스포츠한국"
+    },
+    {
+     "t": "'日, 20년 내 월드컵 우승할 것' 대한민국 잡고 역대 최고 성적 확보…'亞 유일' 일본 U-17 대표팀 '반전' 극찬 폭발",
+     "u": "https://www.chosun.com/sports/football/2026/12/08/GI2DQYTDGI4TSMRSGZSWKOBVMM/",
+     "press": "조선일보"
     }
    ]
   }
