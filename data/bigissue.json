@@ -1,210 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261213",
- "updated": "2026-12-13T17:58:15+09:00",
+ "targetDate": "20261214",
+ "updated": "2026-12-14T18:18:37+09:00",
  "list": [
   {
-   "name": "아파트",
+   "name": "우지원",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "李 언급한 '일본 부동산 버블 붕괴'…정말 그럴까?[손바닥부동산]",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257",
-     "press": "이데일리"
+     "t": "우지원, 둘째 딸 한예종 합격…'미코 진' 첫째 딸 이어 '경사'",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/14/2026121416212798209",
+     "press": "머니투데이"
     },
     {
-     "t": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
-     "u": "https://www.newsis.com/view/NISX20261213_0003906725",
+     "t": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+     "u": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
+     "press": "동아일보"
+    },
+    {
+     "t": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+     "u": "https://www.newsis.com/view/NISX20261214_0003907818",
+     "press": "뉴시스"
+    }
+   ]
+  },
+  {
+   "name": "조명우",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "시즌 3승 조명우 ‘3쿠션월드컵 시즌 챔피언’ 2연패…2위 멕스 44점차 여유있게 제쳐",
+     "u": "https://mkbn.mk.co.kr/news/sports/12233524",
+     "press": "mkbn.mk.co.kr"
+    },
+    {
+     "t": "[오피셜] 韓3쿠션 간판 조명우, 아시아 최초 2년 연속 UMB 시즌 종합 랭킹 1위 ‘대업’…올해 월드컵만 세 차례 우승",
+     "u": "https://www.sportsseoul.com/news/read/1656500",
+     "press": "스포츠서울"
+    },
+    {
+     "t": "'부활' 블롬달, 3년 7개월 만에 후르가다 당구월드컵 결승…쩐뀌엣찌엔도 1년 7개월 만에 복귀",
+     "u": "https://www.thebilliards.kr/news/articleView.html?idxno=32762",
+     "press": "빌리어즈"
+    }
+   ]
+  },
+  {
+   "name": "성심당",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450",
+     "press": "충청매일"
+    },
+    {
+     "t": "윤원옥 대전 중구의회 의장, 희망나눔캠페인 성금 기탁",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117438",
+     "press": "충청매일"
+    },
+    {
+     "t": "안동시어린이집연합회, `이웃돕기 성금 1천370여만 원 기부`",
+     "u": "https://www.imaeil.com/page/view/2026121312112028318",
+     "press": "매일신문"
+    }
+   ]
+  },
+  {
+   "name": "래미안원베일리",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "‘세금폭탄’에 강남 대장주 약세… 원베일리 20억 하락",
+     "u": "https://www.munhwa.com/article/11638505",
+     "press": "문화일보"
+    },
+    {
+     "t": "원베일리 재건축 신의 조언 “이런 빌라, 주식·코인보다 낫다”",
+     "u": "https://www.joongang.co.kr/article/25486024",
+     "press": "중앙일보"
+    },
+    {
+     "t": "58억 찍었던 '반래퍼' 48억…강남3구 대장 단지들 10억씩 후퇴",
+     "u": "https://www.newsis.com/view/NISX20261211_0003905500",
+     "press": "뉴시스"
+    }
+   ]
+  },
+  {
+   "name": "mbc 가요대제전",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "MBC 가요대제전, 37팀 출연…민호·카리나·도훈 MC",
+     "u": "https://www.newsis.com/view/NISX20261214_0003907896",
      "press": "뉴시스"
     },
     {
-     "t": "60억 갔던 압구정 현대가 38억…‘급급매’ 속출 중인 강남3구",
-     "u": "https://www.munhwa.com/article/11638170",
+     "t": "[NOTICE] LNGSHOT 261218 KBS 가요대축제 글로벌 페스",
+     "u": "https://weverse.io/lngshot/notice/41812?hl=ko",
+     "press": "Weverse"
+    },
+    {
+     "t": "'2026 MBC가요대제전', 리센느·에스파·에이티즈·스키즈 등 37팀 출격",
+     "u": "https://www.joynews24.com/view/2037200",
+     "press": "조이뉴스24"
+    }
+   ]
+  },
+  {
+   "name": "서울특별시",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "연도별 시유지 현황 [2025년]",
+     "u": "https://news.seoul.go.kr/gov/archives/582492",
+     "press": "분야별 정보"
+    },
+    {
+     "t": "물재생센터 채수확대지점 수질검사 결과(2026년11월)",
+     "u": "https://news.seoul.go.kr/env/archives/571815",
+     "press": "분야별 정보"
+    },
+    {
+     "t": "함대건 시의원, 디지털 사회권 조례 제정 논의…AI 정책 방향 모색",
+     "u": "https://www.newspim.com/news/view/20261214000329",
+     "press": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "name": "바이올린",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "바이올린·피아노 선율이 전하는 겨울 서정",
+     "u": "https://www.mdilbo.com/detail/EHdc4G/761381",
+     "press": "무등일보"
+    },
+    {
+     "t": "바이올린 케이스는 반입 안 된다?…항공사 ’55cm 규정’ 시끌",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261214111417euR",
+     "press": "연합뉴스TV"
+    },
+    {
+     "t": "탄소섬유 활대와 합성 활털 쓴 비건 바이올린 활",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=422166",
+     "press": "비건뉴스"
+    }
+   ]
+  },
+  {
+   "name": "김어준",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
+     "u": "https://www.hankyung.com/article/202612136642i",
+     "press": "한국경제"
+    },
+    {
+     "t": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "‘이삭토스트의 기적’…“알바님, 감사합니다” 전국 800여 매장 ‘들썩’",
+     "u": "https://www.munhwa.com/article/11638301",
      "press": "문화일보"
     }
    ]
   },
   {
-   "name": "부산 kcc 대 대구 한국가스공사",
-   "idx": 20,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "ind vs sl",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Cricbuzz Live: Sri Lanka opt to bowl | Siraj & Shreyas miss out",
-     "u": "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out",
-     "press": "Cricbuzz"
-    },
-    {
-     "t": "IND vs SL 2026/27, IND vs SL 1st ODI Match Preview - India and Sri Lanka meet af",
-     "u": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/match-preview",
-     "press": "Cricinfo"
-    },
-    {
-     "t": "India vs Sri Lanka Live Score, 1st ODI: Early blow for India! Shubman Gill depar",
-     "u": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-1st-odi-2026-match-today-scorecard-virat-kohli-aca-vdca-cricket-stadium-weather-forecast-live-streaming/liveblog/136695473.cms",
-     "press": "The Times of India"
-    }
-   ]
-  },
-  {
-   "name": "홍준표",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html",
-     "press": "한겨레"
-    },
-    {
-     "t": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”",
-     "u": "https://www.kyeonggi.com/article/20261213580007",
-     "press": "경기일보"
-    },
-    {
-     "t": "홍준표 \"대학생 일어나면 체제 무너져…이승만·박근혜·윤석열 때도 그랬다\"",
-     "u": "https://www.ikbc.co.kr/article/view/kbc202612120033",
-     "press": "KBC광주방송"
-    }
-   ]
-  },
-  {
-   "name": "동국제강(포항공장)",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "포항 동국제강 공장 화재…1시간 만에 진화",
-     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8736670",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "동국제강 포항공장서 불…소방 당국 \"진화 중\"",
-     "u": "https://www.yna.co.kr/view/AKR20261211069900053",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "동국제강 포항제강소 CS공장 화재…생산 중단 결정",
-     "u": "https://www.news1.kr/industry/general-industry/6384349",
-     "press": "뉴스1"
-    }
-   ]
-  },
-  {
-   "name": "올림피아드",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
-     "u": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
-     "press": "한겨레"
-    },
-    {
-     "t": "올림피아드 '세계 1등'한 중학생…\"AI 쓰냐\" 물었더니",
-     "u": "https://www.yna.co.kr/view/AKR20261211178500017",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3457080",
-     "press": "천지일보"
-    }
-   ]
-  },
-  {
-   "name": "유가",
+   "name": "문형배",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
-     "u": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
-     "press": "동아일보"
+     "t": "문형배 \"내가 설득해 尹 파면 8대0\"... 文에 헌재 중립성 훼손 발언 논란",
+     "u": "https://www.chosun.com/national/court_law/2026/12/14/PUADTPWALVF3PDBIC2QC6VRSVU/",
+     "press": "조선일보"
     },
     {
-     "t": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
-     "u": "https://www.hani.co.kr/arti/economy/finance/1291776.html",
-     "press": "한겨레"
-    },
-    {
-     "t": "미 달러화 하락…美·이란 전쟁 완화 기대감에 유가 급락",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449264",
-     "press": "연합인포맥스"
-    }
-   ]
-  },
-  {
-   "name": "아르헨티나",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[르포] 아르헨티나 교민 \"42년 장사했지만, 이런 불경기는 처음\"",
-     "u": "https://www.yna.co.kr/view/AKR20261213013300009",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "아르헨티나 빈곤율 43.4% 도달, 극빈율 6.8%에서 9.8%로 늘어나",
-     "u": "https://www.usjournal.kr/news/newsview.php?ncode=1065614878846973",
-     "press": "울산저널i"
-    },
-    {
-     "t": "아르헨 빈곤율 43%대로…농축산물 수출 역대 최대에도 민생 악화",
-     "u": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450230",
-     "press": "연합뉴스 한민족센터"
-    }
-   ]
-  },
-  {
-   "name": "australia vs new zealand",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Australia v New Zealand: first men’s Test, day five – live",
-     "u": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
-     "press": "The Guardian"
-    },
-    {
-     "t": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-     "u": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-     "press": "Cricinfo"
-    },
-    {
-     "t": "Black Caps enforcer delivers body blows in Perth",
-     "u": "https://www.canberratimes.com.au/story/9408246/black-caps-enforcer-delivers-body-blows-in-perth/",
-     "press": "The Canberra Times"
-    }
-   ]
-  },
-  {
-   "name": "상장지수 펀드",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
-     "u": "https://www.hankyung.com/article/2026121148396",
+     "t": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
+     "u": "https://www.hankyung.com/article/202612149114H",
      "press": "한국경제"
     },
     {
-     "t": "증시 조정에도 ETF 담는 개미…14개월 만에 100조원 순매수",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01223446645678192",
-     "press": "마켓인"
+     "t": "문형배, \"조희대 탄핵 어떻게 생각하냐?\"고 묻자...",
+     "u": "https://www.imaeil.com/page/view/2026121119521320918",
+     "press": "매일신문"
+    }
+   ]
+  },
+  {
+   "name": "녹십자",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "\"XX새끼! X새끼!\"...녹십자MS 대표, 직원에 욕설·폭언 논란",
+     "u": "https://www.ytn.co.kr/_ln/0103_202612141523193289",
+     "press": "YTN"
     },
     {
-     "t": "ETF 최근 주춤했지만…개인, 14개월간 '최단기간 100조' 순매수",
-     "u": "https://stock.mk.co.kr/news/view/1216224",
-     "press": "매일경제 마켓"
+     "t": "GC녹십자엠에스 대표 폭언 의혹…그룹 \"사실관계 확인 후 조치\"",
+     "u": "https://www.mt.co.kr/thebio/2026/12/14/2026121415565860963",
+     "press": "머니투데이"
+    },
+    {
+     "t": "GC녹십자, 계열사 논란에 즉각 그룹 차원 대응…임직원 보호·조직문화 개선",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=317672",
+     "press": "스트레이트뉴스"
     }
    ]
   }
