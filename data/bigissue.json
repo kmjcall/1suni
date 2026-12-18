@@ -1,205 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261217",
- "updated": "2026-12-17T10:40:51+09:00",
+ "targetDate": "20261218",
+ "updated": "2026-12-18T09:07:46+09:00",
  "list": [
   {
-   "name": "채무",
+   "name": "마이크론 테크놀로지",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236040",
-     "press": "매일경제"
+     "t": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+     "u": "https://www.hankyung.com/article/202612187634i",
+     "press": "한국경제"
     },
     {
-     "t": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912480",
-     "press": "뉴시스"
-    },
-    {
-     "t": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
-     "press": "머니투데이"
-    }
-   ]
-  },
-  {
-   "name": "한국경제",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "예탁원, '자본시장 인프라의 이해' 발간…\"8년만 전면개정판\"",
-     "u": "https://www.yna.co.kr/view/AKR20261217039900008",
+     "t": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+     "u": "https://www.yna.co.kr/view/AKR20261218016700009",
      "press": "연합뉴스"
     },
     {
-     "t": "예탁결제원, 자본시장 인프라 안내서 8년 만에 개정…전자책 무료 공개",
-     "u": "https://www.viva100.com/article/20261217500232",
-     "press": "브릿지경제"
-    },
-    {
-     "t": "예탁원, 8년 만에 '자본시장 인프라의 이해' 전면개정판 발간",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912575",
-     "press": "뉴시스"
+     "t": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html",
+     "press": "MBC 뉴스"
     }
    ]
   },
   {
-   "name": "윤성한",
-   "idx": 50,
+   "name": "임금",
+   "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/17/2026121705530811264",
-     "press": "머니투데이"
-    },
-    {
-     "t": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
-     "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
-     "press": "뉴시스"
-    },
-    {
-     "t": "“갖고 있었으면 30억”…윤성한, 250억 단타 매매에 1억 넘게 날렸다",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236288",
-     "press": "매일경제"
-    }
-   ]
-  },
-  {
-   "name": "스페이스 엑스 스타링크",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-     "u": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
-     "press": "동아일보"
-    },
-    {
-     "t": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-     "u": "https://zdnet.co.kr/view/?no=20261215153758",
-     "press": "지디넷코리아"
-    }
-   ]
-  },
-  {
-   "name": "정청래",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
-     "press": "동아일보"
-    },
-    {
-     "t": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
-     "u": "https://www.yna.co.kr/view/AKR20261217049600001",
+     "t": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+     "u": "https://www.yna.co.kr/view/AKR20261217114800530",
      "press": "연합뉴스"
     },
     {
-     "t": "국힘, 정청래에 “내부 분열 수습하겠다고 헌정질서 무너뜨렸나”",
-     "u": "https://weekly.khan.co.kr/article/202612162024001",
-     "press": "주간경향"
+     "t": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486",
+     "press": "아시아투데이"
+    },
+    {
+     "t": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
+     "u": "https://www.newsis.com/view/NISX20261217_0003912503",
+     "press": "뉴시스"
     }
    ]
   },
   {
-   "name": "제32보병사단",
-   "idx": 20,
+   "name": "운세",
+   "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-     "u": "https://www.newsis.com/view/NISX20261216_0003911762",
-     "press": "뉴시스"
+     "t": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+     "u": "https://www.kyeongin.com/article/1776988",
+     "press": "경인일보"
     },
     {
-     "t": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-     "u": "https://www.pressian.com/pages/articles/2026121614432103490",
-     "press": "프레시안"
+     "t": "[오늘의 운세] 2026년 12월 18일 별자리 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01374326645679832&mediaCodeNo=257",
+     "press": "이데일리"
     },
     {
-     "t": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
-     "u": "https://m.joongdo.co.kr/view.php?key=20261216010005863",
-     "press": "중도일보"
+     "t": "김원상의 오늘의 운세 12월 18일(음력 11월 10일)",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852523",
+     "press": "제민일보"
     }
    ]
   },
   {
-   "name": "나는솔로 35기",
+   "name": "김병주",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+     "u": "https://www.yna.co.kr/view/AKR20261217188400004",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+     "u": "https://www.newsis.com/view/NISX20261217_0003913795",
+     "press": "뉴시스"
+    },
+    {
+     "t": "공소청 사건심의위, MBK 김병주 기소 권고…피해자 측 \"신속한 처분을\"(종합)",
+     "u": "https://www.fnnews.com/news/202612172230251116",
+     "press": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "name": "규탄",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+     "u": "https://news.jtbc.co.kr/article/NB12333586",
+     "press": "JTBC"
+    },
+    {
+     "t": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
+     "u": "https://www.donga.com/news/Politics/article/all/20261218/135223135/2",
+     "press": "동아일보"
+    },
+    {
+     "t": "고려대 '조희대 탄핵 규탄' 결의‥\"과도한 국회 권한\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001454_37012.html",
+     "press": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "가상자산",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+     "u": "https://www.fnnews.com/news/202612180819405336",
+     "press": "파이낸셜뉴스"
+    },
+    {
+     "t": "가상자산 지갑 승인만으로 자산 탈취...악성 토큰 사용 권한 관리 시급",
+     "u": "https://www.gttkorea.com/news/articleView.html?idxno=28029",
+     "press": "지티티코리아"
+    },
+    {
+     "t": "바이비트, 이더리움 지갑 탈취 의심 거래 1562건 분석",
+     "u": "https://www.tokenpost.kr/news/blockchain/456457",
+     "press": "토큰포스트"
+    }
+   ]
+  },
+  {
+   "name": "s&p 500",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853",
+     "press": "SBS 뉴스"
+    },
+    {
+     "t": "US stocks rise as chip and tech shares rebound",
+     "u": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
+     "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+     "press": "CNBC"
+    }
+   ]
+  },
+  {
+   "name": "환희",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "여자들의 첫인상 선택! 근데 이제 엇갈려버린.. #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
-     "u": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641354",
-     "press": "programs.sbs.co.kr"
+     "t": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850",
+     "press": "머니투데이"
     },
     {
-     "t": "‘나는 솔로’ 35기, 첫날부터 혼돈⋯‘몰표녀’ 정숙도 마음 바뀌었다",
-     "u": "https://www.etoday.co.kr/news/view/2661955",
-     "press": "이투데이"
+     "t": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
+     "u": "https://sports.donga.com/ent/article/all/20261217/135218838/1",
+     "press": "스포츠동아"
     },
     {
-     "t": "'나는솔로' 35기 솔로남들, 입소 첫날부터 신경전…\"기분 안좋아, 확 짜증\"",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6388404",
+     "t": "환희, 브라이언과 '열애설' 해명했는데…무속인 \"남녀 부부 궁합, 이혼도 못 해\"",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025564",
+     "press": "SPOTV NEWS"
+    }
+   ]
+  },
+  {
+   "name": "한화그룹",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
+     "u": "https://www.newsis.com/view/NISX20261217_0003913038",
+     "press": "뉴시스"
+    },
+    {
+     "t": "한화, 경남에 지역 화폐 10억 지원",
+     "u": "https://www.gnmaeil.com/news/articleView.html?idxno=601179",
+     "press": "경남매일"
+    },
+    {
+     "t": "한화그룹, 경남 취약계층에 지역화폐 10억 지원…골목상권도 활성화",
+     "u": "https://www.news1.kr/local/busan-gyeongnam/6389754",
      "press": "뉴스1"
     }
    ]
   },
   {
-   "name": "인벤",
-   "idx": 10,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "카트라이더 cbt",
-   "idx": 10,
+   "name": "셀트리온",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
-     "u": "https://www.yna.co.kr/view/AKR20261215056700017",
+     "t": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
+     "u": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971",
+     "press": "메디코파마"
+    },
+    {
+     "t": "[바이오스냅] 셀트리온, 안과질환 치료제 '아이덴젤트' 브라질 출시",
+     "u": "https://www.yna.co.kr/view/AKR20261217156700017",
      "press": "연합뉴스"
     },
     {
-     "t": "넥슨 ‘카트라이더’, 17일부터 CBT 모집…스피드 엔진 5종 재편",
-     "u": "https://zdnet.co.kr/view/?no=20261215160433",
-     "press": "지디넷코리아"
-    },
-    {
-     "t": "드디어 제대로 부활? 카트라이더 17일부터 CBT 모집 신청 받는다",
-     "u": "https://www.thisisgame.com/articles/434339",
-     "press": "디스이즈게임"
-    }
-   ]
-  },
-  {
-   "name": "이혼",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912292",
-     "press": "뉴시스"
-    },
-    {
-     "t": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
-     "press": "머니투데이"
-    },
-    {
-     "t": "황재균, 체지방 3.9%까지 뺐다가…\"보디프로필 절대 반대, 몸 이상해졌다\" ('라스')",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MM2DQZRSMNSDIYJQMJQTSOBZMY/",
-     "press": "Chosunbiz"
+     "t": "자가면역·항암제 이어 안과질환까지 … 셀트리온, 브라질서 '아이덴젤트' 출시",
+     "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750245.html",
+     "press": "뉴데일리 경제"
     }
    ]
   }
