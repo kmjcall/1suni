@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261220",
- "updated": "2026-12-20T08:42:06+09:00",
+ "targetDate": "20261221",
+ "updated": "2026-12-21T09:06:31+09:00",
  "list": [
   {
-   "name": "김혜윤",
+   "name": "뉴스",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "굿파트너2 : 박해진, 날 선 질문으로 ‘증인’ 이노아 압박하며 유리하게 끌고 가는 재판",
-     "u": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485125769?div=live_end",
-     "press": "programs.sbs.co.kr"
+     "t": "[오늘의 영상] 골보다 반짝인 루돌프 뒤풀이",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743619",
+     "press": "KBS 뉴스"
     },
     {
-     "t": "'굿파트너2' 장나라, '결혼 무효' 인용 권해효와 악연 되풀이...시청률 하락 14.2%[종합]",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/19/2026121907437210459",
-     "press": "머니투데이"
+     "t": "당진에 3조3150억원 규모 AI 데이터센터 조성…첫 삽",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007940",
+     "press": "아시아투데이"
     },
     {
-     "t": "‘굿파트너’ 장나라, ‘SBS 연기대상’ 상 받나…최고시청률 17.9%[美친시청률]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/20/MU2WIZJZMU4TKMZUMVQTONJTGQ/",
-     "press": "조선일보"
+     "t": "충남도, 인공지능 친화적 행정문화 혁신",
+     "u": "https://biz.heraldcorp.com/article/10975412",
+     "press": "헤럴드경제"
     }
    ]
   },
   {
-   "name": "엔비디아",
-   "idx": 40,
+   "name": "옌스 카스트로프",
+   "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
-     "u": "https://www.yna.co.kr/view/AKR20261220002000091",
+     "t": "황희찬, 2경기 연속골 폭발…샬케는 묀헨글라트바흐 2-1 격파",
+     "u": "https://www.yna.co.kr/view/AKR20261221014800007",
      "press": "연합뉴스"
     },
     {
-     "t": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743439",
-     "press": "KBS 뉴스"
+     "t": "'극장 골' 환호하는 아이한",
+     "u": "https://www.newsis.com/view/NISI20261221_0002325054",
+     "press": "뉴시스"
     },
     {
-     "t": "Nvidia 이사회 “젠슨 황 복귀 불가피”…후임 부재 우려, NYT 보도",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2214723",
-     "press": "Investing.com 한국어"
+     "t": "황희찬, 옌스와의 코리안더비서 웃었다…2경기 연속골",
+     "u": "https://www.donga.com/news/Sports/article/all/20261221/135235781/1",
+     "press": "동아일보"
     }
    ]
   },
   {
    "name": "롯데 자이언츠",
    "idx": 20,
-   "mv": "NEW",
+   "mv": 0,
    "news": [
     {
-     "t": "'충격' 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 \"롯데서 선발투수 활약 경력, 마이애미와 마이너 계약\"",
-     "u": "https://www.chosun.com/sports/world-baseball/2026/12/19/GMYWIMRZHEYTKMJQMFRWKYRXHA/",
+     "t": "롯데 도대체 왜 조용한가 → 발상을 뒤집은 새 수뇌부, 딱 1년만 더 기다려볼까",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/21/HE2DMMJWGNSGKMLBG5RWKNLDMU/",
      "press": "조선일보"
     },
     {
-     "t": "‘충격’ 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 “롯데서 선발투수 활약 경력, 마이애미와 마이너 계약”",
-     "u": "https://www.mt.co.kr/sports/2026/12/19/202612191256773574O",
-     "press": "머니투데이"
+     "t": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
+     "u": "https://news.tf.co.kr/read/baseball/2403352.htm",
+     "press": "더팩트"
     },
     {
-     "t": "10승 수확하고도 롯데서 방출, 데이비슨 새 행선지 구했다→마이애미 마이너 계약 \"부담 적은 영입\"",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025863",
-     "press": "SPOTV NEWS"
+     "t": "유강남·노진혁·한현희 이후 4년째 '0원'… 지갑 닫은 롯데가 믿는 구석은 딱 두 가지",
+     "u": "https://www.fnnews.com/news/202612180218169265",
+     "press": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "name": "나는 solo, 그 후 사랑은 계속된다",
+   "name": "권소현",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "20기 영호, 결혼 준비하다 결별…이번 원픽은 장미 (나솔사계)",
-     "u": "https://sports.donga.com/ent/article/all/20261219/135229513/1",
-     "press": "스포츠동아"
-    },
-    {
-     "t": "20기 정숙, ‘나솔’ 제작진·前 연인 영호 저격 “몇 년째 사골 끓여 먹어”",
-     "u": "https://sports.khan.co.kr/article/202612200710003",
-     "press": "스포츠경향"
-    },
-    {
-     "t": "'나솔사계' 국화, 인생 영화 공개에 20기 영호·18기 영식 폭소 '반전 매력 터져'",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025865",
-     "press": "SPOTV NEWS"
-    }
-   ]
-  },
-  {
-   "name": "왕즈이",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
-     "u": "https://www.chosun.com/sports/sports_general/2026/12/19/HAYGEYTFGM2GKZLGGU3DSNZYMI/",
-     "press": "조선일보"
-    },
-    {
-     "t": "‘여제와 함께 꿈을’ 안세영, 덴마크 WBL 개막 앞두고 현지 소녀 30명과 특별 훈련",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853052",
-     "press": "제민일보"
-    },
-    {
-     "t": "역대 승률 1위도 안세영, 2위도 안세영이었다... 中서도 조명한 위대한 대기록 \"35년간 유지됐던 기록마저 깨뜨렸다\"",
-     "u": "https://www.mt.co.kr/sports/2026/12/18/2026121815161093587",
+     "t": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777",
      "press": "머니투데이"
-    }
-   ]
-  },
-  {
-   "name": "오현규",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "“맨체스터 유나이티드·토트넘 영입 기회 제안받아”…韓 국가대표 공격수 오현규 희소식, ‘경쟁자’ 블라호비치 이적설 제기",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%86%E1%85%A2%E1%86%AB%E1%84%8E%E1%85%A6%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5-%E1%84%8B%E1%85%B2%E1%84%82%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%90%E1%85%B5%E1%84%83%E1%85%B3-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC-%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%87%E1%85%A1%E1%86%AE%E1%84%8B%E1%85%A1--%E9%9F%93-%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%80%E1%85%A7%E1%86%A8%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2-%E1%84%92%E1%85%B4%E1%84%89%E1%85%A9%E1%84%89%E1%85%B5%E1%86%A8--%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%8C%E1%85%A1-%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%92%E1%85%A9%E1%84%87%E1%85%B5%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%89%E1%85%A5%E1%86%AF-%E1%84%8C%E1%85%A6%E1%84%80%E1%85%B5/bltc7b4e77f7b3fab45",
-     "press": "Goal.com"
     },
     {
-     "t": "\"손흥민이 추천\" '국대 공격수' 오현규, 韓 역대 16호 프리미어리거 등극 무산되나...'경쟁자' 블라호비치 EPL 이적설 등장, \"맨유-토트",
-     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100113780008747",
-     "press": "스포츠조선"
+     "t": "권소현, 활동할 때는 부모님께 돈 다 드렸는데..“이젠 그럴 상황 아냐, 기대고 싶다”",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRRGKNRRMU3TONJTMRSWKYRRMU/",
+     "press": "Chosunbiz"
     },
     {
-     "t": "'쏘니 떠난 뒤 골잡이 실종' 토트넘 미친 결단 내릴까…1440억 공격수 노린다 \"꾸준히 뛰어난 득점력을 보여줬다\"",
-     "u": "https://mydaily.co.kr/page/view/2026121715472308510",
+     "t": "포미닛 권소현, 부모님과 여행 중 울컥…\"여유 있으면 비싼 거 해줄 텐데\" [마데핫리뷰]",
+     "u": "https://mydaily.co.kr/page/view/2026122021123406311",
      "press": "마이데일리"
     }
    ]
   },
   {
-   "name": "신진서",
+   "name": "적금",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "신진서, 세계기선전 첫판 승리…16강서 안성준과 격돌",
-     "u": "https://www.yna.co.kr/view/AKR20261219056500007",
-     "press": "연합뉴스"
+     "t": "정기적금 이자가 ‘최고 연 7%’?…‘최고금리’에 혹하지 마세요",
+     "u": "https://www.khan.co.kr/article/202612210600081",
+     "press": "경향신문"
     },
     {
-     "t": "신진서 등 한국 8명 생존…최정, 반집의 벽에 막혀",
-     "u": "https://www.cyberoro.com/news/N_news_view.oro?num=533045&agree=2",
-     "press": "사이버오로"
+     "t": "'연 7%' 금리 주는 적금?…금리만 보고 부었다간 낭패",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901834",
+     "press": "SBS 뉴스"
     },
     {
-     "t": "신진서 16강행 “신한은행 블루캠퍼스 밥이 정말 맛있어서 만족. 덕분에 컨디션도 좋다”",
-     "u": "https://www.mk.co.kr/news/sports/12238360",
-     "press": "매일경제"
+     "t": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주의 은행 적금금리-12월 3주]",
+     "u": "https://www.fntimes.com/html/view.php?ud=2026121809575557955e6e69892f_18",
+     "press": "한국금융신문"
     }
    ]
   },
   {
-   "name": "la liga",
+   "name": "deportivo de la coruna vs real madrid standings",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "Barcelona vs Real Sociedad Confirmed Lineups",
-     "u": "https://www.whoscored.com/news/MEWQgpwDyU6WM8ph3wUFTw/show/cng112-20261219-barcelona-vs-real-sociedad-confirmed-lineup-1797706396",
+     "t": "Deportivo de A Coruna vs Real Madrid Confirmed Lineups",
+     "u": "https://www.whoscored.com/news/yAm3T-wL20KUNcCDky7OnQ/show/cng112-20261220-deportivo-de-a-coruna-vs-real-madrid-confirmed-lineup-1797792660",
      "press": "WhoScored.com"
     },
     {
-     "t": "Flick talks Cancelo, Pedri, Adeyemi, Gordon, Lamine, January transfer plans ahea",
-     "u": "https://barcauniversal.com/flick-talks-cancelo-pedri-adeyemi-gordon-lamine-january-transfer-plans-ahead-of-barcelona-vs-real-sociedad/",
-     "press": "Barca Universal"
+     "t": "Real Madrid Training Session And Press Conference",
+     "u": "https://www.reutersconnect.com/item/real-madrid-training-session-and-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOVVIUjU",
+     "press": "Reuters Connect"
     },
     {
-     "t": "Raphinha scores in 33 seconds, then a free-kick in the 5th minute",
-     "u": "https://www.tufutbolero.com/en/news/raphinha-scores-in-33-seconds-then-a-free-kick-in-the-5th-256c9b",
-     "press": "Tu Futbolero"
+     "t": "Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid c",
+     "u": "https://www.goal.com/en/news/violent-storm-hits-deportivo-la-coruna-s-stadium-what-now-for-the-real-madrid-clash/blt8a4c5c8ca15fcb87",
+     "press": "Goal.com"
     }
    ]
   },
   {
-   "name": "도로",
+   "name": "자영업",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "충청권 광역급행철도 CTX ‘속도’…민간투자대상사업 지정",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742951",
-     "press": "KBS 뉴스"
+     "t": "\"퇴직금 들고 뛰어들었다 빚만 남아\"…5060 자영업 줄줄이 폐업하는 이유",
+     "u": "https://www.newsis.com/view/NISX20261214_0003907200",
+     "press": "뉴시스"
     },
     {
-     "t": "위례과천선·CTX 민자사업자 모집…내년 4월까지 제안 접수",
-     "u": "https://www.electimes.com/news/articleView.html?idxno=376298",
-     "press": "전기신문"
+     "t": "\"불황도 빚도 지긋지긋\" 버티다 폐업한 자영업자, 회생법원 갔더니 직장인도 '수두룩' [낮은 곳의 기록자]",
+     "u": "https://www.fnnews.com/news/202612120731391669",
+     "press": "파이낸셜뉴스"
     },
     {
-     "t": "‘용인~광주 고속화도로’ 민간투자심의통과...전국 첫 도민펀드 민자도로",
-     "u": "https://www.kyeonggi.com/article/20261218580285",
-     "press": "경기일보"
-    }
-   ]
-  },
-  {
-   "name": "유럽 의회",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착",
-     "u": "https://www.yna.co.kr/view/AKR20261218180200098",
+     "t": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+     "u": "https://www.yna.co.kr/view/AKR20261220046900002",
      "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "리트냥이",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
+     "u": "https://www.mk.co.kr/news/society/12238858",
+     "press": "매일경제"
     },
     {
-     "t": "자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고",
-     "u": "https://www.donga.com/news/Economy/article/all/20261217/135221540/2",
-     "press": "동아일보"
+     "t": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
+     "u": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411",
+     "press": "programs.sbs.co.kr"
     },
     {
-     "t": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-     "u": "https://auto.danawa.com/news/all/6089635",
-     "press": "다나와 자동차"
+     "t": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60920",
+     "press": "주간조선"
+    }
+   ]
+  },
+  {
+   "name": "한국마사회",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "한국마사회, 대학생과 함께 겨울방학 아동돌봄 지원 나서",
+     "u": "https://www.kyeonggi.com/article/20261220580230",
+     "press": "경기일보"
+    },
+    {
+     "t": "한국마사회·농어촌희망재단, 대학생 봉사자와 겨울방학 지역아동 돌봄 지원",
+     "u": "https://www.lawissue.co.kr/view.php?ud=202612210802513713f34b3b3f63_12",
+     "press": "로이슈"
+    },
+    {
+     "t": "한국마사회, 청년 성장과 지역아동 돌봄 선순환… 자원봉사 발대식",
+     "u": "https://www.sportsworldi.com/newsView/20261220509813",
+     "press": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "name": "김혜성",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "“김혜성 당장 트레이드 요청해” 강정호 말 들어야하나→美 충격 전망 떴다 “KIM 내년에도 마이너리그 잔류 유력",
+     "u": "https://www.koreadaily.com/article/20261218152148824",
+     "press": "미주중앙일보"
+    },
+    {
+     "t": "‘5번째 내야수는 프리랜드’…김혜성, 2027 개막 로스터 경쟁 빨간불",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853208",
+     "press": "제민일보"
+    },
+    {
+     "t": "김혜성 그토록 아꼈던 로하스가 왜 이런 말을…\"우리와 함께하길 바라지만 야구는 비즈니스\" 트레이드 암시인가",
+     "u": "https://www.chosun.com/sports/world-baseball/2026/12/20/MVRWKM3DGU2WGZTBMQ2WGMJUGY/",
+     "press": "조선일보"
     }
    ]
   }
