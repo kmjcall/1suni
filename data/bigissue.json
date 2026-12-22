@@ -1,226 +1,210 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261221",
- "updated": "2026-12-21T09:06:31+09:00",
+ "targetDate": "20261222",
+ "updated": "2026-12-22T11:31:23+09:00",
  "list": [
   {
-   "name": "뉴스",
+   "name": "주한 미군",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "[오늘의 영상] 골보다 반짝인 루돌프 뒤풀이",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743619",
+     "t": "트럼프는 “미군 철수 가능성”…미 국방부는 한미 연합훈련 ‘홍보’",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744969",
      "press": "KBS 뉴스"
     },
     {
-     "t": "당진에 3조3150억원 규모 AI 데이터센터 조성…첫 삽",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007940",
-     "press": "아시아투데이"
+     "t": "美, 장병 1000명 참가한 한미 훈련 소개… \"우리가 주둔하는 이유\"",
+     "u": "https://www.chosun.com/international/us/2026/12/22/FS7D7FP2GZHUFNLKNFPGTQOF4I/",
+     "press": "조선일보"
     },
     {
-     "t": "충남도, 인공지능 친화적 행정문화 혁신",
-     "u": "https://biz.heraldcorp.com/article/10975412",
-     "press": "헤럴드경제"
+     "t": "육군 55사단, 미8군과 연합 집중체력단련…전투체력 강화",
+     "u": "https://www.news1.kr/local/gyeonggi/6393404",
+     "press": "뉴스1"
     }
    ]
   },
   {
-   "name": "옌스 카스트로프",
-   "idx": 20,
+   "name": "새벽배송",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "황희찬, 2경기 연속골 폭발…샬케는 묀헨글라트바흐 2-1 격파",
-     "u": "https://www.yna.co.kr/view/AKR20261221014800007",
+     "t": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
+     "press": "조선일보"
+    },
+    {
+     "t": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
+     "u": "https://www.yna.co.kr/view/AKR20261221115300001",
      "press": "연합뉴스"
     },
     {
-     "t": "'극장 골' 환호하는 아이한",
-     "u": "https://www.newsis.com/view/NISI20261221_0002325054",
-     "press": "뉴시스"
-    },
-    {
-     "t": "황희찬, 옌스와의 코리안더비서 웃었다…2경기 연속골",
-     "u": "https://www.donga.com/news/Sports/article/all/20261221/135235781/1",
+     "t": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
      "press": "동아일보"
     }
    ]
   },
   {
-   "name": "롯데 자이언츠",
-   "idx": 20,
-   "mv": 0,
+   "name": "배우",
+   "idx": 50,
+   "mv": "NEW",
    "news": [
     {
-     "t": "롯데 도대체 왜 조용한가 → 발상을 뒤집은 새 수뇌부, 딱 1년만 더 기다려볼까",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/21/HE2DMMJWGNSGKMLBG5RWKNLDMU/",
-     "press": "조선일보"
+     "t": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "u": "https://www.yna.co.kr/view/AKR20261222005300075",
+     "press": "연합뉴스"
     },
     {
-     "t": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
-     "u": "https://news.tf.co.kr/read/baseball/2403352.htm",
-     "press": "더팩트"
+     "t": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0",
+     "press": "연합뉴스TV"
     },
     {
-     "t": "유강남·노진혁·한현희 이후 4년째 '0원'… 지갑 닫은 롯데가 믿는 구석은 딱 두 가지",
-     "u": "https://www.fnnews.com/news/202612180218169265",
-     "press": "파이낸셜뉴스"
+     "t": "‘에이리언 2’·‘밀레니엄’ 랜스 헨릭슨 별세…향년 86세",
+     "u": "https://www.donga.com/news/Culture/article/all/20261222/135243978/1",
+     "press": "동아일보"
     }
    ]
   },
   {
-   "name": "권소현",
+   "name": "삼성중공업",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "울산시, AX시대 맞춘 노동정책 수립 착수",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744599",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "울산 노사민정, 산업전환기 노동자 참여 확대 방안 논의",
+     "u": "https://www.yna.co.kr/view/AKR20261220028800057",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련",
+     "u": "https://www.etnews.com/20261221000243",
+     "press": "전자신문"
+    }
+   ]
+  },
+  {
+   "name": "청주시",
+   "idx": 20,
+   "mv": "NEW",
+   "news": []
+  },
+  {
+   "name": "가디 아이젠코트",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+     "u": "https://www.yna.co.kr/view/AKR20261222004300079",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"",
+     "u": "https://www.fnnews.com/news/202612220945068384",
+     "press": "파이낸셜뉴스"
+    },
+    {
+     "t": "미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제",
+     "u": "https://www.voakorea.com/a/8238511.html",
+     "press": "VOA 한국어 홈페이지"
+    }
+   ]
+  },
+  {
+   "name": "동지팥죽",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
+     "u": "https://www.yna.co.kr/view/AKR20261222033000030",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
+     "u": "https://www.news1.kr/local/busan-gyeongnam/6394884",
+     "press": "뉴스1"
+    },
+    {
+     "t": "동지 팥죽 새알심 빚기 한창…대관음사 34년째·삼광사 1만3천여 명 이웃 나눔",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853977",
+     "press": "제민일보"
+    }
+   ]
+  },
+  {
+   "name": "접종",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777",
-     "press": "머니투데이"
-    },
-    {
-     "t": "권소현, 활동할 때는 부모님께 돈 다 드렸는데..“이젠 그럴 상황 아냐, 기대고 싶다”",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRRGKNRRMU3TONJTMRSWKYRRMU/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "포미닛 권소현, 부모님과 여행 중 울컥…\"여유 있으면 비싼 거 해줄 텐데\" [마데핫리뷰]",
-     "u": "https://mydaily.co.kr/page/view/2026122021123406311",
-     "press": "마이데일리"
-    }
-   ]
-  },
-  {
-   "name": "적금",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "정기적금 이자가 ‘최고 연 7%’?…‘최고금리’에 혹하지 마세요",
-     "u": "https://www.khan.co.kr/article/202612210600081",
-     "press": "경향신문"
-    },
-    {
-     "t": "'연 7%' 금리 주는 적금?…금리만 보고 부었다간 낭패",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901834",
-     "press": "SBS 뉴스"
-    },
-    {
-     "t": "12개월 최고 연 7.00%…경남은행 '오면우대! 하면우대! 정기적금' [이주의 은행 적금금리-12월 3주]",
-     "u": "https://www.fntimes.com/html/view.php?ud=2026121809575557955e6e69892f_18",
-     "press": "한국금융신문"
-    }
-   ]
-  },
-  {
-   "name": "deportivo de la coruna vs real madrid standings",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Deportivo de A Coruna vs Real Madrid Confirmed Lineups",
-     "u": "https://www.whoscored.com/news/yAm3T-wL20KUNcCDky7OnQ/show/cng112-20261220-deportivo-de-a-coruna-vs-real-madrid-confirmed-lineup-1797792660",
-     "press": "WhoScored.com"
-    },
-    {
-     "t": "Real Madrid Training Session And Press Conference",
-     "u": "https://www.reutersconnect.com/item/real-madrid-training-session-and-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOVVIUjU",
-     "press": "Reuters Connect"
-    },
-    {
-     "t": "Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid c",
-     "u": "https://www.goal.com/en/news/violent-storm-hits-deportivo-la-coruna-s-stadium-what-now-for-the-real-madrid-clash/blt8a4c5c8ca15fcb87",
-     "press": "Goal.com"
-    }
-   ]
-  },
-  {
-   "name": "자영업",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "\"퇴직금 들고 뛰어들었다 빚만 남아\"…5060 자영업 줄줄이 폐업하는 이유",
-     "u": "https://www.newsis.com/view/NISX20261214_0003907200",
-     "press": "뉴시스"
-    },
-    {
-     "t": "\"불황도 빚도 지긋지긋\" 버티다 폐업한 자영업자, 회생법원 갔더니 직장인도 '수두룩' [낮은 곳의 기록자]",
-     "u": "https://www.fnnews.com/news/202612120731391669",
-     "press": "파이낸셜뉴스"
-    },
-    {
-     "t": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
-     "u": "https://www.yna.co.kr/view/AKR20261220046900002",
+     "t": "삼척시, 대상포진 접종 60세로 확대…예방 사각지대 축소",
+     "u": "https://www.yna.co.kr/view/AKR20261222049700062",
      "press": "연합뉴스"
+    },
+    {
+     "t": "진주시, 12월 31일까지 '인플루엔자(독감) 예방접종' 당부",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788068",
+     "press": "국제뉴스"
+    },
+    {
+     "t": "강북구, 내년부터 65세 이상 주민 대상포진 접종비 지원",
+     "u": "https://www.medifonews.com/news/article.html?no=220935",
+     "press": "메디포뉴스"
     }
    ]
   },
   {
-   "name": "리트냥이",
-   "idx": 5,
+   "name": "의원님이 보우하사",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
-     "u": "https://www.mk.co.kr/news/society/12238858",
+     "t": "‘의원님이 보우하사’ 김윤석, 김선호에게만 보이는 귀신 된다",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12239092",
      "press": "매일경제"
     },
     {
-     "t": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
-     "u": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411",
-     "press": "programs.sbs.co.kr"
+     "t": "김윤석 사망→김선호 운명적 첫 만남…27년 1월 16일 첫방 (의보사)",
+     "u": "https://sports.donga.com/ent/article/all/20261221/135236009/1",
+     "press": "스포츠동아"
     },
     {
-     "t": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60920",
-     "press": "주간조선"
+     "t": "tvN 판 키웠다…’1298만 관객→2주 연속 세계 1위’ 흥행 보증수표 집결한 韓 드라마",
+     "u": "https://tvreport.co.kr/broadcast/article/1100281/",
+     "press": "TV리포트"
     }
    ]
   },
   {
-   "name": "한국마사회",
-   "idx": 5,
+   "name": "서경석",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "한국마사회, 대학생과 함께 겨울방학 아동돌봄 지원 나서",
-     "u": "https://www.kyeonggi.com/article/20261220580230",
-     "press": "경기일보"
+     "t": "\"나이 3살 차이인데 아들이 됐다\" 서경석·조혜련, 30년 만에 재회",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3789251",
+     "press": "국제뉴스"
     },
     {
-     "t": "한국마사회·농어촌희망재단, 대학생 봉사자와 겨울방학 지역아동 돌봄 지원",
-     "u": "https://www.lawissue.co.kr/view.php?ud=202612210802513713f34b3b3f63_12",
-     "press": "로이슈"
+     "t": "조혜련·서경석, ‘울엄마’ 모자 인연 노래 무대로 이어",
+     "u": "https://www.jejutwn.com/news/article.html?no=465815",
+     "press": "제주교통복지신문"
     },
     {
-     "t": "한국마사회, 청년 성장과 지역아동 돌봄 선순환… 자원봉사 발대식",
-     "u": "https://www.sportsworldi.com/newsView/20261220509813",
-     "press": "스포츠월드"
-    }
-   ]
-  },
-  {
-   "name": "김혜성",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "“김혜성 당장 트레이드 요청해” 강정호 말 들어야하나→美 충격 전망 떴다 “KIM 내년에도 마이너리그 잔류 유력",
-     "u": "https://www.koreadaily.com/article/20261218152148824",
-     "press": "미주중앙일보"
-    },
-    {
-     "t": "‘5번째 내야수는 프리랜드’…김혜성, 2027 개막 로스터 경쟁 빨간불",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853208",
-     "press": "제민일보"
-    },
-    {
-     "t": "김혜성 그토록 아꼈던 로하스가 왜 이런 말을…\"우리와 함께하길 바라지만 야구는 비즈니스\" 트레이드 암시인가",
-     "u": "https://www.chosun.com/sports/world-baseball/2026/12/20/MVRWKM3DGU2WGZTBMQ2WGMJUGY/",
-     "press": "조선일보"
+     "t": "조혜련, 중학교 자퇴했던 아들 근황…워홀 마치고 귀국 \"집에 와서 울더라\" (아침마당)",
+     "u": "https://www.xportsnews.com/article/2231030",
+     "press": "www.xportsnews.com"
     }
    ]
   }
