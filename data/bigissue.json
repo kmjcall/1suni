@@ -1,210 +1,210 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261222",
- "updated": "2026-12-22T11:31:23+09:00",
+ "targetDate": "20261223",
+ "updated": "2026-12-23T09:57:58+09:00",
  "list": [
   {
-   "name": "주한 미군",
+   "name": "공공기관 지방이전",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "트럼프는 “미군 철수 가능성”…미 국방부는 한미 연합훈련 ‘홍보’",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744969",
-     "press": "KBS 뉴스"
+     "t": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상",
+     "u": "https://www.yna.co.kr/view/AKR20261222168700001",
+     "press": "연합뉴스"
     },
     {
-     "t": "美, 장병 1000명 참가한 한미 훈련 소개… \"우리가 주둔하는 이유\"",
-     "u": "https://www.chosun.com/international/us/2026/12/22/FS7D7FP2GZHUFNLKNFPGTQOF4I/",
+     "t": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
+     "u": "https://www.chosun.com/economy/real_estate/2026/12/23/5YWPS44WDNH55IM4IYLXOSUZ5Q/",
      "press": "조선일보"
     },
     {
-     "t": "육군 55사단, 미8군과 연합 집중체력단련…전투체력 강화",
-     "u": "https://www.news1.kr/local/gyeonggi/6393404",
-     "press": "뉴스1"
+     "t": "공공기관 2차 이전 발표 D-1…‘한은 기대감’에 세종 부동산 시장 ‘들썩’",
+     "u": "https://www.mk.co.kr/news/realestate/12240467",
+     "press": "매일경제"
     }
    ]
   },
   {
-   "name": "새벽배송",
-   "idx": 50,
+   "name": "강소휘",
+   "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
-     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
-     "press": "조선일보"
-    },
-    {
-     "t": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
-     "u": "https://www.yna.co.kr/view/AKR20261221115300001",
+     "t": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261222181751007",
      "press": "연합뉴스"
     },
     {
-     "t": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
-     "press": "동아일보"
-    }
-   ]
-  },
-  {
-   "name": "배우",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
-     "u": "https://www.yna.co.kr/view/AKR20261222005300075",
-     "press": "연합뉴스"
+     "t": "'연봉 퀸의 소신 발언' 강소휘, FA 규정 개편에 \"이러다 아무도 배구 안 할 듯... 제가 돈 조금 받았다면 가만히 있었을 것\" [장충 현장",
+     "u": "https://www.mt.co.kr/sports/2026/12/23/2026122223124348181",
+     "press": "머니투데이"
     },
     {
-     "t": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0",
-     "press": "연합뉴스TV"
-    },
-    {
-     "t": "‘에이리언 2’·‘밀레니엄’ 랜스 헨릭슨 별세…향년 86세",
-     "u": "https://www.donga.com/news/Culture/article/all/20261222/135243978/1",
-     "press": "동아일보"
-    }
-   ]
-  },
-  {
-   "name": "삼성중공업",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "울산시, AX시대 맞춘 노동정책 수립 착수",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744599",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "울산 노사민정, 산업전환기 노동자 참여 확대 방안 논의",
-     "u": "https://www.yna.co.kr/view/AKR20261220028800057",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련",
-     "u": "https://www.etnews.com/20261221000243",
-     "press": "전자신문"
-    }
-   ]
-  },
-  {
-   "name": "청주시",
-   "idx": 20,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "가디 아이젠코트",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
-     "u": "https://www.yna.co.kr/view/AKR20261222004300079",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"",
-     "u": "https://www.fnnews.com/news/202612220945068384",
-     "press": "파이낸셜뉴스"
-    },
-    {
-     "t": "미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제",
-     "u": "https://www.voakorea.com/a/8238511.html",
-     "press": "VOA 한국어 홈페이지"
-    }
-   ]
-  },
-  {
-   "name": "동지팥죽",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
-     "u": "https://www.yna.co.kr/view/AKR20261222033000030",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
-     "u": "https://www.news1.kr/local/busan-gyeongnam/6394884",
-     "press": "뉴스1"
-    },
-    {
-     "t": "동지 팥죽 새알심 빚기 한창…대관음사 34년째·삼광사 1만3천여 명 이웃 나눔",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853977",
+     "t": "김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질주",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854400",
      "press": "제민일보"
     }
    ]
   },
   {
-   "name": "접종",
-   "idx": 10,
+   "name": "재건축",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "삼척시, 대상포진 접종 60세로 확대…예방 사각지대 축소",
-     "u": "https://www.yna.co.kr/view/AKR20261222049700062",
+     "t": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
+     "u": "https://www.yna.co.kr/view/AKR20261223027100004",
      "press": "연합뉴스"
     },
     {
-     "t": "진주시, 12월 31일까지 '인플루엔자(독감) 예방접종' 당부",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788068",
-     "press": "국제뉴스"
+     "t": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257",
+     "press": "이데일리"
     },
     {
-     "t": "강북구, 내년부터 65세 이상 주민 대상포진 접종비 지원",
-     "u": "https://www.medifonews.com/news/article.html?no=220935",
-     "press": "메디포뉴스"
+     "t": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/2026121809564964083d402397f_1",
+     "press": "글로벌이코노믹"
     }
    ]
   },
   {
-   "name": "의원님이 보우하사",
-   "idx": 10,
+   "name": "삼성sdi",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘의원님이 보우하사’ 김윤석, 김선호에게만 보이는 귀신 된다",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12239092",
-     "press": "매일경제"
+     "t": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+     "u": "https://www.fnnews.com/news/202612230836091533",
+     "press": "파이낸셜뉴스"
     },
     {
-     "t": "김윤석 사망→김선호 운명적 첫 만남…27년 1월 16일 첫방 (의보사)",
-     "u": "https://sports.donga.com/ent/article/all/20261221/135236009/1",
-     "press": "스포츠동아"
+     "t": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
+     "u": "https://www.etoday.co.kr/news/view/2664343",
+     "press": "이투데이"
     },
     {
-     "t": "tvN 판 키웠다…’1298만 관객→2주 연속 세계 1위’ 흥행 보증수표 집결한 韓 드라마",
-     "u": "https://tvreport.co.kr/broadcast/article/1100281/",
-     "press": "TV리포트"
+     "t": "[단독] 삼성SDI 헝가리 공장 증설 '제동' … 2개 건물 사용승인 절차 정지",
+     "u": "https://www.safetimes.co.kr/news/articleView.html?idxno=248783",
+     "press": "세이프타임즈"
     }
    ]
   },
   {
-   "name": "서경석",
-   "idx": 10,
+   "name": "정미애",
+   "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "\"나이 3살 차이인데 아들이 됐다\" 서경석·조혜련, 30년 만에 재회",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3789251",
+     "t": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
      "press": "국제뉴스"
     },
     {
-     "t": "조혜련·서경석, ‘울엄마’ 모자 인연 노래 무대로 이어",
-     "u": "https://www.jejutwn.com/news/article.html?no=465815",
+     "t": "가요무대 1978회, 12월 신청곡 14곡 선보인다",
+     "u": "https://www.jejutwn.com/news/article.html?no=465810",
      "press": "제주교통복지신문"
     },
     {
-     "t": "조혜련, 중학교 자퇴했던 아들 근황…워홀 마치고 귀국 \"집에 와서 울더라\" (아침마당)",
-     "u": "https://www.xportsnews.com/article/2231030",
-     "press": "www.xportsnews.com"
+     "t": "오유진, 10대 감성 담은 ‘동창생’…세대 초월 무대 (‘가요무대’)",
+     "u": "https://www.sportsworldi.com/newsView/20261222505534",
+     "press": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "name": "보험",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
+     "u": "https://www.yna.co.kr/view/AKR20261223024500003",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "DB손해보험, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원",
+     "u": "https://www.etnews.com/20261223000051",
+     "press": "전자신문"
+    },
+    {
+     "t": "DB손보, 코트라와 수출 중소기업 기술분쟁 소송보험 지원",
+     "u": "https://news.tf.co.kr/read/economy/2404560.htm",
+     "press": "더팩트"
+    }
+   ]
+  },
+  {
+   "name": "불",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "군산 아파트 5층서 불…2명 연기흡입·11명 대피",
+     "u": "https://www.donga.com/news/Society/article/all/20261222/135243466/1",
+     "press": "동아일보"
+    },
+    {
+     "t": "군산 한 아파트에서 화재…4명 경상",
+     "u": "https://www.yna.co.kr/view/AKR20261222001100055",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "늦은 밤 전북 군산 아파트서 불…2명 부상",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222080423kVS",
+     "press": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "name": "영화",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
+     "u": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
+     "press": "Hypebeast.KR"
+    },
+    {
+     "t": "40년 만에 영화로 탄생한 게임 레전드…‘젤다의 전설’ 내년 4월 개봉",
+     "u": "https://sports.donga.com/ent/article/all/20261223/135251891/1",
+     "press": "스포츠동아"
+    },
+    {
+     "t": "실사 영화 '젤다의 전설', 내년 4월 개봉…첫 예고편 공개",
+     "u": "https://www.newspim.com/news/view/20261223000174",
+     "press": "뉴스핌"
+    }
+   ]
+  },
+  {
+   "name": "인천e음",
+   "idx": 10,
+   "mv": "NEW",
+   "news": []
+  },
+  {
+   "name": "ionq",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "IONQ Inc Stock (IONQ) Moved Down by 8.31% on Dec 22: Key Drivers Unveiled",
+     "u": "https://www.tradingkey.com/news/market-movers/262358286-market-movers-ionq-20261222",
+     "press": "TradingKey"
+    },
+    {
+     "t": "IonQ files prospectus supplement for resale of 3.45 million shares",
+     "u": "https://www.investing.com/news/sec-filings/ionq-files-prospectus-supplement-for-resale-of-345-million-shares-93CH-5099959",
+     "press": "Investing.com"
+    },
+    {
+     "t": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Ho",
+     "u": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/",
+     "press": "24/7 Wall St."
     }
    ]
   }
