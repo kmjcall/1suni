@@ -1,210 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261223",
- "updated": "2026-12-23T09:57:58+09:00",
+ "targetDate": "20261224",
+ "updated": "2026-12-24T10:05:29+09:00",
  "list": [
   {
-   "name": "공공기관 지방이전",
+   "name": "넷플릭스",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상",
-     "u": "https://www.yna.co.kr/view/AKR20261222168700001",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
-     "u": "https://www.chosun.com/economy/real_estate/2026/12/23/5YWPS44WDNH55IM4IYLXOSUZ5Q/",
-     "press": "조선일보"
-    },
-    {
-     "t": "공공기관 2차 이전 발표 D-1…‘한은 기대감’에 세종 부동산 시장 ‘들썩’",
-     "u": "https://www.mk.co.kr/news/realestate/12240467",
-     "press": "매일경제"
-    }
-   ]
-  },
-  {
-   "name": "강소휘",
-   "idx": 100,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222181751007",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "'연봉 퀸의 소신 발언' 강소휘, FA 규정 개편에 \"이러다 아무도 배구 안 할 듯... 제가 돈 조금 받았다면 가만히 있었을 것\" [장충 현장",
-     "u": "https://www.mt.co.kr/sports/2026/12/23/2026122223124348181",
-     "press": "머니투데이"
-    },
-    {
-     "t": "김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질주",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854400",
-     "press": "제민일보"
-    }
-   ]
-  },
-  {
-   "name": "재건축",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
-     "u": "https://www.yna.co.kr/view/AKR20261223027100004",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257",
-     "press": "이데일리"
-    },
-    {
-     "t": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
-     "u": "https://www.g-enews.com/article/Economy/2026/12/2026121809564964083d402397f_1",
-     "press": "글로벌이코노믹"
-    }
-   ]
-  },
-  {
-   "name": "삼성sdi",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
-     "u": "https://www.fnnews.com/news/202612230836091533",
-     "press": "파이낸셜뉴스"
-    },
-    {
-     "t": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
-     "u": "https://www.etoday.co.kr/news/view/2664343",
-     "press": "이투데이"
-    },
-    {
-     "t": "[단독] 삼성SDI 헝가리 공장 증설 '제동' … 2개 건물 사용승인 절차 정지",
-     "u": "https://www.safetimes.co.kr/news/articleView.html?idxno=248783",
-     "press": "세이프타임즈"
-    }
-   ]
-  },
-  {
-   "name": "정미애",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
-     "press": "국제뉴스"
-    },
-    {
-     "t": "가요무대 1978회, 12월 신청곡 14곡 선보인다",
-     "u": "https://www.jejutwn.com/news/article.html?no=465810",
-     "press": "제주교통복지신문"
-    },
-    {
-     "t": "오유진, 10대 감성 담은 ‘동창생’…세대 초월 무대 (‘가요무대’)",
-     "u": "https://www.sportsworldi.com/newsView/20261222505534",
-     "press": "스포츠월드"
-    }
-   ]
-  },
-  {
-   "name": "보험",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
-     "u": "https://www.yna.co.kr/view/AKR20261223024500003",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "DB손해보험, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원",
-     "u": "https://www.etnews.com/20261223000051",
-     "press": "전자신문"
-    },
-    {
-     "t": "DB손보, 코트라와 수출 중소기업 기술분쟁 소송보험 지원",
-     "u": "https://news.tf.co.kr/read/economy/2404560.htm",
-     "press": "더팩트"
-    }
-   ]
-  },
-  {
-   "name": "불",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "군산 아파트 5층서 불…2명 연기흡입·11명 대피",
-     "u": "https://www.donga.com/news/Society/article/all/20261222/135243466/1",
+     "t": "‘천천히 강렬하게’ 넷플릭스 글로벌 비영어 쇼 2위…6개 국가 1위",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261223/135252467/1",
      "press": "동아일보"
     },
     {
-     "t": "군산 한 아파트에서 화재…4명 경상",
-     "u": "https://www.yna.co.kr/view/AKR20261222001100055",
+     "t": "공유·장나라 다 제쳤다…송혜교, 크리스마스 파트3 앞두고 화제성 2주 연속 1위",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854459",
+     "press": "제민일보"
+    },
+    {
+     "t": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
+     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
+     "press": "KBS연예"
+    }
+   ]
+  },
+  {
+   "name": "인천국제공항",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "인천공항공사, 수입화물 출고신청 무서류화 서비스 국내 조업사 터미널로 전면확대",
+     "u": "https://www.yna.co.kr/view/RPR20261223007200353",
      "press": "연합뉴스"
     },
     {
-     "t": "늦은 밤 전북 군산 아파트서 불…2명 부상",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222080423kVS",
-     "press": "연합뉴스TV"
+     "t": "인천공항 수입화물 출고신청 종이 서류 사라진다",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045030",
+     "press": "기호일보"
+    },
+    {
+     "t": "인천공항 수입화물 출고 절차 디지털화 전면 확대",
+     "u": "https://stock.mk.co.kr/news/view/1222505",
+     "press": "매일경제 마켓"
     }
    ]
   },
   {
-   "name": "영화",
+   "name": "중앙대",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
-     "u": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
-     "press": "Hypebeast.KR"
+     "t": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
+     "u": "https://www.mk.co.kr/news/society/12241545",
+     "press": "매일경제"
     },
     {
-     "t": "40년 만에 영화로 탄생한 게임 레전드…‘젤다의 전설’ 내년 4월 개봉",
-     "u": "https://sports.donga.com/ent/article/all/20261223/135251891/1",
-     "press": "스포츠동아"
+     "t": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257",
+     "press": "이데일리"
     },
     {
-     "t": "실사 영화 '젤다의 전설', 내년 4월 개봉…첫 예고편 공개",
-     "u": "https://www.newspim.com/news/view/20261223000174",
-     "press": "뉴스핌"
+     "t": "중앙대 학생총회서 이런 말 \"이재명 장남, 카리나에 무릎 꿇어\"…중앙대 항의전화",
+     "u": "https://news.jtbc.co.kr/article/NB12334430",
+     "press": "JTBC"
     }
    ]
   },
   {
-   "name": "인천e음",
-   "idx": 10,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "ionq",
+   "name": "크리스마스 캐롤",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "IONQ Inc Stock (IONQ) Moved Down by 8.31% on Dec 22: Key Drivers Unveiled",
-     "u": "https://www.tradingkey.com/news/market-movers/262358286-market-movers-ionq-20261222",
-     "press": "TradingKey"
+     "t": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
+     "u": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/",
+     "press": "조선일보"
     },
     {
-     "t": "IonQ files prospectus supplement for resale of 3.45 million shares",
-     "u": "https://www.investing.com/news/sec-filings/ionq-files-prospectus-supplement-for-resale-of-345-million-shares-93CH-5099959",
-     "press": "Investing.com"
+     "t": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
+     "u": "https://www.yna.co.kr/view/AKR20261223055600005",
+     "press": "연합뉴스"
     },
     {
-     "t": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Ho",
-     "u": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/",
-     "press": "24/7 Wall St."
+     "t": "[임진모의 대중음악 열전] 크리스마스이브와 캐럴",
+     "u": "https://www.kyeonggi.com/article/20261222580023",
+     "press": "경기일보"
+    }
+   ]
+  },
+  {
+   "name": "루닛",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
+     "press": "이데일리"
+    },
+    {
+     "t": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
+     "u": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "[특징주] 루닛, 경영진 약 310억원 규모 지분 매각 추진…약세",
+     "u": "https://www.ekn.kr/web/view.php?key=20261224022337722",
+     "press": "에너지경제신문"
+    }
+   ]
+  },
+  {
+   "name": "배재대",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
+     "u": "https://www.newsis.com/view/NISX20261223_0003920754",
+     "press": "뉴시스"
+    },
+    {
+     "t": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
+     "u": "https://www.ggilbo.com/news/articleView.html?idxno=1201388",
+     "press": "금강일보"
+    },
+    {
+     "t": "[포토뉴스] 배재대 성인학습자 3년 대학생활 사진전...배움과 성장의 순간 기록",
+     "u": "https://daily.hankooki.com/news/articleView.html?idxno=1438527",
+     "press": "데일리한국"
+    }
+   ]
+  },
+  {
+   "name": "netflix",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Netflix's Nemesis: Four Cast Members To Exit Ahead Of Season 2 — Find Out Who",
+     "u": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/",
+     "press": "TVLine"
+    },
+    {
+     "t": "Netflix's Hit Crime Drama Loses 4 Stars Following Season 2 Budget Cuts",
+     "u": "https://www.cbr.com/netflix-crime-drama-nemesis-loses-4-stars-following-season-2-budget-cuts/",
+     "press": "Comic Book Resources"
+    },
+    {
+     "t": "Netflix Drama ‘Nemesis' Hit With Cast Shakeup Ahead of Season 2",
+     "u": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-drama-nemesis-hit-cast-224030996.html",
+     "press": "Yahoo"
+    }
+   ]
+  },
+  {
+   "name": "웨이브",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "크리스마스 연휴, 이불 밖은 '진짜 위험해!'…안방에서 뭐볼까?",
+     "u": "https://www.nocutnews.co.kr/news/6626298",
+     "press": "노컷뉴스"
+    },
+    {
+     "t": "‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개",
+     "u": "https://www.mk.co.kr/news/hot-issues/12240739",
+     "press": "매일경제"
+    },
+    {
+     "t": "단 10회 분량으로 전체 시청시간 3위…저력 보여준 한국 예능",
+     "u": "https://www.wikitree.co.kr/articles/1184414",
+     "press": "위키트리"
+    }
+   ]
+  },
+  {
+   "name": "의령군",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "교통 오지 의령…고속도로 시대 연다",
+     "u": "http://news.lghellovision.net/news/articleView.html?idxno=567266",
+     "press": "LG헬로비전"
+    },
+    {
+     "t": "전남광주 광역철도·도로 5개사업, 국가계획 반영…2조8천억규모",
+     "u": "https://www.yna.co.kr/view/AKR20261222163200054",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "의령군, '고속도로 시대 개막'… 군민과 기쁨 나눠",
+     "u": "https://www.gnmaeil.com/news/articleView.html?idxno=601649",
+     "press": "경남매일"
+    }
+   ]
+  },
+  {
+   "name": "cj그룹",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "현대차 노사, 지역 아동에게 크리스마스 선물·산타 페스티벌",
+     "u": "https://www.yna.co.kr/view/AKR20261223157600057",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "“도움 필요한 이웃들에게 온정 나눌 것”",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854551",
+     "press": "제민일보"
+    },
+    {
+     "t": "현대차그룹, 이웃사랑 성금 250억… 24년간 4890억",
+     "u": "https://www.donga.com/news/People/article/all/20261224/135259299/2",
+     "press": "동아일보"
     }
    ]
   }
