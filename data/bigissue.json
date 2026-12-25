@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261224",
- "updated": "2026-12-24T10:05:29+09:00",
+ "targetDate": "20261225",
+ "updated": "2026-12-25T10:04:12+09:00",
  "list": [
   {
-   "name": "넷플릭스",
+   "name": "배당",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘천천히 강렬하게’ 넷플릭스 글로벌 비영어 쇼 2위…6개 국가 1위",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261223/135252467/1",
-     "press": "동아일보"
-    },
-    {
-     "t": "공유·장나라 다 제쳤다…송혜교, 크리스마스 파트3 앞두고 화제성 2주 연속 1위",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854459",
-     "press": "제민일보"
-    },
-    {
-     "t": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
-     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
-     "press": "KBS연예"
-    }
-   ]
-  },
-  {
-   "name": "인천국제공항",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "인천공항공사, 수입화물 출고신청 무서류화 서비스 국내 조업사 터미널로 전면확대",
-     "u": "https://www.yna.co.kr/view/RPR20261223007200353",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "인천공항 수입화물 출고신청 종이 서류 사라진다",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045030",
-     "press": "기호일보"
-    },
-    {
-     "t": "인천공항 수입화물 출고 절차 디지털화 전면 확대",
-     "u": "https://stock.mk.co.kr/news/view/1222505",
-     "press": "매일경제 마켓"
-    }
-   ]
-  },
-  {
-   "name": "중앙대",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "“이 대통령, 안녕하신가” 외친 중앙대 학생 징계 검토?…총학생회 “사실 아냐”",
-     "u": "https://www.mk.co.kr/news/society/12241545",
-     "press": "매일경제"
-    },
-    {
-     "t": "\"이재명 장남, 카리나에 무릎 꿇어\"...항의 빗발에 중앙대 총학, 결국",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=05336566645681472&mediaCodeNo=257",
+     "t": "‘국민주’ 삼성전자 배당 받으려면 언제까지 사야 하나",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03899926645681472&mediaCodeNo=257",
      "press": "이데일리"
     },
     {
-     "t": "중앙대 학생총회서 이런 말 \"이재명 장남, 카리나에 무릎 꿇어\"…중앙대 항의전화",
-     "u": "https://news.jtbc.co.kr/article/NB12334430",
-     "press": "JTBC"
+     "t": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]",
+     "u": "https://www.segye.com/newsView/20261224512380",
+     "press": "세계일보"
+    },
+    {
+     "t": "\"삼성전자서 빠진 돈 몰릴 곳은…\" 연말 증시 '깜짝 전망' [한경우의 돈 되는 데이터]",
+     "u": "https://www.hankyung.com/article/2026122385116",
+     "press": "한국경제"
     }
    ]
   },
   {
-   "name": "크리스마스 캐롤",
-   "idx": 10,
+   "name": "운세",
+   "idx": 25,
    "mv": "NEW",
    "news": [
     {
-     "t": "[김도훈의 엑스레이] [152] 지겹다, 머라이어 캐리",
-     "u": "https://www.chosun.com/opinion/specialist_column/2026/12/22/DUVHVP3Q2BBQFJYXHY5G3OUQJA/",
-     "press": "조선일보"
+     "t": "2026년 12월 25일, 오늘의 띠별 운세 [인포그래픽]",
+     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251399",
+     "press": "시선뉴스"
     },
     {
-     "t": "캐럴로 물든 美 빌보드…머라이어 캐리 등 1∼29위 휩쓸어",
-     "u": "https://www.yna.co.kr/view/AKR20261223055600005",
-     "press": "연합뉴스"
+     "t": "[오늘의 운세] 2026년 12월 25일 별자리 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01328406645682128&mediaCodeNo=257",
+     "press": "이데일리"
     },
     {
-     "t": "[임진모의 대중음악 열전] 크리스마스이브와 캐럴",
-     "u": "https://www.kyeonggi.com/article/20261222580023",
-     "press": "경기일보"
+     "t": "[오늘의 운세/12월 25일]",
+     "u": "https://www.donga.com/news/Culture/article/all/20261225/135264726/2",
+     "press": "동아일보"
     }
    ]
   },
   {
-   "name": "루닛",
+   "name": "동원그룹",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "루닛 경영진, 312억 규모 주식 매도 나서…3년 전 유증 후폭풍",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=06051606645681472&mediaCodeNo=257",
-     "press": "이데일리"
+     "t": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
+     "u": "https://www.yna.co.kr/view/AKR20261224147100030",
+     "press": "연합뉴스"
     },
     {
-     "t": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
-     "u": "https://biz.chosun.com/stock/stock_general/2026/12/24/NDM3ZGHUPZBR3PFPCUKESXX2TA/",
-     "press": "Chosunbiz"
+     "t": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사",
+     "u": "https://www.donga.com/news/Economy/article/all/20261224/135263490/1",
+     "press": "동아일보"
     },
     {
-     "t": "[특징주] 루닛, 경영진 약 310억원 규모 지분 매각 추진…약세",
-     "u": "https://www.ekn.kr/web/view.php?key=20261224022337722",
+     "t": "물류에 힘 싣는 동원그룹…정기 인사서 박성순 동원로엑스 대표 사장 승진",
+     "u": "https://m.ekn.kr/view.php?key=20261224023077984",
      "press": "에너지경제신문"
     }
    ]
   },
   {
-   "name": "배재대",
+   "name": "다윈 누녜스",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "[교육소식]배재대, 성인학습자 대학생활 사진전 개막식 등",
-     "u": "https://www.newsis.com/view/NISX20261223_0003920754",
-     "press": "뉴시스"
+     "t": "'크리스마스 꼴찌' 맨유 살릴 구세주가 미국에 있다? 스콜스의 파격 제안 \"38세 레반도프스키 임대로 데려와\"",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/24/MM3TEZTEHBSTIMBQHE2GMMBTMQ/",
+     "press": "조선일보"
     },
     {
-     "t": "배재대, 글로벌 캡스톤디자인 논문 경진대회 등 개최",
-     "u": "https://www.ggilbo.com/news/articleView.html?idxno=1201388",
-     "press": "금강일보"
+     "t": "'꼴찌' 맨유, '사우디 리그 득점 선두' 토니 영입 검토",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905798",
+     "press": "SBS 뉴스"
     },
     {
-     "t": "[포토뉴스] 배재대 성인학습자 3년 대학생활 사진전...배움과 성장의 순간 기록",
-     "u": "https://daily.hankooki.com/news/articleView.html?idxno=1438527",
-     "press": "데일리한국"
+     "t": "‘EPL 꼴찌’ 맨유, 리버풀 출신 누녜스 영입 추진하나…포체티노가 원한다",
+     "u": "https://www.kukinews.com/article/view/kuk202612240028",
+     "press": "쿠키뉴스"
     }
    ]
   },
   {
-   "name": "netflix",
+   "name": "관세사",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "Netflix's Nemesis: Four Cast Members To Exit Ahead Of Season 2 — Find Out Who",
-     "u": "https://www.tvline.com/2355970/nemesis-domenick-lombardozzi-gabrielle-dennis-ariana-guerra-cedric-joe-leaving-season-2-netflix/",
-     "press": "TVLine"
+     "t": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
+     "u": "https://www.khan.co.kr/article/202612242021001",
+     "press": "경향신문"
     },
     {
-     "t": "Netflix's Hit Crime Drama Loses 4 Stars Following Season 2 Budget Cuts",
-     "u": "https://www.cbr.com/netflix-crime-drama-nemesis-loses-4-stars-following-season-2-budget-cuts/",
-     "press": "Comic Book Resources"
-    },
-    {
-     "t": "Netflix Drama ‘Nemesis' Hit With Cast Shakeup Ahead of Season 2",
-     "u": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-drama-nemesis-hit-cast-224030996.html",
-     "press": "Yahoo"
-    }
-   ]
-  },
-  {
-   "name": "웨이브",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "크리스마스 연휴, 이불 밖은 '진짜 위험해!'…안방에서 뭐볼까?",
-     "u": "https://www.nocutnews.co.kr/news/6626298",
-     "press": "노컷뉴스"
-    },
-    {
-     "t": "‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개",
-     "u": "https://www.mk.co.kr/news/hot-issues/12240739",
+     "t": "[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다",
+     "u": "https://www.mk.co.kr/news/society/12242690",
      "press": "매일경제"
     },
     {
-     "t": "단 10회 분량으로 전체 시청시간 3위…저력 보여준 한국 예능",
-     "u": "https://www.wikitree.co.kr/articles/1184414",
-     "press": "위키트리"
-    }
-   ]
-  },
-  {
-   "name": "의령군",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "교통 오지 의령…고속도로 시대 연다",
-     "u": "http://news.lghellovision.net/news/articleView.html?idxno=567266",
-     "press": "LG헬로비전"
-    },
-    {
-     "t": "전남광주 광역철도·도로 5개사업, 국가계획 반영…2조8천억규모",
-     "u": "https://www.yna.co.kr/view/AKR20261222163200054",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "의령군, '고속도로 시대 개막'… 군민과 기쁨 나눠",
-     "u": "https://www.gnmaeil.com/news/articleView.html?idxno=601649",
-     "press": "경남매일"
-    }
-   ]
-  },
-  {
-   "name": "cj그룹",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "현대차 노사, 지역 아동에게 크리스마스 선물·산타 페스티벌",
-     "u": "https://www.yna.co.kr/view/AKR20261223157600057",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "“도움 필요한 이웃들에게 온정 나눌 것”",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854551",
-     "press": "제민일보"
-    },
-    {
-     "t": "현대차그룹, 이웃사랑 성금 250억… 24년간 4890억",
-     "u": "https://www.donga.com/news/People/article/all/20261224/135259299/2",
+     "t": "[횡설수설/장원재]AI 안경 쓰고 6번 합격",
+     "u": "https://www.donga.com/news/Opinion/article/all/20261224/135264840/2",
      "press": "동아일보"
+    }
+   ]
+  },
+  {
+   "name": "해병대",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "김규하 합참의장, 해병대 2사단 군사대비태세 현장 점검",
+     "u": "https://www.yna.co.kr/view/PYH20261224149200013",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "김규하 합참의장, 취임 후 첫 현장점검‥\"적 도발 시 철저 응징\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10003008_36911.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "김규하 합참의장, 해병대 2사단·해군 2함대 등 방문…연말 대비태세 점검",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3792802",
+     "press": "국제뉴스"
+    }
+   ]
+  },
+  {
+   "name": "연기금",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "정부 기금 증시 유입 기대, 미 물가 뚫은 AI 랠리",
+     "u": "https://story.pay.naver.com/content/4309_39_C9",
+     "press": "네이버페이 머니스토리"
+    },
+    {
+     "t": "\"미래기금發 연초효과 강할 것…'AA-' 크레디트 최대 수혜\"",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451319",
+     "press": "연합인포맥스"
+    },
+    {
+     "t": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+     "u": "https://www.yna.co.kr/view/AKR20261223088000002",
+     "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "양양군",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "양양군, 올해 계약심사 197건 실시…예산 17억6천만원 절감",
+     "u": "https://www.yna.co.kr/view/AKR20261224064900062",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "양양군, 꼼꼼한 계약심사로 올해 17억 6000만 원 아꼈다",
+     "u": "https://www.news1.kr/local/kangwon/6397791",
+     "press": "뉴스1"
+    },
+    {
+     "t": "양양군, 계약심사로 올해 17억 6천만 원 예산 절감",
+     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430075",
+     "press": "웹이코노미"
+    }
+   ]
+  },
+  {
+   "name": "류현진",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드', ML 30개 구장 평생 무료 입장",
+     "u": "https://biz.chosun.com/sports/baseball/2026/12/25/HE4DEZTBMI3WIOBXMZSTQYZUMM/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "이게 바로 RYU 위엄! 코리안 몬스터, MLB '평생 입장권' 받았다…빅리그가 평생 예우하는 류현진 '위대한 발자취'",
+     "u": "https://www.koreadaily.com/article/20261224010700786",
+     "press": "미주중앙일보"
+    },
+    {
+     "t": "MLB 복지 확실하네! 류현진이 받은 ‘황금카드’의 놀라운 정체",
+     "u": "https://www.mk.co.kr/news/sports/12242111",
+     "press": "매일경제"
+    }
+   ]
+  },
+  {
+   "name": "렛츠런파크 영천",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "렛츠런파크 영천, 영천시보건소 등과 도박 중독 문제 예방 협력체계 MOU",
+     "u": "https://www.imaeil.com/page/view/2026122414452263010",
+     "press": "매일신문"
+    },
+    {
+     "t": "경산시, 생활폐기물 수거권역 확대…청소행정 전반 개선",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010261",
+     "press": "아시아투데이"
+    },
+    {
+     "t": "영천시, 한국마사회 유캔센터 등과 도박문제 예방 협약…경마장 이용객 보호 나서",
+     "u": "https://www.metroseoul.co.kr/article/20261224500468",
+     "press": "메트로신문"
     }
    ]
   }
