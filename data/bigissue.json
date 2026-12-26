@@ -1,226 +1,194 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261225",
- "updated": "2026-12-25T10:04:12+09:00",
+ "targetDate": "20261226",
+ "updated": "2026-12-26T09:49:56+09:00",
  "list": [
   {
-   "name": "배당",
+   "name": "드라마",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘국민주’ 삼성전자 배당 받으려면 언제까지 사야 하나",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=03899926645681472&mediaCodeNo=257",
-     "press": "이데일리"
+     "t": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855111",
+     "press": "제민일보"
     },
     {
-     "t": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]",
-     "u": "https://www.segye.com/newsView/20261224512380",
-     "press": "세계일보"
+     "t": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
+     "u": "https://www.fnnews.com/news/202612231737593476",
+     "press": "파이낸셜뉴스"
     },
     {
-     "t": "\"삼성전자서 빠진 돈 몰릴 곳은…\" 연말 증시 '깜짝 전망' [한경우의 돈 되는 데이터]",
-     "u": "https://www.hankyung.com/article/2026122385116",
-     "press": "한국경제"
+     "t": "[문화연예 플러스] 수지·김선호에 홀리다‥'현혹' 예고편 48시간 만에 천만 뷰",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002844_37012.html",
+     "press": "MBC 뉴스"
     }
    ]
   },
   {
-   "name": "운세",
-   "idx": 25,
+   "name": "인공지능",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "2026년 12월 25일, 오늘의 띠별 운세 [인포그래픽]",
-     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251399",
-     "press": "시선뉴스"
-    },
-    {
-     "t": "[오늘의 운세] 2026년 12월 25일 별자리 운세",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01328406645682128&mediaCodeNo=257",
-     "press": "이데일리"
-    },
-    {
-     "t": "[오늘의 운세/12월 25일]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261225/135264726/2",
-     "press": "동아일보"
-    }
-   ]
-  },
-  {
-   "name": "동원그룹",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
-     "u": "https://www.yna.co.kr/view/AKR20261224147100030",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사",
-     "u": "https://www.donga.com/news/Economy/article/all/20261224/135263490/1",
+     "t": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+     "u": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1",
      "press": "동아일보"
     },
     {
-     "t": "물류에 힘 싣는 동원그룹…정기 인사서 박성순 동원로엑스 대표 사장 승진",
-     "u": "https://m.ekn.kr/view.php?key=20261224023077984",
-     "press": "에너지경제신문"
-    }
-   ]
-  },
-  {
-   "name": "다윈 누녜스",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'크리스마스 꼴찌' 맨유 살릴 구세주가 미국에 있다? 스콜스의 파격 제안 \"38세 레반도프스키 임대로 데려와\"",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/24/MM3TEZTEHBSTIMBQHE2GMMBTMQ/",
-     "press": "조선일보"
-    },
-    {
-     "t": "'꼴찌' 맨유, '사우디 리그 득점 선두' 토니 영입 검토",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905798",
+     "t": "\"질투 나, 나도 너 사랑해\"…감정 느끼는 AI의 출현?",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910097",
      "press": "SBS 뉴스"
     },
     {
-     "t": "‘EPL 꼴찌’ 맨유, 리버풀 출신 누녜스 영입 추진하나…포체티노가 원한다",
-     "u": "https://www.kukinews.com/article/view/kuk202612240028",
-     "press": "쿠키뉴스"
+     "t": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
+     "u": "https://www.khan.co.kr/article/202612251603001",
+     "press": "경향신문"
     }
    ]
   },
   {
-   "name": "관세사",
-   "idx": 5,
+   "name": "오은영",
+   "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
-     "u": "https://www.khan.co.kr/article/202612242021001",
-     "press": "경향신문"
+     "t": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
+     "u": "https://www.newsis.com/view/NISX20261225_0003924118",
+     "press": "뉴시스"
     },
     {
-     "t": "[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다",
-     "u": "https://www.mk.co.kr/news/society/12242690",
+     "t": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/",
+     "press": "조선일보"
+    },
+    {
+     "t": "마스크 써도 다 알아본다던 오은영, 19㎏ 빼고 사자머리까지 가리니 “오프라 윈프리인 줄”",
+     "u": "https://www.mk.co.kr/news/entertain/12243095",
+     "press": "매일경제"
+    }
+   ]
+  },
+  {
+   "name": "안유진",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
+     "u": "https://www.mk.co.kr/news/hot-issues/12242829",
      "press": "매일경제"
     },
     {
-     "t": "[횡설수설/장원재]AI 안경 쓰고 6번 합격",
-     "u": "https://www.donga.com/news/Opinion/article/all/20261224/135264840/2",
-     "press": "동아일보"
-    }
-   ]
-  },
-  {
-   "name": "해병대",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "김규하 합참의장, 해병대 2사단 군사대비태세 현장 점검",
-     "u": "https://www.yna.co.kr/view/PYH20261224149200013",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "김규하 합참의장, 취임 후 첫 현장점검‥\"적 도발 시 철저 응징\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10003008_36911.html",
-     "press": "MBC 뉴스"
-    },
-    {
-     "t": "김규하 합참의장, 해병대 2사단·해군 2함대 등 방문…연말 대비태세 점검",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3792802",
-     "press": "국제뉴스"
-    }
-   ]
-  },
-  {
-   "name": "연기금",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "정부 기금 증시 유입 기대, 미 물가 뚫은 AI 랠리",
-     "u": "https://story.pay.naver.com/content/4309_39_C9",
-     "press": "네이버페이 머니스토리"
-    },
-    {
-     "t": "\"미래기금發 연초효과 강할 것…'AA-' 크레디트 최대 수혜\"",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451319",
-     "press": "연합인포맥스"
-    },
-    {
-     "t": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
-     "u": "https://www.yna.co.kr/view/AKR20261223088000002",
-     "press": "연합뉴스"
-    }
-   ]
-  },
-  {
-   "name": "양양군",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "양양군, 올해 계약심사 197건 실시…예산 17억6천만원 절감",
-     "u": "https://www.yna.co.kr/view/AKR20261224064900062",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "양양군, 꼼꼼한 계약심사로 올해 17억 6000만 원 아꼈다",
-     "u": "https://www.news1.kr/local/kangwon/6397791",
-     "press": "뉴스1"
-    },
-    {
-     "t": "양양군, 계약심사로 올해 17억 6천만 원 예산 절감",
-     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430075",
-     "press": "웹이코노미"
-    }
-   ]
-  },
-  {
-   "name": "류현진",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드', ML 30개 구장 평생 무료 입장",
-     "u": "https://biz.chosun.com/sports/baseball/2026/12/25/HE4DEZTBMI3WIOBXMZSTQYZUMM/",
+     "t": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/",
      "press": "Chosunbiz"
     },
     {
-     "t": "이게 바로 RYU 위엄! 코리안 몬스터, MLB '평생 입장권' 받았다…빅리그가 평생 예우하는 류현진 '위대한 발자취'",
-     "u": "https://www.koreadaily.com/article/20261224010700786",
-     "press": "미주중앙일보"
-    },
-    {
-     "t": "MLB 복지 확실하네! 류현진이 받은 ‘황금카드’의 놀라운 정체",
-     "u": "https://www.mk.co.kr/news/sports/12242111",
-     "press": "매일경제"
+     "t": "안유진, 레이저포인터 테러 당해…생방송에 그대로 노출",
+     "u": "https://www.newsis.com/view/NISX20261225_0003923943",
+     "press": "뉴시스"
     }
    ]
   },
   {
-   "name": "렛츠런파크 영천",
+   "name": "매일경제신문",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+     "u": "https://www.yna.co.kr/view/AKR20261224134200008",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+     "u": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
+     "press": "동아일보"
+    },
+    {
+     "t": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다",
+     "u": "https://www.fnnews.com/news/202612250003188195",
+     "press": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "name": "신동엽",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "렛츠런파크 영천, 영천시보건소 등과 도박 중독 문제 예방 협력체계 MOU",
-     "u": "https://www.imaeil.com/page/view/2026122414452263010",
-     "press": "매일신문"
+     "t": "신동엽♥선혜윤, 안 먹어도 배부른 서울대 딸·고1 아들..'깔끔' 러브하우스 공개",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GA4TENDBGRSTKMRXMQYTOMJVGU/",
+     "press": "조선일보"
     },
     {
-     "t": "경산시, 생활폐기물 수거권역 확대…청소행정 전반 개선",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010261",
-     "press": "아시아투데이"
+     "t": "'선혜윤♥' 신동엽, 서울대 딸·입양한 막내까지…행복한 다섯 가족 [스타이슈]",
+     "u": "https://news.nate.com/view/20261225n01254",
+     "press": "네이트"
     },
     {
-     "t": "영천시, 한국마사회 유캔센터 등과 도박문제 예방 협약…경마장 이용객 보호 나서",
-     "u": "https://www.metroseoul.co.kr/article/20261224500468",
-     "press": "메트로신문"
+     "t": "신동엽♥선혜윤, 서울대 딸·고1 아들과 크리스마스 파티..반려견까지 '화목한 가족'",
+     "u": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100143970010791",
+     "press": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "name": "루이바오",
+   "idx": 5,
+   "mv": "NEW",
+   "news": []
+  },
+  {
+   "name": "도널드 j. 트럼프",
+   "idx": 5,
+   "mv": "NEW",
+   "news": []
+  },
+  {
+   "name": "헌법",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "조희대 탄핵 가결 13일 뒤 다시 물었더니…63.1% “잘못된 결정”",
+     "u": "https://www.munhwa.com/article/11641261",
+     "press": "문화일보"
+    },
+    {
+     "t": "\"주 2~3회 집중심리\"‥본격 심리 앞두고 신경전",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html",
+     "press": "MBC 뉴스"
+    },
+    {
+     "t": "대법원장 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+     "u": "https://www.yna.co.kr/view/PYH20261225027000013",
+     "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "south korea",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "South Korea weighs costly Argentina friendly as Japan moves to secure match",
+     "u": "https://biz.chosun.com/en/en-sports/2026/12/26/KFZMASFV3FHQPGL55VENCJMG44/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "Argentina football team set to play three international friendlies in Asia",
+     "u": "https://www.thehawk.in/news/sports/football/argentina-football-team-set-to-play-three-international-friendlies-in-asia",
+     "press": "The Hawk"
+    },
+    {
+     "t": "Argentina Nears Japan Friendly as South Korea Matchup Also Possible",
+     "u": "https://www.starnewskorea.com/en/sports/2026/12/25/2026122513583034079",
+     "press": "스타뉴스"
     }
    ]
   }
