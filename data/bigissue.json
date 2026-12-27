@@ -1,194 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261226",
- "updated": "2026-12-26T09:49:56+09:00",
+ "targetDate": "20261227",
+ "updated": "2026-12-27T09:21:38+09:00",
  "list": [
   {
-   "name": "드라마",
+   "name": "김영철",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855111",
-     "press": "제민일보"
+     "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+     "u": "https://www.segye.com/newsView/20261218509655",
+     "press": "세계일보"
     },
     {
-     "t": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
-     "u": "https://www.fnnews.com/news/202612231737593476",
-     "press": "파이낸셜뉴스"
+     "t": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
+     "u": "https://news.jkn.co.kr/post/1199456",
+     "press": "재경일보"
     },
     {
-     "t": "[문화연예 플러스] 수지·김선호에 홀리다‥'현혹' 예고편 48시간 만에 천만 뷰",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002844_37012.html",
-     "press": "MBC 뉴스"
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "press": "Chosunbiz"
     }
    ]
   },
   {
-   "name": "인공지능",
-   "idx": 50,
+   "name": "예금",
+   "idx": 40,
    "mv": "NEW",
    "news": [
     {
-     "t": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
-     "u": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1",
-     "press": "동아일보"
+     "t": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
+     "u": "https://stock.mk.co.kr/news/view/1156658",
+     "press": "매일경제 마켓"
     },
     {
-     "t": "\"질투 나, 나도 너 사랑해\"…감정 느끼는 AI의 출현?",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910097",
-     "press": "SBS 뉴스"
+     "t": "카드 안 쓰고 월급 안 옮겨도… 연 4% 예금 등장",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004095",
+     "press": "IT조선"
     },
     {
-     "t": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
-     "u": "https://www.khan.co.kr/article/202612251603001",
-     "press": "경향신문"
+     "t": "연 4%대 예금 내건 저축은행…고금리의 딜레마",
+     "u": "https://v.daum.net/v/1lz5nWGhCt",
+     "press": "Daum"
     }
    ]
   },
   {
-   "name": "오은영",
+   "name": "인도",
    "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
-     "u": "https://www.newsis.com/view/NISX20261225_0003924118",
-     "press": "뉴시스"
+     "t": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Sa",
+     "u": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+     "press": "NBC News"
     },
     {
-     "t": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/",
-     "press": "조선일보"
+     "t": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+     "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+     "press": "Al Jazeera"
     },
     {
-     "t": "마스크 써도 다 알아본다던 오은영, 19㎏ 빼고 사자머리까지 가리니 “오프라 윈프리인 줄”",
-     "u": "https://www.mk.co.kr/news/entertain/12243095",
-     "press": "매일경제"
+     "t": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+     "u": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
+     "press": "Reuters"
     }
    ]
   },
   {
-   "name": "안유진",
+   "name": "xrp 레저",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
-     "u": "https://www.mk.co.kr/news/hot-issues/12242829",
-     "press": "매일경제"
+     "t": "XRP 레저, 두 풀에 수수료 37% 집중",
+     "u": "https://www.tokenpost.kr/news/cryptocurrency/460726",
+     "press": "토큰포스트"
     },
     {
-     "t": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/",
-     "press": "Chosunbiz"
+     "t": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+     "u": "https://www.coinreaders.com/280983",
+     "press": "코인리더스"
     },
     {
-     "t": "안유진, 레이저포인터 테러 당해…생방송에 그대로 노출",
-     "u": "https://www.newsis.com/view/NISX20261225_0003923943",
-     "press": "뉴시스"
+     "t": "양자방패 시험 38건 성공했지만…도지코인 지갑은 아직 그대로",
+     "u": "https://www.bonmedia.kr/news/articleView.html?idxno=9332",
+     "press": "비온미디어"
     }
    ]
   },
   {
-   "name": "매일경제신문",
+   "name": "증여",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
-     "u": "https://www.yna.co.kr/view/AKR20261224134200008",
-     "press": "연합뉴스"
+     "t": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923188",
+     "press": "뉴시스"
     },
     {
-     "t": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
-     "u": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
-     "press": "동아일보"
-    },
-    {
-     "t": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다",
-     "u": "https://www.fnnews.com/news/202612250003188195",
+     "t": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
+     "u": "https://www.fnnews.com/news/202612241706418925",
      "press": "파이낸셜뉴스"
+    },
+    {
+     "t": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+     "u": "https://www.hankyung.com/article/2026122260726",
+     "press": "한국경제"
     }
    ]
   },
   {
-   "name": "신동엽",
-   "idx": 5,
+   "name": "天气",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "신동엽♥선혜윤, 안 먹어도 배부른 서울대 딸·고1 아들..'깔끔' 러브하우스 공개",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GA4TENDBGRSTKMRXMQYTOMJVGU/",
-     "press": "조선일보"
+     "t": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
+     "u": "https://www.sina.cn/news/detail/5380325317285339.html",
+     "press": "新浪网"
     },
     {
-     "t": "'선혜윤♥' 신동엽, 서울대 딸·입양한 막내까지…행복한 다섯 가족 [스타이슈]",
-     "u": "https://news.nate.com/view/20261225n01254",
-     "press": "네이트"
+     "t": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
+     "u": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
+     "press": "HK01"
     },
     {
-     "t": "신동엽♥선혜윤, 서울대 딸·고1 아들과 크리스마스 파티..반려견까지 '화목한 가족'",
-     "u": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100143970010791",
-     "press": "스포츠조선"
+     "t": "阴雨寒潮“袭击”圣诞假期，汹涌人流“塞爆”深港跨境口岸",
+     "u": "https://www.hkcna.hk/cn/content/s6b2f5a75e4b08868105dbab3.html",
+     "press": "www.hkcna.hk"
     }
    ]
   },
   {
-   "name": "루이바오",
-   "idx": 5,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "도널드 j. 트럼프",
-   "idx": 5,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "헌법",
+   "name": "배우",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "조희대 탄핵 가결 13일 뒤 다시 물었더니…63.1% “잘못된 결정”",
-     "u": "https://www.munhwa.com/article/11641261",
-     "press": "문화일보"
+     "t": "비밀첩보요원에서 미용실 원장으로…이선빈, ‘미스터 바코드’ 합류",
+     "u": "https://sports.donga.com/ent/article/all/20261227/135269709/1",
+     "press": "스포츠동아"
     },
     {
-     "t": "\"주 2~3회 집중심리\"‥본격 심리 앞두고 신경전",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html",
-     "press": "MBC 뉴스"
+     "t": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마",
+     "u": "https://www.wikitree.co.kr/articles/1185721",
+     "press": "위키트리"
     },
     {
-     "t": "대법원장 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
-     "u": "https://www.yna.co.kr/view/PYH20261225027000013",
-     "press": "연합뉴스"
+     "t": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 스타투데이",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12240917",
+     "press": "매일경제"
     }
    ]
   },
   {
-   "name": "south korea",
+   "name": "天気",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "South Korea weighs costly Argentina friendly as Japan moves to secure match",
-     "u": "https://biz.chosun.com/en/en-sports/2026/12/26/KFZMASFV3FHQPGL55VENCJMG44/",
-     "press": "Chosunbiz"
+     "t": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+     "press": "NHKニュース"
     },
     {
-     "t": "Argentina football team set to play three international friendlies in Asia",
-     "u": "https://www.thehawk.in/news/sports/football/argentina-football-team-set-to-play-three-international-friendlies-in-asia",
-     "press": "The Hawk"
+     "t": "日本海側中心に大雪 交通情報など",
+     "u": "https://news.yahoo.co.jp/pickup/6607694",
+     "press": "Yahoo!ニュース"
     },
     {
-     "t": "Argentina Nears Japan Friendly as South Korea Matchup Also Possible",
-     "u": "https://www.starnewskorea.com/en/sports/2026/12/25/2026122513583034079",
-     "press": "스타뉴스"
+     "t": "福岡で約2年ぶりの積雪 雪は次第に弱まるも足元に注意",
+     "u": "https://weathernews.jp/news/202612/270071/",
+     "press": "ウェザーニュース"
+    }
+   ]
+  },
+  {
+   "name": "นิวคาสเซิล พบ แมนซิตี",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "พรีเมียร์ลีก: โดกู: ต้องมั่นใจในการยิงของตัวเอง และต้องกลับมาสู่เส้นทางแห่งชัยชน",
+     "u": "https://m.dongqiudi.com/th/article/100106961",
+     "press": "懂球帝"
+    },
+    {
+     "t": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
+     "u": "https://www.bangkokbiznews.com/news/sport/1266406",
+     "press": "bangkokbiznews"
+    },
+    {
+     "t": "เปิดช่องทางถ่ายทอดสด ลิเวอร์พูล บุกเยือน ฮัลล์ ซิตี้ - นิวคาสเซิล ปะทะ แมนฯ ซิตี",
+     "u": "https://today.line.me/th/v3/article/vXJB7YQ",
+     "press": "LINE TODAY"
+    }
+   ]
+  },
+  {
+   "name": "newcastle đấu với man city",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Video bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
+     "u": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
+     "press": "Tin tức 24h"
+    },
+    {
+     "t": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισ",
+     "u": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
+     "press": "Vietnam.vn"
+    },
+    {
+     "t": "Kỷ lục kỳ lạ của Haaland tại Premier League",
+     "u": "https://znews.vn/ky-luc-ky-la-cua-haaland-tai-premier-league-post1706176.html",
+     "press": "Znews"
     }
    ]
   }
