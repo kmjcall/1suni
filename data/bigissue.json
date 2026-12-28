@@ -1,228 +1,212 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261227",
- "updated": "2026-12-27T09:21:38+09:00",
+ "targetDate": "20261228",
+ "updated": "2026-12-28T09:31:21+09:00",
  "list": [
   {
-   "name": "김영철",
+   "name": "권상우",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
-     "u": "https://www.segye.com/newsView/20261218509655",
-     "press": "세계일보"
+     "t": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
+     "u": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
+     "press": "동아일보"
     },
     {
-     "t": "김영철 청담동 아파트 18억7000만원 차익…“잘 안 한다”",
-     "u": "https://news.jkn.co.kr/post/1199456",
-     "press": "재경일보"
+     "t": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
+     "u": "https://www.mk.co.kr/news/society/12243881",
+     "press": "매일경제"
     },
     {
-     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
-     "press": "Chosunbiz"
+     "t": "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원",
+     "u": "https://www.sportsseoul.com/news/read/1659011",
+     "press": "스포츠서울"
     }
    ]
   },
   {
-   "name": "예금",
-   "idx": 40,
+   "name": "유학생",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
-     "u": "https://stock.mk.co.kr/news/view/1156658",
-     "press": "매일경제 마켓"
+     "t": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
+     "u": "https://www.hankyung.com/article/2026122741691",
+     "press": "한국경제"
     },
     {
-     "t": "카드 안 쓰고 월급 안 옮겨도… 연 4% 예금 등장",
-     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004095",
-     "press": "IT조선"
+     "t": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
+     "u": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
+     "press": "글로벌 비즈 뉴스"
     },
     {
-     "t": "연 4%대 예금 내건 저축은행…고금리의 딜레마",
-     "u": "https://v.daum.net/v/1lz5nWGhCt",
-     "press": "Daum"
+     "t": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
+     "u": "https://biz.heraldcorp.com/article/10978441",
+     "press": "헤럴드경제"
     }
    ]
   },
   {
-   "name": "인도",
+   "name": "머니투데이",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
+     "u": "https://www.newsis.com/view/NISX20261227_0003925007",
+     "press": "뉴시스"
+    },
+    {
+     "t": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
+     "press": "머니투데이"
+    },
+    {
+     "t": "'상간소송 일부 패소' 숙행, 생활고 호소 3개월 만..신곡 발표 \"용기 내\"",
+     "u": "https://www.koreadaily.com/article/20261227031358711",
+     "press": "미주중앙일보"
+    }
+   ]
+  },
+  {
+   "name": "대구날씨",
    "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Sa",
-     "u": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
-     "press": "NBC News"
+     "t": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
+     "u": "https://www.yna.co.kr/view/AKR20261228026100053",
+     "press": "연합뉴스"
     },
     {
-     "t": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-     "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-     "press": "Al Jazeera"
+     "t": "경북 칠곡에 대설주의보…포항 등 4곳 건조주의보 유지",
+     "u": "https://www.yna.co.kr/view/AKR20261228030200527",
+     "press": "연합뉴스"
     },
     {
-     "t": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
-     "u": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
-     "press": "Reuters"
+     "t": "경북내륙 28일 아침까지 눈…빙판길·도로 살얼음 주의",
+     "u": "https://www.newspim.com/news/view/20261227000208",
+     "press": "뉴스핌"
     }
    ]
   },
   {
-   "name": "xrp 레저",
-   "idx": 10,
+   "name": "전현무",
+   "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "XRP 레저, 두 풀에 수수료 37% 집중",
-     "u": "https://www.tokenpost.kr/news/cryptocurrency/460726",
-     "press": "토큰포스트"
+     "t": "‘대상 후보’ 전현무, 이영표 엿 선물에 “도대체 뭐하는 짓인지” [2026 KBS 연예대상]",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12243412",
+     "press": "매일경제"
     },
     {
-     "t": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-     "u": "https://www.coinreaders.com/280983",
-     "press": "코인리더스"
+     "t": "주사 이모, 또 전현무 저격…\"KBS가 제정신이면 대상 주기 싫겠지\"",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/28/2026122808222257128",
+     "press": "머니투데이"
     },
     {
-     "t": "양자방패 시험 38건 성공했지만…도지코인 지갑은 아직 그대로",
-     "u": "https://www.bonmedia.kr/news/articleView.html?idxno=9332",
-     "press": "비온미디어"
+     "t": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
+     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
+     "press": "조선일보"
     }
    ]
   },
   {
-   "name": "증여",
+   "name": "치프스 대 포티나이너스",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives #SFvsKC",
+     "u": "https://www.49ers.com/news/warner-and-greenlaw-active-vs-chiefs-week-16-inactives-sfvskc",
+     "press": "San Francisco 49ers"
+    },
+    {
+     "t": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
+     "u": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+     "press": "ESPN"
+    },
+    {
+     "t": "Dre Greenlaw is active for the 49ers",
+     "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dre-greenlaw-is-active-for-the-49ers",
+     "press": "NBC Sports"
+    }
+   ]
+  },
+  {
+   "name": "갑질",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
-     "u": "https://www.newsis.com/view/NISX20261224_0003923188",
-     "press": "뉴시스"
+     "t": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
+     "press": "SBS 뉴스"
     },
     {
-     "t": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
-     "u": "https://www.fnnews.com/news/202612241706418925",
+     "t": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
+     "press": "연합인포맥스"
+    },
+    {
+     "t": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
+     "press": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "주민등록증",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
+     "u": "https://www.fnnews.com/news/202612270200071488",
      "press": "파이낸셜뉴스"
     },
     {
-     "t": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-     "u": "https://www.hankyung.com/article/2026122260726",
-     "press": "한국경제"
+     "t": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
+     "u": "https://www.fnnews.com/news/202612271827365315",
+     "press": "파이낸셜뉴스"
+    },
+    {
+     "t": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
+     "u": "https://www.fnnews.com/news/202612270119032864",
+     "press": "파이낸셜뉴스"
     }
    ]
   },
   {
-   "name": "天气",
+   "name": "도로시 갓 데스",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
-     "u": "https://www.sina.cn/news/detail/5380325317285339.html",
-     "press": "新浪网"
+     "t": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
+     "u": "https://www.thisisgame.com/articles/434782",
+     "press": "디스이즈게임"
     },
     {
-     "t": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
-     "u": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
-     "press": "HK01"
-    },
-    {
-     "t": "阴雨寒潮“袭击”圣诞假期，汹涌人流“塞爆”深港跨境口岸",
-     "u": "https://www.hkcna.hk/cn/content/s6b2f5a75e4b08868105dbab3.html",
-     "press": "www.hkcna.hk"
-    }
-   ]
-  },
-  {
-   "name": "배우",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "비밀첩보요원에서 미용실 원장으로…이선빈, ‘미스터 바코드’ 합류",
-     "u": "https://sports.donga.com/ent/article/all/20261227/135269709/1",
-     "press": "스포츠동아"
-    },
-    {
-     "t": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마",
-     "u": "https://www.wikitree.co.kr/articles/1185721",
+     "t": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
+     "u": "https://www.wikitree.co.kr/articles/1186706",
      "press": "위키트리"
     },
     {
-     "t": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 스타투데이",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12240917",
-     "press": "매일경제"
+     "t": "'승리의 여신: 니케' 홍련: 신살·라푼젤: 생츄어리, 특별한 겨울 패션으로 새해 방송 진행 확정",
+     "u": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3739",
+     "press": "갤러리"
     }
    ]
   },
   {
-   "name": "天気",
-   "idx": 5,
+   "name": "klasemen crystal palace vs arsenal",
+   "idx": 10,
    "mv": "NEW",
-   "news": [
-    {
-     "t": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
-     "u": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
-     "press": "NHKニュース"
-    },
-    {
-     "t": "日本海側中心に大雪 交通情報など",
-     "u": "https://news.yahoo.co.jp/pickup/6607694",
-     "press": "Yahoo!ニュース"
-    },
-    {
-     "t": "福岡で約2年ぶりの積雪 雪は次第に弱まるも足元に注意",
-     "u": "https://weathernews.jp/news/202612/270071/",
-     "press": "ウェザーニュース"
-    }
-   ]
-  },
-  {
-   "name": "นิวคาสเซิล พบ แมนซิตี",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "พรีเมียร์ลีก: โดกู: ต้องมั่นใจในการยิงของตัวเอง และต้องกลับมาสู่เส้นทางแห่งชัยชน",
-     "u": "https://m.dongqiudi.com/th/article/100106961",
-     "press": "懂球帝"
-    },
-    {
-     "t": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
-     "u": "https://www.bangkokbiznews.com/news/sport/1266406",
-     "press": "bangkokbiznews"
-    },
-    {
-     "t": "เปิดช่องทางถ่ายทอดสด ลิเวอร์พูล บุกเยือน ฮัลล์ ซิตี้ - นิวคาสเซิล ปะทะ แมนฯ ซิตี",
-     "u": "https://today.line.me/th/v3/article/vXJB7YQ",
-     "press": "LINE TODAY"
-    }
-   ]
-  },
-  {
-   "name": "newcastle đấu với man city",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Video bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-     "u": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
-     "press": "Tin tức 24h"
-    },
-    {
-     "t": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισ",
-     "u": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
-     "press": "Vietnam.vn"
-    },
-    {
-     "t": "Kỷ lục kỳ lạ của Haaland tại Premier League",
-     "u": "https://znews.vn/ky-luc-ky-la-cua-haaland-tai-premier-league-post1706176.html",
-     "press": "Znews"
-    }
-   ]
+   "news": []
   }
  ]
 }
