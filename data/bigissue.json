@@ -1,212 +1,228 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261228",
- "updated": "2026-12-28T09:31:21+09:00",
+ "targetDate": "20261229",
+ "updated": "2026-12-29T12:25:59+09:00",
  "list": [
   {
-   "name": "권상우",
+   "name": "투자 전략",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
-     "u": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
+     "t": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "press": "KBS 뉴스"
+    },
+    {
+     "t": "[26년 12월 29일(화)] 방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다 - 비티의 오늘 주요 뉴스 요약",
+     "u": "https://contents.premium.naver.com/btnote/btpick/contents/261228205738962le",
+     "press": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "t": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+     "u": "https://www.fnnews.com/news/202612290817361787",
+     "press": "파이낸셜뉴스"
+    }
+   ]
+  },
+  {
+   "name": "방학",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+     "u": "https://www.yna.co.kr/view/RPR20261228004400353",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+     "u": "https://www.newspim.com/news/view/20261228000678",
+     "press": "뉴스핌"
+    },
+    {
+     "t": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925660",
+     "press": "뉴시스"
+    }
+   ]
+  },
+  {
+   "name": "손범수",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "‘독립운동가·공군장교 집안’ 손범수 아나운서 부친상",
+     "u": "https://www.donga.com/news/People/article/all/20261229/135282718/2",
      "press": "동아일보"
     },
     {
-     "t": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
-     "u": "https://www.mk.co.kr/news/society/12243881",
+     "t": "손범수, 오늘 부친상 비보…진양혜 시부상",
+     "u": "https://www.mk.co.kr/news/hot-issues/12244569",
      "press": "매일경제"
     },
     {
-     "t": "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원",
-     "u": "https://www.sportsseoul.com/news/read/1659011",
-     "press": "스포츠서울"
-    }
-   ]
-  },
-  {
-   "name": "유학생",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
-     "u": "https://www.hankyung.com/article/2026122741691",
-     "press": "한국경제"
-    },
-    {
-     "t": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
-     "u": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
-     "press": "글로벌 비즈 뉴스"
-    },
-    {
-     "t": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
-     "u": "https://biz.heraldcorp.com/article/10978441",
-     "press": "헤럴드경제"
-    }
-   ]
-  },
-  {
-   "name": "머니투데이",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
-     "u": "https://www.newsis.com/view/NISX20261227_0003925007",
+     "t": "손범수, 부친상…예비역 공군 준장 손호인 씨 별세",
+     "u": "https://www.newsis.com/view/NISX20261229_0003926765",
      "press": "뉴시스"
-    },
-    {
-     "t": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
-     "press": "머니투데이"
-    },
-    {
-     "t": "'상간소송 일부 패소' 숙행, 생활고 호소 3개월 만..신곡 발표 \"용기 내\"",
-     "u": "https://www.koreadaily.com/article/20261227031358711",
-     "press": "미주중앙일보"
     }
    ]
   },
   {
-   "name": "대구날씨",
+   "name": "셀트리온",
    "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
-     "u": "https://www.yna.co.kr/view/AKR20261228026100053",
+     "t": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
+     "u": "https://www.yna.co.kr/view/AKR20261229041600017",
      "press": "연합뉴스"
     },
     {
-     "t": "경북 칠곡에 대설주의보…포항 등 4곳 건조주의보 유지",
-     "u": "https://www.yna.co.kr/view/AKR20261228030200527",
+     "t": "셀트리온, 자가면역질환 신약 한미 임상 1상 신청…올해 신약 5종 임상 절차 착수",
+     "u": "https://www.sedaily.com/article/20132000",
+     "press": "서울경제"
+    },
+    {
+     "t": "셀트리온, 자가면역질환 치료제 韓·美 임상 1상 신청",
+     "u": "https://biz.chosun.com/science-chosun/bio/2026/12/29/DFPUJNQVCBFRBFB3JFGM5Z6UHM/",
+     "press": "Chosunbiz"
+    }
+   ]
+  },
+  {
+   "name": "포스텍",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
+     "u": "https://www.donga.com/news/It/article/all/20261227/135270983/2",
+     "press": "동아일보"
+    },
+    {
+     "t": "김성근 POSTECH(포항공과대학교) 총장 “과학기술 인재양성 체계, 특성화대학으로 넓혀야… ‘다름과 일깨움’ 가치 선도”[파워인터뷰]",
+     "u": "https://news.unn.net/news/articleView.html?idxno=603084",
+     "press": "한국대학신문"
+    },
+    {
+     "t": "[송년특집]2027년, 포항공대 제2건학(POSTECH 2.0) 프로젝트 본격화",
+     "u": "https://www.ynenews.kr/news/articleView.html?idxno=87388",
+     "press": "영남경제"
+    }
+   ]
+  },
+  {
+   "name": "팔당대교",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+     "press": "대한민국 정책브리핑"
+    },
+    {
+     "t": "'팔당창우대교' 개통…팔당대교~와부 5.1㎞ 만성 정체 해소 기대",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855964",
+     "press": "제민일보"
+    },
+    {
+     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
+     "press": "연합뉴스"
+    }
+   ]
+  },
+  {
+   "name": "서울시교육청",
+   "idx": 20,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[신년인터뷰] ① 정근식 서울교육감 \"수능 서논술평가 바람직…내신도 병행\"",
+     "u": "https://www.yna.co.kr/view/AKR20261226043400530",
      "press": "연합뉴스"
     },
     {
-     "t": "경북내륙 28일 아침까지 눈…빙판길·도로 살얼음 주의",
-     "u": "https://www.newspim.com/news/view/20261227000208",
-     "press": "뉴스핌"
+     "t": "[2027 경북교육 신년 구상] AI 시대, 교육의 중심은 사람…경북교육 대전환 본격 시동",
+     "u": "https://www.ekn.kr/web/view.php?key=20261229022209038",
+     "press": "에너지경제신문"
+    },
+    {
+     "t": "[신년인터뷰] ④ 강은희 대구교육감 \"마음교육 452개 학교 전 학년으로 확대\"",
+     "u": "https://stock.mk.co.kr/news/view/1224649",
+     "press": "매일경제 마켓"
     }
    ]
   },
   {
-   "name": "전현무",
+   "name": "재산세",
    "idx": 20,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘대상 후보’ 전현무, 이영표 엿 선물에 “도대체 뭐하는 짓인지” [2026 KBS 연예대상]",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12243412",
-     "press": "매일경제"
+     "t": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+     "u": "https://www.yna.co.kr/view/AKR20261228058300060",
+     "press": "연합뉴스"
     },
     {
-     "t": "주사 이모, 또 전현무 저격…\"KBS가 제정신이면 대상 주기 싫겠지\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/28/2026122808222257128",
-     "press": "머니투데이"
+     "t": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+     "u": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+     "press": "주간한국"
     },
     {
-     "t": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
-     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
-     "press": "조선일보"
+     "t": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+     "u": "https://www.sedaily.com/article/20131452",
+     "press": "서울경제"
     }
    ]
   },
   {
-   "name": "치프스 대 포티나이너스",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives #SFvsKC",
-     "u": "https://www.49ers.com/news/warner-and-greenlaw-active-vs-chiefs-week-16-inactives-sfvskc",
-     "press": "San Francisco 49ers"
-    },
-    {
-     "t": "Receivers Evans, Samuel among four 49ers ruled out Sunday",
-     "u": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-     "press": "ESPN"
-    },
-    {
-     "t": "Dre Greenlaw is active for the 49ers",
-     "u": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dre-greenlaw-is-active-for-the-49ers",
-     "press": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "name": "갑질",
+   "name": "충남교육청",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
-     "press": "SBS 뉴스"
+     "t": "충남 직업계고 학생 36명, 해외 취업 성공…3년 연속 취업률 상승 - 보도자료 | 기사",
+     "u": "https://news.tf.co.kr/read/releasecopy/2406424.htm",
+     "press": "더팩트"
     },
     {
-     "t": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
-     "press": "연합인포맥스"
+     "t": "사람을 키우는 교육으로 세계 진출 이끌어",
+     "u": "https://www.kplus.kr/news/articleView.html?idxno=586456",
+     "press": "코리아플러스"
     },
     {
-     "t": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
-     "press": "MBC 뉴스"
+     "t": "충남교육청, 해외 취업 역량 강화 ‘호주 취업 도전 캠프’ 운영",
+     "u": "https://www.newsfire.co.kr/news/articleView.html?idxno=2047401",
+     "press": "뉴스파이어"
     }
    ]
   },
   {
-   "name": "주민등록증",
+   "name": "추미애",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-     "u": "https://www.fnnews.com/news/202612270200071488",
-     "press": "파이낸셜뉴스"
+     "t": "5차 국가철도망 구축계획 확정…역대 최대 230조원 규모",
+     "u": "https://www.etnews.com/20261229000243",
+     "press": "전자신문"
     },
     {
-     "t": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
-     "u": "https://www.fnnews.com/news/202612271827365315",
-     "press": "파이낸셜뉴스"
+     "t": "10년간 역대 최대 230.5조 투입 철도망 확충…GTX D·E·F 구축",
+     "u": "https://www.yna.co.kr/view/AKR20261229053100003",
+     "press": "연합뉴스"
     },
     {
-     "t": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
-     "u": "https://www.fnnews.com/news/202612270119032864",
-     "press": "파이낸셜뉴스"
+     "t": "출퇴근길 ‘주차장’ 황산 “GTX-F 경유해야”",
+     "u": "http://m.hanamilbo.net/news/articleView.html?idxno=12936",
+     "press": "하남일보"
     }
    ]
-  },
-  {
-   "name": "도로시 갓 데스",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-     "u": "https://www.thisisgame.com/articles/434782",
-     "press": "디스이즈게임"
-    },
-    {
-     "t": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
-     "u": "https://www.wikitree.co.kr/articles/1186706",
-     "press": "위키트리"
-    },
-    {
-     "t": "'승리의 여신: 니케' 홍련: 신살·라푼젤: 생츄어리, 특별한 겨울 패션으로 새해 방송 진행 확정",
-     "u": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3739",
-     "press": "갤러리"
-    }
-   ]
-  },
-  {
-   "name": "klasemen crystal palace vs arsenal",
-   "idx": 10,
-   "mv": "NEW",
-   "news": []
   }
  ]
 }
