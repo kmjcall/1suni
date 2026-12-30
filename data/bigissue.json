@@ -1,226 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261229",
- "updated": "2026-12-29T12:25:59+09:00",
+ "targetDate": "20261230",
+ "updated": "2026-12-30T10:45:22+09:00",
  "list": [
   {
-   "name": "투자 전략",
+   "name": "총학생회",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "t": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+     "u": "https://www.khan.co.kr/article/202612301000001",
+     "press": "경향신문"
+    },
+    {
+     "t": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
+     "u": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
+     "press": "동아일보"
+    },
+    {
+     "t": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "press": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "name": "김정은",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+     "u": "https://www.khan.co.kr/article/202612300737011",
+     "press": "경향신문"
+    },
+    {
+     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+     "u": "https://news.jtbc.co.kr/article/NB12335415",
+     "press": "JTBC"
+    },
+    {
+     "t": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
+     "press": "MBC 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "경유",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "\"정부는 공만 챙기고 기업 배려는 없어 … 시장 기능 왜곡한 석유 최고가격제는 실패한 정책\"",
+     "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050069.html",
+     "press": "뉴데일리 경제"
+    },
+    {
+     "t": "3.6조까지 벌어진 석유 최고가 손실보전 격차…내년 행정소송 비화 우려도",
+     "u": "https://www.kukinews.com/article/view/kuk202612290160",
+     "press": "쿠키뉴스"
+    },
+    {
+     "t": "[단독]휘발유 최고가격제 10개월 만에 해제 추진…경유는 상한 인상 유력",
+     "u": "https://www.news1.kr/economy/trend/6401344",
+     "press": "뉴스1"
+    }
+   ]
+  },
+  {
+   "name": "이란",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+     "u": "https://www.khan.co.kr/article/202612300821001",
+     "press": "경향신문"
+    },
+    {
+     "t": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
+     "u": "https://www.yna.co.kr/view/AKR20261229178100504",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261230080137yXT",
+     "press": "연합뉴스TV"
+    }
+   ]
+  },
+  {
+   "name": "대장-홍대선",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
      "press": "KBS 뉴스"
     },
     {
-     "t": "[26년 12월 29일(화)] 방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다 - 비티의 오늘 주요 뉴스 요약",
-     "u": "https://contents.premium.naver.com/btnote/btpick/contents/261228205738962le",
-     "press": "네이버 프리미엄콘텐츠"
-    },
-    {
-     "t": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
-     "u": "https://www.fnnews.com/news/202612290817361787",
-     "press": "파이낸셜뉴스"
-    }
-   ]
-  },
-  {
-   "name": "방학",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
-     "u": "https://www.yna.co.kr/view/RPR20261228004400353",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
-     "u": "https://www.newspim.com/news/view/20261228000678",
-     "press": "뉴스핌"
-    },
-    {
-     "t": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
-     "u": "https://www.newsis.com/view/NISX20261228_0003925660",
-     "press": "뉴시스"
-    }
-   ]
-  },
-  {
-   "name": "손범수",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "‘독립운동가·공군장교 집안’ 손범수 아나운서 부친상",
-     "u": "https://www.donga.com/news/People/article/all/20261229/135282718/2",
+     "t": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
+     "u": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
      "press": "동아일보"
     },
     {
-     "t": "손범수, 오늘 부친상 비보…진양혜 시부상",
-     "u": "https://www.mk.co.kr/news/hot-issues/12244569",
-     "press": "매일경제"
-    },
-    {
-     "t": "손범수, 부친상…예비역 공군 준장 손호인 씨 별세",
-     "u": "https://www.newsis.com/view/NISX20261229_0003926765",
-     "press": "뉴시스"
+     "t": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
+     "press": "마켓인"
     }
    ]
   },
   {
-   "name": "셀트리온",
-   "idx": 20,
+   "name": "동구",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
-     "u": "https://www.yna.co.kr/view/AKR20261229041600017",
+     "t": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
+     "u": "https://www.yna.co.kr/view/AKR20261229148000061",
      "press": "연합뉴스"
     },
     {
-     "t": "셀트리온, 자가면역질환 신약 한미 임상 1상 신청…올해 신약 5종 임상 절차 착수",
-     "u": "https://www.sedaily.com/article/20132000",
-     "press": "서울경제"
+     "t": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
+     "u": "https://bravo.etoday.co.kr/view/atc_view/20867",
+     "press": "이투데이"
     },
     {
-     "t": "셀트리온, 자가면역질환 치료제 韓·美 임상 1상 신청",
-     "u": "https://biz.chosun.com/science-chosun/bio/2026/12/29/DFPUJNQVCBFRBFB3JFGM5Z6UHM/",
-     "press": "Chosunbiz"
+     "t": "하남시, 내년 1월 1일 유니온타워 전망대 조기 개방…‘2027 신년 해맞이’ 진행",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340393",
+     "press": "인천일보"
     }
    ]
   },
   {
-   "name": "포스텍",
-   "idx": 20,
+   "name": "김대호",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
-     "u": "https://www.donga.com/news/It/article/all/20261227/135270983/2",
-     "press": "동아일보"
-    },
-    {
-     "t": "김성근 POSTECH(포항공과대학교) 총장 “과학기술 인재양성 체계, 특성화대학으로 넓혀야… ‘다름과 일깨움’ 가치 선도”[파워인터뷰]",
-     "u": "https://news.unn.net/news/articleView.html?idxno=603084",
-     "press": "한국대학신문"
-    },
-    {
-     "t": "[송년특집]2027년, 포항공대 제2건학(POSTECH 2.0) 프로젝트 본격화",
-     "u": "https://www.ynenews.kr/news/articleView.html?idxno=87388",
-     "press": "영남경제"
-    }
-   ]
-  },
-  {
-   "name": "팔당대교",
-   "idx": 20,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
-     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
-     "press": "대한민국 정책브리핑"
-    },
-    {
-     "t": "'팔당창우대교' 개통…팔당대교~와부 5.1㎞ 만성 정체 해소 기대",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855964",
+     "t": "'2026 MBC 연기대상' 30일 밤 8시 50분 생방송…김성주·이세영 MC, 지성·공효진 거론",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=856145",
      "press": "제민일보"
     },
     {
-     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
-     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
-     "press": "연합뉴스"
+     "t": "기안84, '태도 논란' 전현무에 \"대상 가능성? NO\" [순간포착]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MEYTMNRRGEZGGOJWMU3DSMZYME/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "“올해 소원이었던 ‘사람들과 손잡고 살기’ 이뤘다”…김신영, 우수상 수상 후 SNS 소감",
+     "u": "https://www.sportsseoul.com/news/read/1659637",
+     "press": "스포츠서울"
     }
    ]
   },
   {
-   "name": "서울시교육청",
-   "idx": 20,
+   "name": "나영석",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "[신년인터뷰] ① 정근식 서울교육감 \"수능 서논술평가 바람직…내신도 병행\"",
-     "u": "https://www.yna.co.kr/view/AKR20261226043400530",
-     "press": "연합뉴스"
+     "t": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1",
+     "press": "동아일보"
     },
     {
-     "t": "[2027 경북교육 신년 구상] AI 시대, 교육의 중심은 사람…경북교육 대전환 본격 시동",
-     "u": "https://www.ekn.kr/web/view.php?key=20261229022209038",
-     "press": "에너지경제신문"
+     "t": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
+     "u": "https://www.hankookilbo.com/news/article/A2026123008590000402",
+     "press": "한국일보"
     },
     {
-     "t": "[신년인터뷰] ④ 강은희 대구교육감 \"마음교육 452개 학교 전 학년으로 확대\"",
-     "u": "https://stock.mk.co.kr/news/view/1224649",
-     "press": "매일경제 마켓"
+     "t": "나영석 PD, 우울증·번아웃 고백…“심각하게 병원 고민 중”",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12245542",
+     "press": "매일경제"
     }
    ]
   },
   {
-   "name": "재산세",
-   "idx": 20,
+   "name": "대동기어",
+   "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
-     "u": "https://www.yna.co.kr/view/AKR20261228058300060",
-     "press": "연합뉴스"
+     "t": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+     "u": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+     "press": "영남일보"
     },
     {
-     "t": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
-     "u": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
-     "press": "주간한국"
+     "t": "[특징주] 대동 회생 신청에 계열사 어음 부도까지…대동기어·대동금속 약세",
+     "u": "https://biz.chosun.com/stock/stock_general/2026/12/29/I4IMQSM7NZE6FPDTK6X2DM6VLE/",
+     "press": "Chosunbiz"
     },
     {
-     "t": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
-     "u": "https://www.sedaily.com/article/20131452",
-     "press": "서울경제"
-    }
-   ]
-  },
-  {
-   "name": "충남교육청",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "충남 직업계고 학생 36명, 해외 취업 성공…3년 연속 취업률 상승 - 보도자료 | 기사",
-     "u": "https://news.tf.co.kr/read/releasecopy/2406424.htm",
-     "press": "더팩트"
-    },
-    {
-     "t": "사람을 키우는 교육으로 세계 진출 이끌어",
-     "u": "https://www.kplus.kr/news/articleView.html?idxno=586456",
-     "press": "코리아플러스"
-    },
-    {
-     "t": "충남교육청, 해외 취업 역량 강화 ‘호주 취업 도전 캠프’ 운영",
-     "u": "https://www.newsfire.co.kr/news/articleView.html?idxno=2047401",
-     "press": "뉴스파이어"
-    }
-   ]
-  },
-  {
-   "name": "추미애",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "5차 국가철도망 구축계획 확정…역대 최대 230조원 규모",
-     "u": "https://www.etnews.com/20261229000243",
+     "t": "대동 회생 신청에 농식품부 TF 가동…농기계 생산·수리 자금 3890억 조기 집행",
+     "u": "https://www.etnews.com/20261229000162",
      "press": "전자신문"
+    }
+   ]
+  },
+  {
+   "name": "anthony davis",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Golden State Trades 'Dynasty Core' Green for Davis in Blockbuster Deal",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008915793",
+     "press": "news.sbs.co.kr"
     },
     {
-     "t": "10년간 역대 최대 230.5조 투입 철도망 확충…GTX D·E·F 구축",
-     "u": "https://www.yna.co.kr/view/AKR20261229053100003",
-     "press": "연합뉴스"
+     "t": "Washington Agrees to Trade Anthony Davis to Warriors for Draymond Green",
+     "u": "https://www.mk.co.kr/en/sports/12245654",
+     "press": "매일경제"
     },
     {
-     "t": "출퇴근길 ‘주차장’ 황산 “GTX-F 경유해야”",
-     "u": "http://m.hanamilbo.net/news/articleView.html?idxno=12936",
-     "press": "하남일보"
+     "t": "After trading Anthony Davis, Wizards now must find out who and what they really ",
+     "u": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/",
+     "press": "The New York Times"
     }
    ]
   }
