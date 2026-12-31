@@ -1,226 +1,210 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261230",
- "updated": "2026-12-30T10:45:22+09:00",
+ "targetDate": "20261231",
+ "updated": "2026-12-31T10:28:30+09:00",
  "list": [
   {
-   "name": "총학생회",
+   "name": "kbo 리그",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+     "t": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
+     "u": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177490013168",
+     "press": "스포츠조선"
+    },
+    {
+     "t": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+     "u": "https://news.jkn.co.kr/post/1214068",
+     "press": "재경일보"
+    },
+    {
+     "t": "떠나는 별들 속 한결같은 얼굴들… ‘원클럽맨’이 써 내려갈 새 역사",
+     "u": "https://www.sportsworldi.com/newsView/20261230509531",
+     "press": "스포츠월드"
+    }
+   ]
+  },
+  {
+   "name": "aston villa vs liverpool f.c. standings",
+   "idx": 100,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+     "u": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+     "press": "Liverpool FC"
+    },
+    {
+     "t": "Aston Villa vs Liverpool Confirmed Lineups",
+     "u": "https://www.whoscored.com/news/FSt3LpAsmUWYrHSQaaeb0A/show/cng112-20261230-aston-villa-vs-liverpool-confirmed-lineup-1798657892",
+     "press": "WhoScored.com"
+    },
+    {
+     "t": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
+     "u": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?",
+     "press": "Steady"
+    }
+   ]
+  },
+  {
+   "name": "학생",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+     "u": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+     "press": "조선일보"
+    },
+    {
+     "t": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261231001051055",
+     "press": "연합뉴스"
+    },
+    {
+     "t": "36년 만에 열린 수원대 학생총회, 반대는 단 1명…조희대 탄핵소추 규탄 가결",
+     "u": "https://www.kyeonggi.com/article/20261231580004",
+     "press": "경기일보"
+    }
+   ]
+  },
+  {
+   "name": "총학생회",
+   "idx": 25,
+   "mv": -3,
+   "news": [
+    {
+     "t": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+     "u": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+     "press": "조선일보"
+    },
+    {
+     "t": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
      "u": "https://www.khan.co.kr/article/202612301000001",
      "press": "경향신문"
     },
     {
-     "t": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
-     "u": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
-     "press": "동아일보"
-    },
-    {
-     "t": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
-     "press": "연합뉴스TV"
+     "t": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
+     "u": "https://app.ihalla.com/article.php?aid=1798619368794554121",
+     "press": "한라일보"
     }
    ]
   },
   {
-   "name": "김정은",
+   "name": "이현이",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[사진]이지혜-문재완 부부, '연예대상 하트'",
+     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/",
+     "press": "Chosunbiz"
+    },
+    {
+     "t": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
+     "u": "https://www.ajunews.com/view/20261230231912593",
+     "press": "아주경제"
+    },
+    {
+     "t": "린 '우아한 손인사' [포토] - 포토 | 기사",
+     "u": "https://news.tf.co.kr/read/photomovie/2407391.htm",
+     "press": "더팩트"
+    }
+   ]
+  },
+  {
+   "name": "광명시",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
+     "u": "https://www.viva100.com/article/20261231500127",
+     "press": "브릿지경제"
+    },
+    {
+     "t": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
+     "u": "https://www.metroseoul.co.kr/article/20261229501166",
+     "press": "메트로신문"
+    },
+    {
+     "t": "이천시, ‘제19회 대한민국 지방재정대상’ 행안부장관상",
+     "u": "https://www.kyeonggi.com/article/20261229580472",
+     "press": "경기일보"
+    }
+   ]
+  },
+  {
+   "name": "오정태",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
-     "u": "https://www.khan.co.kr/article/202612300737011",
-     "press": "경향신문"
+     "t": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
+     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
+     "press": "조선일보"
     },
     {
-     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://news.jtbc.co.kr/article/NB12335415",
-     "press": "JTBC"
-    },
-    {
-     "t": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
-     "press": "MBC 뉴스"
-    }
-   ]
-  },
-  {
-   "name": "경유",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "\"정부는 공만 챙기고 기업 배려는 없어 … 시장 기능 왜곡한 석유 최고가격제는 실패한 정책\"",
-     "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050069.html",
-     "press": "뉴데일리 경제"
-    },
-    {
-     "t": "3.6조까지 벌어진 석유 최고가 손실보전 격차…내년 행정소송 비화 우려도",
-     "u": "https://www.kukinews.com/article/view/kuk202612290160",
-     "press": "쿠키뉴스"
-    },
-    {
-     "t": "[단독]휘발유 최고가격제 10개월 만에 해제 추진…경유는 상한 인상 유력",
-     "u": "https://www.news1.kr/economy/trend/6401344",
-     "press": "뉴스1"
-    }
-   ]
-  },
-  {
-   "name": "이란",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
-     "u": "https://www.khan.co.kr/article/202612300821001",
-     "press": "경향신문"
-    },
-    {
-     "t": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
-     "u": "https://www.yna.co.kr/view/AKR20261229178100504",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261230080137yXT",
-     "press": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "name": "대장-홍대선",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
-     "u": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
-     "press": "동아일보"
-    },
-    {
-     "t": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
-     "press": "마켓인"
-    }
-   ]
-  },
-  {
-   "name": "동구",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
-     "u": "https://www.yna.co.kr/view/AKR20261229148000061",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
-     "u": "https://bravo.etoday.co.kr/view/atc_view/20867",
-     "press": "이투데이"
-    },
-    {
-     "t": "하남시, 내년 1월 1일 유니온타워 전망대 조기 개방…‘2027 신년 해맞이’ 진행",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340393",
-     "press": "인천일보"
-    }
-   ]
-  },
-  {
-   "name": "김대호",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'2026 MBC 연기대상' 30일 밤 8시 50분 생방송…김성주·이세영 MC, 지성·공효진 거론",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=856145",
-     "press": "제민일보"
-    },
-    {
-     "t": "기안84, '태도 논란' 전현무에 \"대상 가능성? NO\" [순간포착]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MEYTMNRRGEZGGOJWMU3DSMZYME/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "“올해 소원이었던 ‘사람들과 손잡고 살기’ 이뤘다”…김신영, 우수상 수상 후 SNS 소감",
-     "u": "https://www.sportsseoul.com/news/read/1659637",
+     "t": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
+     "u": "https://www.sportsseoul.com/news/read/1659711",
      "press": "스포츠서울"
+    },
+    {
+     "t": "'아침마당' 김인석 \"29세 때 갑상선암, 개그맨이라 병도 못 알렸다\"",
+     "u": "https://www.joynews24.com/view/9993338",
+     "press": "조이뉴스24"
     }
    ]
   },
   {
-   "name": "나영석",
-   "idx": 5,
+   "name": "국가유공자",
+   "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1",
-     "press": "동아일보"
+     "t": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
+     "press": "충청매일"
     },
     {
-     "t": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
-     "u": "https://www.hankookilbo.com/news/article/A2026123008590000402",
-     "press": "한국일보"
+     "t": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3461112",
+     "press": "천지일보"
     },
     {
-     "t": "나영석 PD, 우울증·번아웃 고백…“심각하게 병원 고민 중”",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12245542",
-     "press": "매일경제"
+     "t": "신천지자원봉사단, 국가유공자 보훈봉사 ‘영웅담’진행…총 100여 차례 봉사",
+     "u": "https://www.metroseoul.co.kr/article/20261230500278",
+     "press": "메트로신문"
     }
    ]
   },
   {
-   "name": "대동기어",
-   "idx": 5,
+   "name": "영양군",
+   "idx": 10,
    "mv": "NEW",
-   "news": [
-    {
-     "t": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
-     "u": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
-     "press": "영남일보"
-    },
-    {
-     "t": "[특징주] 대동 회생 신청에 계열사 어음 부도까지…대동기어·대동금속 약세",
-     "u": "https://biz.chosun.com/stock/stock_general/2026/12/29/I4IMQSM7NZE6FPDTK6X2DM6VLE/",
-     "press": "Chosunbiz"
-    },
-    {
-     "t": "대동 회생 신청에 농식품부 TF 가동…농기계 생산·수리 자금 3890억 조기 집행",
-     "u": "https://www.etnews.com/20261229000162",
-     "press": "전자신문"
-    }
-   ]
+   "news": []
   },
   {
-   "name": "anthony davis",
+   "name": "12월 31일 휴장",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "Golden State Trades 'Dynasty Core' Green for Davis in Blockbuster Deal",
-     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008915793",
-     "press": "news.sbs.co.kr"
+     "t": "2027시즌 일정 나왔다, 경륜 1월1일-경정 1월6일부터 개막",
+     "u": "https://www.sportsseoul.com/news/read/1659436",
+     "press": "스포츠서울"
     },
     {
-     "t": "Washington Agrees to Trade Anthony Davis to Warriors for Draymond Green",
-     "u": "https://www.mk.co.kr/en/sports/12245654",
-     "press": "매일경제"
+     "t": "[2027년 경륜·경정 경주 일정] 경륜은 1월 1일, 경정은 6일부터 시즌 개막",
+     "u": "https://sports.donga.com/sports/article/all/20261229/135273344/1",
+     "press": "스포츠동아"
     },
     {
-     "t": "After trading Anthony Davis, Wizards now must find out who and what they really ",
-     "u": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/",
-     "press": "The New York Times"
+     "t": "광명스피돔 공사 기간엔 지방서 우회 개최",
+     "u": "https://sports.khan.co.kr/article/202612291506003",
+     "press": "스포츠경향"
     }
    ]
   }
