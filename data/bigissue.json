@@ -1,210 +1,221 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20261231",
- "updated": "2026-12-31T10:28:30+09:00",
+ "targetDate": "20270101",
+ "updated": "2027-01-01T10:46:19+09:00",
  "list": [
   {
-   "name": "kbo 리그",
+   "name": "용암",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
-     "u": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177490013168",
-     "press": "스포츠조선"
+     "t": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751456",
+     "press": "KBS 뉴스"
     },
     {
-     "t": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
-     "u": "https://news.jkn.co.kr/post/1214068",
-     "press": "재경일보"
+     "t": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
+     "u": "https://ichannela.com/news/detail/000000566849.do",
+     "press": "채널A"
     },
     {
-     "t": "떠나는 별들 속 한결같은 얼굴들… ‘원클럽맨’이 써 내려갈 새 역사",
-     "u": "https://www.sportsworldi.com/newsView/20261230509531",
-     "press": "스포츠월드"
+     "t": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
+     "u": "https://zdnet.co.kr/view/?no=20261230094631",
+     "press": "지디넷코리아"
     }
    ]
   },
   {
-   "name": "aston villa vs liverpool f.c. standings",
+   "name": "철도",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-     "u": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
-     "press": "Liverpool FC"
+     "t": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
+     "press": "인천일보"
     },
     {
-     "t": "Aston Villa vs Liverpool Confirmed Lineups",
-     "u": "https://www.whoscored.com/news/FSt3LpAsmUWYrHSQaaeb0A/show/cng112-20261230-aston-villa-vs-liverpool-confirmed-lineup-1798657892",
-     "press": "WhoScored.com"
-    },
-    {
-     "t": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
-     "u": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?",
-     "press": "Steady"
-    }
-   ]
-  },
-  {
-   "name": "학생",
-   "idx": 25,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
-     "u": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
-     "press": "조선일보"
-    },
-    {
-     "t": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261231001051055",
+     "t": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
+     "u": "https://www.yna.co.kr/view/AKR20261231057700060",
      "press": "연합뉴스"
     },
     {
-     "t": "36년 만에 열린 수원대 학생총회, 반대는 단 1명…조희대 탄핵소추 규탄 가결",
-     "u": "https://www.kyeonggi.com/article/20261231580004",
-     "press": "경기일보"
+     "t": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
+     "u": "https://www.etnews.com/20261231000136",
+     "press": "전자신문"
     }
    ]
   },
   {
-   "name": "총학생회",
-   "idx": 25,
-   "mv": -3,
-   "news": [
-    {
-     "t": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
-     "u": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
-     "press": "조선일보"
-    },
-    {
-     "t": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
-     "u": "https://www.khan.co.kr/article/202612301000001",
-     "press": "경향신문"
-    },
-    {
-     "t": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
-     "u": "https://app.ihalla.com/article.php?aid=1798619368794554121",
-     "press": "한라일보"
-    }
-   ]
-  },
-  {
-   "name": "이현이",
-   "idx": 25,
+   "name": "김준수",
+   "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "[사진]이지혜-문재완 부부, '연예대상 하트'",
-     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/",
+     "t": "XIA(김준수) 축하무대 | KBS 261231 방송",
+     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
+     "press": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "t": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=856645",
+     "press": "제민일보"
+    },
+    {
+     "t": "김준수·안희연(하니), 이별 후 10년 만에 재회[순간포착]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GA2GIM3BMM4DCNJQHE2TENDCMQ/",
      "press": "Chosunbiz"
-    },
-    {
-     "t": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
-     "u": "https://www.ajunews.com/view/20261230231912593",
-     "press": "아주경제"
-    },
-    {
-     "t": "린 '우아한 손인사' [포토] - 포토 | 기사",
-     "u": "https://news.tf.co.kr/read/photomovie/2407391.htm",
-     "press": "더팩트"
     }
    ]
   },
   {
-   "name": "광명시",
+   "name": "한화 이글스",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
+     "u": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
+     "press": "머니투데이"
+    },
+    {
+     "t": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
+     "u": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
+     "press": "스포탈코리아"
+    },
+    {
+     "t": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
+     "u": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
+     "press": "스포츠조선"
+    }
+   ]
+  },
+  {
+   "name": "전북 현대 모터스 fc",
    "idx": 25,
    "mv": "NEW",
    "news": [
     {
-     "t": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
-     "u": "https://www.viva100.com/article/20261231500127",
-     "press": "브릿지경제"
+     "t": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
+     "u": "https://www.yna.co.kr/view/AKR20261231166900007",
+     "press": "연합뉴스"
     },
     {
-     "t": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
-     "u": "https://www.metroseoul.co.kr/article/20261229501166",
-     "press": "메트로신문"
+     "t": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
+     "u": "https://www.koreadaily.com/article/20261231010016329",
+     "press": "미주중앙일보"
     },
     {
-     "t": "이천시, ‘제19회 대한민국 지방재정대상’ 행안부장관상",
-     "u": "https://www.kyeonggi.com/article/20261229580472",
-     "press": "경기일보"
+     "t": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
+     "u": "https://www.newspim.com/news/view/20261231000870",
+     "press": "뉴스핌"
     }
    ]
   },
   {
-   "name": "오정태",
+   "name": "인천국제공항",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
-     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
-     "press": "조선일보"
+     "t": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+     "u": "https://www.mk.co.kr/news/society/12247481",
+     "press": "매일경제"
     },
     {
-     "t": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
-     "u": "https://www.sportsseoul.com/news/read/1659711",
-     "press": "스포츠서울"
+     "t": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+     "u": "https://www.yna.co.kr/view/AKR20261231134400065",
+     "press": "연합뉴스"
     },
     {
-     "t": "'아침마당' 김인석 \"29세 때 갑상선암, 개그맨이라 병도 못 알렸다\"",
-     "u": "https://www.joynews24.com/view/9993338",
-     "press": "조이뉴스24"
+     "t": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1",
+     "press": "연합뉴스TV"
     }
    ]
   },
   {
-   "name": "국가유공자",
+   "name": "휴머노이드",
    "idx": 10,
    "mv": "NEW",
    "news": [
     {
-     "t": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
-     "press": "충청매일"
+     "t": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+     "press": "AI타임스"
     },
     {
-     "t": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3461112",
-     "press": "천지일보"
+     "t": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
+     "u": "https://www.sedaily.com/article/20132528",
+     "press": "서울경제"
     },
     {
-     "t": "신천지자원봉사단, 국가유공자 보훈봉사 ‘영웅담’진행…총 100여 차례 봉사",
-     "u": "https://www.metroseoul.co.kr/article/20261230500278",
-     "press": "메트로신문"
+     "t": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
+     "u": "https://view.asiae.co.kr/article/2026123013182044152",
+     "press": "아시아경제"
     }
    ]
   },
   {
-   "name": "영양군",
-   "idx": 10,
-   "mv": "NEW",
-   "news": []
-  },
-  {
-   "name": "12월 31일 휴장",
+   "name": "어벤져 스 둠스 데이",
    "idx": 5,
    "mv": "NEW",
    "news": [
     {
-     "t": "2027시즌 일정 나왔다, 경륜 1월1일-경정 1월6일부터 개막",
-     "u": "https://www.sportsseoul.com/news/read/1659436",
-     "press": "스포츠서울"
+     "t": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "u": "https://www.yna.co.kr/view/AKR20270101026000005",
+     "press": "연합뉴스"
     },
     {
-     "t": "[2027년 경륜·경정 경주 일정] 경륜은 1월 1일, 경정은 6일부터 시즌 개막",
-     "u": "https://sports.donga.com/sports/article/all/20261229/135273344/1",
-     "press": "스포츠동아"
+     "t": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
+     "press": "KBS 뉴스"
     },
     {
-     "t": "광명스피돔 공사 기간엔 지방서 우회 개최",
-     "u": "https://sports.khan.co.kr/article/202612291506003",
-     "press": "스포츠경향"
+     "t": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257",
+     "press": "이데일리"
+    }
+   ]
+  },
+  {
+   "name": "올림픽선수기자촌아파트",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
+     "u": "https://www.mk.co.kr/news/realestate/12246908",
+     "press": "매일경제"
+    },
+    {
+     "t": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
+     "u": "https://news.mtn.co.kr/article/2026123009353812630",
+     "press": "MTN 머니투데이방송"
+    }
+   ]
+  },
+  {
+   "name": "lg ai 연구원",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "u": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "press": "동아일보"
+    },
+    {
+     "t": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "u": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+     "press": "데일리시큐"
+    },
+    {
+     "t": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148284",
+     "press": "보안뉴스"
     }
    ]
   }
