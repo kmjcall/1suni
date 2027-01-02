@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T10:46:13+09:00",
+ "updated": "2027-01-02T10:47:54+09:00",
  "categories": {
   "은행 앱": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "하나원큐",
@@ -13,42 +13,42 @@
     },
     {
      "name": "카카오뱅크",
-     "idx": 11,
-     "mv": 2
+     "idx": 25,
+     "mv": 0
     },
     {
      "name": "토스",
-     "idx": 6,
+     "idx": 11,
      "mv": 0
     },
     {
      "name": "NH올원",
-     "idx": 6,
-     "mv": -2
-    },
-    {
-     "name": "KB스타뱅킹",
-     "idx": 5,
+     "idx": 8,
      "mv": 0
-    },
-    {
-     "name": "신한 SOL",
-     "idx": 4,
-     "mv": 1
-    },
-    {
-     "name": "우리WON",
-     "idx": 4,
-     "mv": -1
     },
     {
      "name": "케이뱅크",
+     "idx": 6,
+     "mv": 3
+    },
+    {
+     "name": "KB스타뱅킹",
+     "idx": 6,
+     "mv": -1
+    },
+    {
+     "name": "신한 SOL",
+     "idx": 5,
+     "mv": -1
+    },
+    {
+     "name": "우리WON",
      "idx": 3,
-     "mv": 0
+     "mv": -1
     },
     {
      "name": "IBK i-ONE",
-     "idx": 3,
+     "idx": 2,
      "mv": 0
     },
     {
@@ -61,7 +61,7 @@
   "증권 앱": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "미래에셋 M-STOCK",
@@ -70,27 +70,27 @@
     },
     {
      "name": "한국투자 신한",
-     "idx": 64,
+     "idx": 96,
      "mv": 0
     },
     {
      "name": "삼성증권 mPOP",
-     "idx": 47,
+     "idx": 64,
      "mv": 0
     },
     {
      "name": "키움 영웅문",
-     "idx": 19,
+     "idx": 51,
      "mv": 0
     },
     {
      "name": "KB M-able",
-     "idx": 16,
+     "idx": 44,
      "mv": 0
     },
     {
      "name": "신한 SOL",
-     "idx": 13,
+     "idx": 37,
      "mv": 0
     }
    ]
@@ -98,7 +98,7 @@
   "배달 앱": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "쿠팡이츠",
@@ -107,27 +107,27 @@
     },
     {
      "name": "배달의민족",
-     "idx": 44,
+     "idx": 57,
      "mv": 0
     },
     {
      "name": "땡겨요",
-     "idx": 20,
+     "idx": 27,
      "mv": 0
     },
     {
      "name": "요기요",
-     "idx": 11,
+     "idx": 12,
      "mv": 0
     },
     {
      "name": "먹깨비",
-     "idx": 7,
+     "idx": 8,
      "mv": 0
     },
     {
      "name": "배달특급",
-     "idx": 7,
+     "idx": 5,
      "mv": 0
     }
    ]
@@ -135,7 +135,7 @@
   "부동산 앱": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "직방",
@@ -144,12 +144,12 @@
     },
     {
      "name": "호갱노노",
-     "idx": 72,
+     "idx": 68,
      "mv": 0
     },
     {
      "name": "다방",
-     "idx": 32,
+     "idx": 35,
      "mv": 0
     }
    ]
@@ -157,7 +157,7 @@
   "음악 스트리밍": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "스포티파이",
@@ -166,22 +166,22 @@
     },
     {
      "name": "유튜브 뮤직",
-     "idx": 33,
+     "idx": 50,
      "mv": 0
     },
     {
      "name": "멜론",
      "idx": 25,
-     "mv": 1
+     "mv": 0
     },
     {
      "name": "지니뮤직",
-     "idx": 20,
-     "mv": -1
+     "idx": 17,
+     "mv": 0
     },
     {
      "name": "사운드클라우드",
-     "idx": 14,
+     "idx": 11,
      "mv": 0
     },
     {
@@ -199,7 +199,7 @@
   "OTT": {
    "source": "Apple App Store",
    "basis": "iOS 무료 앱 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "쿠팡플레이",
@@ -207,33 +207,33 @@
      "mv": 0
     },
     {
-     "name": "넷플릭스",
+     "name": "디즈니+",
      "idx": 33,
-     "mv": 0
+     "mv": 1
     },
     {
-     "name": "디즈니+",
+     "name": "넷플릭스",
      "idx": 31,
-     "mv": 0
+     "mv": -1
     },
     {
      "name": "웨이브",
      "idx": 29,
-     "mv": 1
+     "mv": 0
     },
     {
      "name": "티빙",
-     "idx": 24,
-     "mv": -1
+     "idx": 27,
+     "mv": 0
     },
     {
-     "name": "왓챠",
+     "name": "라프텔",
      "idx": 9,
      "mv": 1
     },
     {
-     "name": "라프텔",
-     "idx": 7,
+     "name": "왓챠",
+     "idx": 8,
      "mv": -1
     }
    ]
@@ -241,31 +241,26 @@
   "모바일 게임": {
    "source": "Apple App Store",
    "basis": "매출 순위",
-   "targetDate": "20270101",
+   "targetDate": "20270102",
    "list": [
     {
      "name": "리니지M",
      "idx": 100,
-     "mv": 1
+     "mv": 0
     },
     {
      "name": "로블록스",
-     "idx": 9,
-     "mv": -1
+     "idx": 11,
+     "mv": 0
     },
     {
      "name": "오딘",
-     "idx": 5,
+     "idx": 3,
      "mv": 0
     },
     {
      "name": "전략적 팀 전투",
      "idx": 3,
-     "mv": 0
-    },
-    {
-     "name": "쿠키런",
-     "idx": 2,
      "mv": 0
     },
     {
@@ -275,13 +270,18 @@
     },
     {
      "name": "브롤스타즈",
+     "idx": 2,
+     "mv": 1
+    },
+    {
+     "name": "쿠키런",
      "idx": 1,
-     "mv": -1
+     "mv": -2
     },
     {
      "name": "원신",
      "idx": 1,
-     "mv": "NEW"
+     "mv": 0
     }
    ]
   }

@@ -1,221 +1,226 @@
 {
  "source": "구글 트렌드",
  "basis": "구글 급상승 검색어",
- "targetDate": "20270101",
- "updated": "2027-01-01T10:46:19+09:00",
+ "targetDate": "20270102",
+ "updated": "2027-01-02T10:47:59+09:00",
  "list": [
   {
-   "name": "용암",
+   "name": "동아일보",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "[잇슈 SNS] 또다시 분화한 킬라우에아 화산 “관측 기록 2개 경신”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751456",
-     "press": "KBS 뉴스"
+     "t": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+     "u": "https://weekly.khan.co.kr/article/202701011351001",
+     "press": "주간경향"
     },
     {
-     "t": "시뻘건 용암이 하늘로…7300m 솟구쳤다",
-     "u": "https://ichannela.com/news/detail/000000566849.do",
-     "press": "채널A"
+     "t": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+     "u": "https://www.imaeil.com/page/view/2027010112052788874",
+     "press": "매일신문"
     },
     {
-     "t": "[영상] 단 2시간 분화했는데…하와이 킬라우에아 화산, 용암 분출 속도 신기록",
-     "u": "https://zdnet.co.kr/view/?no=20261230094631",
-     "press": "지디넷코리아"
+     "t": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+     "u": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+     "press": "조선일보"
     }
    ]
   },
   {
-   "name": "철도",
+   "name": "전기 자동차",
    "idx": 100,
    "mv": "NEW",
    "news": [
     {
-     "t": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
-     "press": "인천일보"
+     "t": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+     "u": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+     "press": "Naver Blog"
     },
     {
-     "t": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
-     "u": "https://www.yna.co.kr/view/AKR20261231057700060",
+     "t": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+     "u": "https://v.daum.net/v/0Q0HhP9UOy",
+     "press": "Daum"
+    },
+    {
+     "t": "“렉스턴 구매할 분 조심하세요” KGM 신차에 찬물 끼얹은 차주들…이유가?",
+     "u": "https://thedrive.co.kr/news/newsview.php?ncode=1065596322928830",
+     "press": "더드라이브"
+    }
+   ]
+  },
+  {
+   "name": "우주소녀",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+     "u": "https://www.koreadaily.com/article/20261231223546067",
+     "press": "미주중앙일보"
+    },
+    {
+     "t": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+     "u": "https://www.yna.co.kr/view/AKR20270101035400005",
      "press": "연합뉴스"
     },
     {
-     "t": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
-     "u": "https://www.etnews.com/20261231000136",
-     "press": "전자신문"
-    }
-   ]
-  },
-  {
-   "name": "김준수",
-   "idx": 50,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "XIA(김준수) 축하무대 | KBS 261231 방송",
-     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
-     "press": "대한민국 대표 공영미디어 KBS"
-    },
-    {
-     "t": "'2026 KBS 연기대상' 김준수, 16년 만의 축하무대…송중기 주연작 OST 메들리",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=856645",
+     "t": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=856812",
      "press": "제민일보"
-    },
-    {
-     "t": "김준수·안희연(하니), 이별 후 10년 만에 재회[순간포착]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GA2GIM3BMM4DCNJQHE2TENDCMQ/",
-     "press": "Chosunbiz"
     }
    ]
   },
   {
-   "name": "한화 이글스",
+   "name": "드레스",
    "idx": 50,
    "mv": "NEW",
    "news": [
     {
-     "t": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-     "u": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
-     "press": "머니투데이"
+     "t": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+     "u": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+     "press": "W Korea"
     },
     {
-     "t": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-     "u": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
-     "press": "스포탈코리아"
+     "t": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+     "u": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+     "press": "Chosunbiz"
     },
     {
-     "t": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
-     "u": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
-     "press": "스포츠조선"
+     "t": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
+     "u": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
+     "press": "전남일보|진일보"
     }
    ]
   },
   {
-   "name": "전북 현대 모터스 fc",
+   "name": "사기",
+   "idx": 50,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+     "u": "https://www.munhwa.com/article/11642743",
+     "press": "문화일보"
+    },
+    {
+     "t": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
+     "u": "https://www.kyeonggi.com/article/20261231580011",
+     "press": "경기일보"
+    },
+    {
+     "t": "[비트코인 인사이트] 비트코인 강세에도 극단적 공포 유지…불법 자금 추적 이슈 부각",
+     "u": "https://www.etoday.co.kr/news/view/2667316",
+     "press": "이투데이"
+    }
+   ]
+  },
+  {
+   "name": "구해줘! 홈즈",
    "idx": 25,
    "mv": "NEW",
    "news": [
     {
-     "t": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
-     "u": "https://www.yna.co.kr/view/AKR20261231166900007",
-     "press": "연합뉴스"
+     "t": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+     "press": "주간조선"
     },
     {
-     "t": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
-     "u": "https://www.koreadaily.com/article/20261231010016329",
-     "press": "미주중앙일보"
-    },
-    {
-     "t": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
-     "u": "https://www.newspim.com/news/view/20261231000870",
-     "press": "뉴스핌"
-    }
-   ]
-  },
-  {
-   "name": "인천국제공항",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-     "u": "https://www.mk.co.kr/news/society/12247481",
-     "press": "매일경제"
-    },
-    {
-     "t": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
-     "u": "https://www.yna.co.kr/view/AKR20261231134400065",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "캐리어 걸터앉아 전자담배 ’뻑뻑’…인천공항 흡연 목격담 잇따라",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR202612311722248Q1",
-     "press": "연합뉴스TV"
-    }
-   ]
-  },
-  {
-   "name": "휴머노이드",
-   "idx": 10,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=219017",
-     "press": "AI타임스"
-    },
-    {
-     "t": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
-     "u": "https://www.sedaily.com/article/20132528",
-     "press": "서울경제"
-    },
-    {
-     "t": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
-     "u": "https://view.asiae.co.kr/article/2026123013182044152",
-     "press": "아시아경제"
-    }
-   ]
-  },
-  {
-   "name": "어벤져 스 둠스 데이",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "u": "https://www.yna.co.kr/view/AKR20270101026000005",
-     "press": "연합뉴스"
-    },
-    {
-     "t": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
-     "press": "KBS 뉴스"
-    },
-    {
-     "t": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257",
-     "press": "이데일리"
-    }
-   ]
-  },
-  {
-   "name": "올림픽선수기자촌아파트",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
-     "u": "https://www.mk.co.kr/news/realestate/12246908",
-     "press": "매일경제"
-    },
-    {
-     "t": "[단독] 올림픽선수촌 상가 뺀 재건축 길 열렸다…국토부 법령 해석 나와",
-     "u": "https://news.mtn.co.kr/article/2026123009353812630",
-     "press": "MTN 머니투데이방송"
-    }
-   ]
-  },
-  {
-   "name": "lg ai 연구원",
-   "idx": 5,
-   "mv": "NEW",
-   "news": [
-    {
-     "t": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "u": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "t": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
+     "u": "https://www.donga.com/news/Society/article/all/20261230/135293611/1",
      "press": "동아일보"
     },
     {
-     "t": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-     "u": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
-     "press": "데일리시큐"
+     "t": "‘방송 출연’ 공인중개사 전세사기 의혹…특별법 보호도 못 받아",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8752094",
+     "press": "KBS 뉴스"
+    }
+   ]
+  },
+  {
+   "name": "농협은행",
+   "idx": 25,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+     "u": "https://www.mk.co.kr/news/society/12246939",
+     "press": "매일경제"
     },
     {
-     "t": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
-     "u": "https://www.boannews.com/news/articleView.html?idxno=148284",
-     "press": "보안뉴스"
+     "t": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+     "u": "https://biz.sbs.co.kr/article/20000355919",
+     "press": "SBS Biz"
+    },
+    {
+     "t": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
+     "u": "https://www.sedaily.com/article/20133315",
+     "press": "서울경제"
+    }
+   ]
+  },
+  {
+   "name": "위대한",
+   "idx": 10,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "예지원 “면역력이 떨어지는 시작점은 '골수'” (이토록 위대한 몸)",
+     "u": "https://www.bntnews.co.kr/article/view/bnt202612250170",
+     "press": "bnt뉴스"
+    },
+    {
+     "t": "예지원 “골수야말로 우리 건강을 철통같이 지켜주는 존재” (이토록 위대한 몸)",
+     "u": "https://www.bntnews.co.kr/article/view/bnt202612250165",
+     "press": "bnt뉴스"
+    },
+    {
+     "t": "예지원 “가장 고생하고 고마운 존재는 '심장'” (이토록 위대한 몸)",
+     "u": "https://www.bntnews.co.kr/article/view/bnt202612240249",
+     "press": "bnt뉴스"
+    }
+   ]
+  },
+  {
+   "name": "오천읍",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
+     "u": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
+     "press": "대경일보"
+    },
+    {
+     "t": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
+     "u": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
+     "press": "동아일보"
+    },
+    {
+     "t": "경북서 화재 잇따라…1명 부상, 15억 5500만 원 재산피해",
+     "u": "https://www.inews24.com/view/9993931",
+     "press": "아이뉴스24"
+    }
+   ]
+  },
+  {
+   "name": "비발디 파크",
+   "idx": 5,
+   "mv": "NEW",
+   "news": [
+    {
+     "t": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+     "u": "https://www.hankyung.com/article/202612298560i",
+     "press": "한국경제"
+    },
+    {
+     "t": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+     "u": "https://www.newsis.com/view/NISX20261231_0003930970",
+     "press": "뉴시스"
+    },
+    {
+     "t": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+     "u": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+     "press": "https://www.diarypoint.com/"
     }
    ]
   }
